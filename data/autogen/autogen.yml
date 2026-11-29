@@ -1,0 +1,45 @@
+name: AutoGen
+description: Microsoft's open-source framework for building conversational AI
+  agents with comprehensive testing tools, including multi-agent conversation
+  testing, automated test generation, performance profiling, and built-in safety
+  checks. Licensed under MIT.
+source_url: https://github.com/microsoft/autogen
+category: Open Source
+tags:
+  - open-source
+  - multi-agent
+  - conversational-agents
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AutoGen is a Microsoft open-source framework for building conversational AI
+  agents with comprehensive testing utilities.
+
+
+  ## Features
+
+
+  - Multi-agent conversation testing
+
+  - Automated test generation
+
+  - Performance profiling tools
+
+  - Built-in safety checks
+
+  - Agent orchestration and coordination
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/microsoft/autogen
+brand: Microsoft
+brand_logo_url: https://github.com/microsoft/autogen/raw/main/docs/_static/img/autogen-logo.png
+images:
+  - https://github.com/microsoft/autogen/raw/main/docs/_static/img/autogen-diagram.png
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,46 @@
+name: EvalShift
+description: Regression testing for LLM model changes that replays the same test
+  cases on two models and scores the outputs with LLM-as-judge, semantic and
+  tool-call evaluators.
+source_url: https://github.com/evalshift/evalshift-cli
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-regression-testing
+  - model-comparison
+  - llm-as-judge
+featured: false
+markdown: >-
+  # EvalShift
+
+
+  ## Overview
+
+
+  EvalShift is regression testing for LLM model changes that replays the same
+  test cases on two models and scores the outputs with LLM-as-judge, semantic
+  and tool-call evaluators.
+
+
+  ## Features
+
+
+  - LLM model change regression testing
+
+  - Test case replay across models
+
+  - LLM-as-judge scoring
+
+  - Semantic evaluation
+
+  - Tool-call evaluation
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: EvalShift
+updated_at: 2026-11-29 02:05

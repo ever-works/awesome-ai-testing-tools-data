@@ -1,0 +1,30 @@
+name: Bugsink
+description: Bugsink provides error-tracking with Sentry-SDK compatibility. Free
+  for up to 5,000 errors/month, or unlimited use when self-hosted. It is
+  open-source and cloud-hosted.
+source_url: https://bugsink.io
+category: Error Tracking
+tags:
+  - open-source
+  - self-hosted
+  - sentry
+  - error-tracking
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Bugsink provides error tracking with Sentry-SDK compatibility.
+
+  ## Features
+
+  - Error tracking
+  - Sentry-SDK compatible
+  - Free for up to 5,000 errors/month
+  - Unlimited use when self-hosted
+
+  ## Pricing
+
+  Open-source; free for up to 5,000 errors/month; unlimited when self-hosted.
+brand: Bugsink
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,30 @@
+name: IP Geolocation API by ipwho.org
+description: 2,000 free requests per day. Fast, enterprise grade API at
+  non-enterprise prices. Trusted by developers, corporate, government and
+  education clients. Servers in 12+ regions.
+source_url: https://ipwho.org/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IP Geolocation API by ipwho.org provides IP geolocation data.
+
+  ## Features
+
+  - IP geolocation API
+  - 2,000 free requests per day
+  - Enterprise grade API
+  - Servers in 12+ regions
+
+  ## Pricing
+
+  Free tier: 2,000 requests per day.
+brand: ipwho.org
+brand_logo_url: https://ipwho.org/favicon.ico
+updated_at: 2026-11-29 02:05

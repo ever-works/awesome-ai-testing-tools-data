@@ -1,0 +1,40 @@
+name: Insomnia
+description: Open-source API client for designing and testing APIs, supporting
+  REST and GraphQL. Free forever with no limits on core usage.
+source_url: https://insomnia.rest/
+category: AI Test Generation
+tags:
+  - open-source
+  - API
+  - testing
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Insomnia is an open-source API client for designing and testing APIs. It
+  supports REST and GraphQL APIs.
+
+
+  ## Features
+
+
+  - Open-source API client
+
+  - REST and GraphQL support
+
+  - API design and testing capabilities
+
+  - Free forever for core usage
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Insomnia
+brand_logo_url: https://insomnia.rest/images/insomnia.png
+images:
+  - https://insomnia.rest/images/insomnia.png
+updated_at: 2026-11-29 02:05

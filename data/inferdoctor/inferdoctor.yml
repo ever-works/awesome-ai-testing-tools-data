@@ -1,0 +1,48 @@
+name: InferDoctor
+description: "Evidence-driven diagnosis and CI regression gating for LLM
+  applications (RAG, agents, inference): identifies the first broken layer from
+  collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate verdicts."
+source_url: https://github.com/anguoyang/inferdoctor
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-diagnosis
+  - ci-regression-gating
+  - rag
+  - agents
+  - inference
+featured: false
+markdown: >-
+  # InferDoctor
+
+
+  ## Overview
+
+
+  InferDoctor is an evidence-driven diagnosis and CI regression gating tool for
+  LLM applications (RAG, agents, inference). It identifies the first broken
+  layer from collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate
+  verdicts.
+
+
+  ## Features
+
+
+  - LLM application diagnosis
+
+  - CI regression gating
+
+  - RAG, agents, inference support
+
+  - Evidence-driven analysis
+
+  - PASS/BLOCKED/INCONCLUSIVE verdicts
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

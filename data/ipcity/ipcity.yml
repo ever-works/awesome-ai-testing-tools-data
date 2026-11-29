@@ -1,0 +1,26 @@
+name: IP.City
+description: 100 Free IP geolocation requests per day.
+source_url: https://ip.city/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IP.City provides free IP geolocation requests.
+
+  ## Features
+
+  - IP geolocation API
+  - 100 free requests per day
+
+  ## Pricing
+
+  100 free IP geolocation requests per day.
+brand: IP.City
+brand_logo_url: https://ip.city/favicon.ico
+updated_at: 2026-11-29 02:05

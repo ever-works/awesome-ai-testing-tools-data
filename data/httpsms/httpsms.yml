@@ -1,0 +1,34 @@
+name: httpSMS
+description: httpSMS lets you send and receive text messages using your Android
+  phone as an SMS Gateway. It is free to send and receive up to 200 messages per
+  month. It is a freemium, cloud-hosted SMS gateway service.
+source_url: https://httpsms.com
+category: SMS Gateway
+tags:
+  - freemium
+  - sms
+  - android
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  httpSMS sends and receives text messages using your Android phone as an SMS
+  Gateway.
+
+
+  ## Features
+
+
+  - Android phone as SMS Gateway
+
+  - Free to send and receive up to 200 messages per month
+
+
+  ## Pricing
+
+
+  Freemium. Free tier allows up to 200 messages/month.
+brand: httpSMS
+updated_at: 2026-11-29 02:05

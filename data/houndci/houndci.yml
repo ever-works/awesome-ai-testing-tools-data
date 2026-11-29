@@ -1,0 +1,42 @@
+name: HoundCI
+description: Comments on GitHub commits about code quality, free for Open
+  Source. Provides automated code review comments on GitHub pull requests and
+  commits.
+source_url: https://houndci.com/
+category: AI Test Generation
+tags:
+  - open-source
+  - free-plan
+  - github
+  - code-review
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HoundCI comments on GitHub commits about code quality. It provides automated
+  code review comments on GitHub pull requests and commits.
+
+
+  ## Features
+
+
+  - Code quality comments on GitHub commits
+
+  - Automated code review
+
+  - Free for Open Source
+
+  - GitHub integration
+
+  - Pull request comments
+
+
+  ## Pricing
+
+
+  Free for Open Source projects.
+brand: HoundCI
+brand_logo_url: https://houndci.com/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

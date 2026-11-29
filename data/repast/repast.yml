@@ -1,0 +1,42 @@
+name: Repast
+description: Open-source agent-based modeling and simulation platform for
+  creating and testing complex agent systems. Licensed under BSD.
+source_url: https://repast.github.io/
+category: Multi-Agent Testing Frameworks
+tags:
+  - open-source
+  - simulation
+  - agent-based-modeling
+  - bsd
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Repast is an open-source agent-based modeling and simulation platform for
+  creating and testing complex agent systems.
+
+
+  ## Features
+
+
+  - Agent-based modeling and simulation
+
+  - Testing capabilities for agent systems
+
+  - Multiple programming language support
+
+  - Visualization and analysis tools
+
+  - Distributed computing support
+
+
+  ## Pricing
+
+
+  Free and open-source under the BSD license.
+brand: Repast
+brand_logo_url: https://repast.github.io/images/repast-logo.png
+images:
+  - https://repast.github.io/images/repast-screenshot.png
+updated_at: 2026-11-29 02:05

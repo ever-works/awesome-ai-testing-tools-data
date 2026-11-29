@@ -1,0 +1,39 @@
+name: Langfuse
+description: Open source LLM observability, tracing, and evaluation platform.
+source_url: https://github.com/langfuse/langfuse
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-observability
+  - tracing
+  - evaluation
+featured: false
+markdown: >-
+  # Langfuse
+
+
+  ## Overview
+
+
+  Langfuse is an open source LLM observability, tracing, and evaluation
+  platform.
+
+
+  ## Features
+
+
+  - LLM observability
+
+  - Tracing
+
+  - Evaluation
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Langfuse
+updated_at: 2026-11-29 02:05

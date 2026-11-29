@@ -1,0 +1,41 @@
+name: AlertKick
+description: AlertKick provides server security (eBPF agent for Linux), uptime
+  monitoring, on-call alerting/status pages in one product. Free tier includes
+  10 uptime monitors and heartbeats, 5-minute check intervals, 7-day retention.
+  It is a freemium, cloud-hosted monitoring platform.
+source_url: https://alertkick.com
+category: Server Monitoring
+tags:
+  - freemium
+  - uptime
+  - on-call
+  - cloud
+  - ebpf
+featured: false
+markdown: >
+  ## Overview
+
+
+  AlertKick provides server security, uptime monitoring, on-call alerting/status
+  pages in one product.
+
+
+  ## Features
+
+
+  - Server security (eBPF agent for Linux)
+
+  - Uptime monitoring
+
+  - On-call alerting and status pages
+
+  - Free tier: 10 uptime monitors and heartbeats, 5-minute check intervals,
+  7-day retention
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 10 uptime monitors and heartbeats.
+brand: AlertKick
+updated_at: 2026-11-29 02:05

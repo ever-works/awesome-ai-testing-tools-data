@@ -1,0 +1,31 @@
+name: URLpipe
+description: "Read any page after its JavaScript runs: Markdown, screenshots,
+  metadata, console errors and Lighthouse audits. Free 1000 credits per month."
+source_url: https://urlpipe.com/
+category: AI Test Generation
+tags:
+  - API
+  - web-scraping
+  - screenshots
+  - lighthouse
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  URLpipe reads any page after JavaScript runs.
+
+  ## Features
+
+  - Read pages after JavaScript executes
+  - Markdown, screenshots, metadata
+  - Console errors
+  - Lighthouse audits
+  - Free: 1000 credits per month
+
+  ## Pricing
+
+  Free: 1000 credits per month.
+brand: URLpipe
+brand_logo_url: https://urlpipe.com/favicon.ico
+updated_at: 2026-11-29 02:05

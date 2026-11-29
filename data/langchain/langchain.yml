@@ -1,0 +1,45 @@
+name: LangChain
+description: Open-source framework for developing applications powered by
+  language models with extensive testing utilities, including built-in
+  evaluation chains, custom evaluation metrics, integration with popular testing
+  frameworks, and tracing and debugging capabilities. Licensed under MIT.
+source_url: https://github.com/langchain-ai/langchain
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-framework
+  - evaluation
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LangChain is an open-source framework for developing applications powered by
+  language models, with extensive testing and evaluation utilities.
+
+
+  ## Features
+
+
+  - Built-in evaluation chains for testing agent responses
+
+  - Support for custom evaluation metrics
+
+  - Integration with popular testing frameworks
+
+  - Tracing and debugging capabilities
+
+  - Chain and agent composition
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/langchain-ai/langchain
+brand: LangChain
+brand_logo_url: https://github.com/langchain-ai/langchain/raw/master/docs/docs/img/logo.svg
+images:
+  - https://github.com/langchain-ai/langchain/raw/master/docs/docs/img/architecture.png
+updated_at: 2026-11-29 02:05

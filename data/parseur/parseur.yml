@@ -1,0 +1,32 @@
+name: Parseur
+description: "20 free pages/month: Extract data from PDFs, emails. AI powered.
+  Full API access."
+source_url: https://parseur.com/
+category: AI Test Generation
+tags:
+  - API
+  - pdf
+  - email
+  - data-extraction
+  - ai-powered
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Parseur extracts data from PDFs and emails using AI.
+
+  ## Features
+
+  - Extract data from PDFs
+  - Extract data from emails
+  - AI powered
+  - Full API access
+  - Free plan: 20 pages per month
+
+  ## Pricing
+
+  20 free pages per month.
+brand: Parseur
+brand_logo_url: https://parseur.com/favicon.ico
+updated_at: 2026-11-29 02:05

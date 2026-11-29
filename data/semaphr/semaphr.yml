@@ -1,0 +1,26 @@
+name: Semaphr
+description: Semaphr provides a free all-in-one kill switch for your mobile
+  apps. It is a freemium, cloud-hosted mobile kill switch service.
+source_url: https://semaphr.com
+category: Mobile Kill Switch
+tags:
+  - freemium
+  - mobile
+  - kill-switch
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Semaphr provides an all-in-one kill switch for mobile apps.
+
+  ## Features
+
+  - Mobile app kill switch
+  - Free tier available
+
+  ## Pricing
+
+  Freemium. Free tier available.
+brand: Semaphr
+updated_at: 2026-11-29 02:05

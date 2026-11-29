@@ -1,0 +1,35 @@
+name: ScienceWorld
+description: Science experiments and reasoning tasks environment for testing AI
+  agent scientific reasoning capabilities, developed by the Allen Institute for
+  AI.
+source_url: https://sciworld.apps.allenai.org/
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - science
+  - reasoning
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  ScienceWorld is an environment for science experiments and reasoning tasks,
+  used to test AI agent scientific reasoning capabilities.
+
+
+  ## Features
+
+
+  - Science experiment simulation
+
+  - Scientific reasoning task testing
+
+  - AI agent capability evaluation
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Allen Institute for AI
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,34 @@
+name: Miradore
+description: Miradore is a device management service to keep device fleets
+  up-to-date and secure. The free plan offers basic features and secures
+  unlimited devices for free. It is a freemium, cloud-hosted endpoint management
+  platform.
+source_url: https://miradore.com
+category: MDM
+tags:
+  - freemium
+  - mdm
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Miradore is a device management service for securing and updating device
+  fleets.
+
+
+  ## Features
+
+
+  - Device fleet management and security
+
+  - Free plan: basic features, unlimited devices secured for free
+
+
+  ## Pricing
+
+
+  Freemium. Free plan includes basic features and unlimited devices.
+brand: Miradore
+updated_at: 2026-11-29 02:05

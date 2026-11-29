@@ -1,0 +1,33 @@
+name: VPNDetection
+description: VPN, proxy and hosting detection API for any IP address. The free
+  plan answers the VPN, Tor and relay flags, country and ASN, with no API key,
+  signup or monthly cap.
+source_url: https://vpndetection.com/
+category: AI Test Generation
+tags:
+  - API
+  - vpn-detection
+  - security
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  VPNDetection is a VPN, proxy, and hosting detection API.
+
+  ## Features
+
+  - VPN detection
+  - Proxy detection
+  - Hosting detection
+  - VPN, Tor and relay flags
+  - Country and ASN data
+  - No API key, signup, or monthly cap
+
+  ## Pricing
+
+  Free plan with no API key, signup or monthly cap.
+brand: VPNDetection
+brand_logo_url: https://vpndetection.com/favicon.ico
+updated_at: 2026-11-29 02:05

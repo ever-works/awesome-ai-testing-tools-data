@@ -1,0 +1,28 @@
+name: Inspector
+description: Inspector is a complete Real-Time monitoring dashboard in less than
+  one minute with a free forever tier. It is a freemium, cloud-hosted real-time
+  monitoring service.
+source_url: https://inspector.dev
+category: Real-time Monitoring
+tags:
+  - freemium
+  - real-time
+  - dashboard
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Inspector is a real-time monitoring dashboard.
+
+  ## Features
+
+  - Real-time monitoring dashboard
+  - Setup in less than one minute
+  - Free forever tier
+
+  ## Pricing
+
+  Freemium. Free forever tier available.
+brand: Inspector
+updated_at: 2026-11-29 02:05

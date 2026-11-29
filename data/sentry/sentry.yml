@@ -1,0 +1,28 @@
+name: Sentry
+description: Sentry tracks app exceptions in real-time and has a small free
+  plan. Free for 5k errors per month/ 1 user, unrestricted use if self-hosted.
+  It is open-source and cloud-hosted.
+source_url: https://sentry.io
+category: Error Tracking
+tags:
+  - open-source
+  - self-hosted
+  - error-tracking
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Sentry tracks app exceptions in real-time.
+
+  ## Features
+
+  - Real-time exception tracking
+  - Free for 5k errors per month/1 user
+  - Unrestricted use if self-hosted
+
+  ## Pricing
+
+  Open-source; free for 5k errors/month/1 user; unrestricted when self-hosted.
+brand: Sentry
+updated_at: 2026-11-29 02:05

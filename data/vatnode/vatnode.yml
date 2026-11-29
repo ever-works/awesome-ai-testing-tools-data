@@ -1,0 +1,32 @@
+name: vatnode
+description: EU VAT number validation REST API with VIES and national
+  tax-registry fallback, returning the official VIES consultation number for
+  audit records. Free tier of 100 validations/month, no credit card.
+source_url: https://vatnode.com/
+category: AI Test Generation
+tags:
+  - API
+  - vat
+  - validation
+  - vies
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  vatnode is an EU VAT number validation REST API.
+
+  ## Features
+
+  - EU VAT number validation
+  - VIES and national tax-registry fallback
+  - Official VIES consultation number for audit records
+  - Free tier: 100 validations/month
+  - No credit card
+
+  ## Pricing
+
+  Free tier of 100 validations/month, no credit card.
+brand: vatnode
+brand_logo_url: https://vatnode.com/favicon.ico
+updated_at: 2026-11-29 02:05

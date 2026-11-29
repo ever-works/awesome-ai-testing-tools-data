@@ -1,0 +1,28 @@
+name: Assertible
+description: Assertible is automated API testing and monitoring. It offers free
+  plans for teams and individuals. It is a freemium, cloud-hosted API testing
+  and monitoring platform.
+source_url: https://assertible.com
+category: API Testing
+tags:
+  - freemium
+  - api-testing
+  - monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Assertible is automated API testing and monitoring.
+
+  ## Features
+
+  - Automated API testing
+  - Monitoring
+  - Free plans for teams and individuals
+
+  ## Pricing
+
+  Freemium. Free plans available for teams and individuals.
+brand: Assertible
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,30 @@
+name: CraftMyPDF
+description: Auto-Generate PDF documents from reusable templates with a
+  drop-and-drop editor and a simple API. The free plan comes with 100 PDFs/month
+  and three templates.
+source_url: https://craftmypdf.com/
+category: AI Test Generation
+tags:
+  - API
+  - PDF
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  CraftMyPDF auto-generates PDF documents from reusable templates.
+
+  ## Features
+
+  - Auto-generate PDF documents
+  - Reusable templates
+  - Drop-and-drop editor
+  - Simple API
+  - Free plan: 100 PDFs/month and three templates
+
+  ## Pricing
+
+  Free plan comes with 100 PDFs/month and three templates.
+brand: CraftMyPDF
+brand_logo_url: https://craftmypdf.com/favicon.ico
+updated_at: 2026-11-29 02:05

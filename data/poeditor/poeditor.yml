@@ -1,0 +1,25 @@
+name: POEditor
+description: POEditor is a translation management platform. It is free up to
+  1000 strings. It is a freemium, cloud-hosted translation management platform.
+source_url: https://poeditor.com
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  POEditor is a translation management platform.
+
+  ## Features
+
+  - Free up to 1000 strings
+
+  ## Pricing
+
+  Freemium. Free tier allows up to 1000 strings.
+brand: POEditor
+updated_at: 2026-11-29 02:05

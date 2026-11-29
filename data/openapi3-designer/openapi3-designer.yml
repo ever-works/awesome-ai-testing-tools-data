@@ -1,0 +1,25 @@
+name: OpenAPI3 Designer
+description: Visually create Open API 3 definitions for free.
+source_url: https://api-designer.com/
+category: AI Test Generation
+tags:
+  - API
+  - design
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  OpenAPI3 Designer is a visual tool for creating OpenAPI 3 definitions.
+
+  ## Features
+
+  - Visually create Open API 3 definitions
+  - Free to use
+
+  ## Pricing
+
+  Free.
+brand: OpenAPI3 Designer
+brand_logo_url: https://api-designer.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,40 @@
+name: OpenAI Evals
+description: Framework for evaluating LLMs and an open-source registry of
+  benchmarks from OpenAI. No longer actively maintained for new evals, but still
+  widely used as a reference.
+source_url: https://github.com/openai/evals
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-evaluation
+  - benchmarks
+  - openai
+featured: false
+markdown: >-
+  # OpenAI Evals
+
+
+  ## Overview
+
+
+  OpenAI Evals is a framework for evaluating LLMs and an open-source registry of
+  benchmarks from OpenAI. No longer actively maintained for new evals, but still
+  widely used as a reference.
+
+
+  ## Features
+
+
+  - LLM evaluation framework
+
+  - Benchmark registry
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: OpenAI
+updated_at: 2026-11-29 02:05

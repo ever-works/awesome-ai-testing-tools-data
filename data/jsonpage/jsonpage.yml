@@ -1,0 +1,30 @@
+name: Jsonpage
+description: "Company data API for France and 13 other countries (SIREN, SIRET,
+  VAT check). Free plan: 1,000 requests per day, no credit card."
+source_url: https://jsonpage.com/
+category: AI Test Generation
+tags:
+  - API
+  - company-data
+  - vat
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Jsonpage is a company data API for France and 13 other countries.
+
+  ## Features
+
+  - Company data API
+  - SIREN, SIRET, VAT check
+  - France and 13 other countries
+  - Free plan: 1,000 requests per day
+  - No credit card
+
+  ## Pricing
+
+  Free plan: 1,000 requests per day, no credit card.
+brand: Jsonpage
+brand_logo_url: https://jsonpage.com/favicon.ico
+updated_at: 2026-11-29 02:05

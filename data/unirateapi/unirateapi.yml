@@ -1,0 +1,29 @@
+name: UniRateAPI
+description: Real-time exchange rates for 590+ currencies and crypto. Unlimited
+  API calls on the free plan, perfect for developers and finance apps.
+source_url: https://unirateapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - exchange-rates
+  - currency
+  - crypto
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  UniRateAPI provides real-time exchange rates for currencies and crypto.
+
+  ## Features
+
+  - Real-time exchange rates
+  - 590+ currencies and crypto
+  - Unlimited API calls on free plan
+
+  ## Pricing
+
+  Unlimited API calls on the free plan.
+brand: UniRateAPI
+brand_logo_url: https://unirateapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,27 @@
+name: Argos
+description: Open source visual testing for engineering teams.
+source_url: https://github.com/argos-ci/argos
+category: Visual AI Testing
+tags:
+  - open-core
+  - visual-testing
+  - engineering-teams
+featured: false
+markdown: |-
+  # Argos
+
+  ## Overview
+
+  Argos is an open source visual testing tool for engineering teams.
+
+  ## Features
+
+  - Visual testing
+  - For engineering teams
+  - Open source
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: Argos CI
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,29 @@
+name: ip2geo.dev
+description: IP geolocation API to convert IP addresses into location data
+  including city, country, timezone, ASN, and currency. The free plan includes
+  1,000 requests per month.
+source_url: https://ip2geo.dev/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  ip2geo.dev is an IP geolocation API.
+
+  ## Features
+
+  - Convert IP addresses to location data
+  - City, country, timezone, ASN, currency
+  - Free plan: 1,000 requests per month
+
+  ## Pricing
+
+  Free plan includes 1,000 requests per month.
+brand: ip2geo.dev
+brand_logo_url: https://ip2geo.dev/favicon.ico
+updated_at: 2026-11-29 02:05

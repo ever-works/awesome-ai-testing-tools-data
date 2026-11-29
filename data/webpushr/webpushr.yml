@@ -1,0 +1,28 @@
+name: Webpushr
+description: Webpushr provides web push notifications. It is free for up to
+  10,000 subscribers with unlimited push notifications and in-browser messaging.
+  It is a freemium, cloud-hosted web push notification service.
+source_url: https://webpushr.com
+category: Web Push Notifications
+tags:
+  - freemium
+  - push-notifications
+  - web
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Webpushr provides web push notifications.
+
+  ## Features
+
+  - Web push notifications
+  - Free for up to 10k subscribers
+  - Unlimited push notifications, in-browser messaging
+
+  ## Pricing
+
+  Freemium. Free for up to 10k subscribers with unlimited push notifications.
+brand: Webpushr
+updated_at: 2026-11-29 02:05

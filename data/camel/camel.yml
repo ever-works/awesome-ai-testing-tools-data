@@ -1,0 +1,46 @@
+name: CAMEL
+description: Open-source communicative agents framework for mind exploration of
+  large-scale language model society, featuring role-playing scenario testing,
+  multi-agent conversation analysis, task completion metrics, and emergent
+  behavior detection. Licensed under Apache 2.0.
+source_url: https://github.com/camel-ai/camel
+category: Open Source
+tags:
+  - open-source
+  - multi-agent
+  - role-playing
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CAMEL (Communicative Agents for "Mind" Exploration of Large Scale Language
+  Model Society) is an open-source framework for communicative agent research
+  and testing.
+
+
+  ## Features
+
+
+  - Role-playing scenario testing
+
+  - Multi-agent conversation analysis
+
+  - Task completion metrics
+
+  - Emergent behavior detection
+
+  - Communicative agent framework
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license. Repository:
+  https://github.com/camel-ai/camel
+brand: CAMEL-AI
+brand_logo_url: https://github.com/camel-ai/camel/raw/main/docs/_static/images/logo.png
+images:
+  - https://github.com/camel-ai/camel/raw/main/docs/_static/images/overview.png
+updated_at: 2026-11-29 02:05

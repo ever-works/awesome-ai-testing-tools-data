@@ -1,0 +1,28 @@
+name: Steel Browser
+description: Open-source browser API for AI agents.
+source_url: https://github.com/steel-dev/steel-browser
+category: Browser Automation for AI Agents
+tags:
+  - open-source
+  - browser-api
+  - ai-agents
+  - headless-browser
+featured: false
+markdown: |-
+  # Steel Browser
+
+  ## Overview
+
+  Steel Browser is an open-source browser API for AI agents.
+
+  ## Features
+
+  - Browser API for AI agents
+  - Open source
+  - Headless browser
+
+  ## Pricing
+
+  Free and open source.
+brand: Steel Dev
+updated_at: 2026-11-29 02:05

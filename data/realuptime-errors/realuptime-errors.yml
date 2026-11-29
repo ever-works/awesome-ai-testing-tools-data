@@ -1,0 +1,30 @@
+name: RealUptime Errors
+description: RealUptime Errors provides error tracking that works with Sentry
+  SDKs. Free for 10,000 events a month with 14-day retention; past the cap,
+  events are refused and counted, never billed. It is a freemium, cloud-hosted
+  error tracking service.
+source_url: https://realuptime.com
+category: Error Tracking
+tags:
+  - freemium
+  - sentry
+  - error-tracking
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  RealUptime Errors provides error tracking compatible with Sentry SDKs.
+
+  ## Features
+
+  - Error tracking
+  - Sentry SDK compatible
+  - Free for 10,000 events/month with 14-day retention
+  - Events refused and counted past cap, never billed
+
+  ## Pricing
+
+  Freemium. Free tier includes 10,000 events/month.
+brand: RealUptime
+updated_at: 2026-11-29 02:05

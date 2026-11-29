@@ -1,0 +1,38 @@
+name: ReportPortal
+description: Open source results management with ML-based failure clustering.
+source_url: https://github.com/reportportal/reportportal
+category: Test Analytics and Triage
+tags:
+  - open-core
+  - results-management
+  - ml-failure-clustering
+  - test-analytics
+featured: false
+markdown: >-
+  # ReportPortal
+
+
+  ## Overview
+
+
+  ReportPortal is an open source results management platform with ML-based
+  failure clustering.
+
+
+  ## Features
+
+
+  - Results management
+
+  - ML-based failure clustering
+
+  - Test analytics
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+updated_at: 2026-11-29 02:05

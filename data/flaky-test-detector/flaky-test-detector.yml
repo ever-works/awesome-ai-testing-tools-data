@@ -1,0 +1,45 @@
+name: flaky-test-detector
+description: AI agent skill that detects, analyzes, and eliminates flaky tests
+  across any test runner. Compatible with opencode, Claude Code, Cursor,
+  Windsurf, and GitHub Copilot.
+source_url: https://github.com/sametcelikbicak/flaky-test-detector
+category: Test Analytics and Triage
+tags:
+  - open-source
+  - flaky-test-detection
+  - ai-agent-skill
+  - test-runner
+featured: false
+markdown: >-
+  # flaky-test-detector
+
+
+  ## Overview
+
+
+  flaky-test-detector is an AI agent skill that detects, analyzes, and
+  eliminates flaky tests across any test runner. Compatible with opencode,
+  Claude Code, Cursor, Windsurf, and GitHub Copilot.
+
+
+  ## Features
+
+
+  - Flaky test detection
+
+  - Flaky test analysis
+
+  - Flaky test elimination
+
+  - Cross-test-runner support
+
+  - Compatible with opencode, Claude Code, Cursor, Windsurf, GitHub Copilot
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

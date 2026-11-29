@@ -1,0 +1,27 @@
+name: Bugsnag
+description: Bugsnag provides exception and error monitoring. Free for up to
+  2,000 errors/month after the initial trial. It is a freemium, cloud-hosted
+  error monitoring platform.
+source_url: https://www.bugsnag.com
+category: Error Tracking
+tags:
+  - freemium
+  - error-tracking
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Bugsnag provides exception and error monitoring.
+
+  ## Features
+
+  - Exception monitoring
+  - Error tracking
+  - Free for up to 2,000 errors/month after trial
+
+  ## Pricing
+
+  Freemium. Free tier allows up to 2,000 errors/month after initial trial.
+brand: Bugsnag
+updated_at: 2026-11-29 02:05

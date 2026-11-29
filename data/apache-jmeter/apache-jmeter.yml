@@ -1,0 +1,35 @@
+name: Apache JMeter
+description: Comprehensive testing tool for load testing and performance
+  measurement, supporting GUI and CLI modes with extensive protocol support.
+source_url: https://jmeter.apache.org/
+category: Performance Testing
+tags:
+  - load testing
+  - performance
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  Apache JMeter is a comprehensive testing tool for load testing and performance
+  measurement, supporting GUI and CLI modes with extensive protocol support.
+
+
+  ## Features
+
+
+  - GUI and CLI modes
+
+  - Protocol support
+
+  - Distributed testing
+
+  - Extensive plugins
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Apache
+updated_at: 2026-11-29 02:05

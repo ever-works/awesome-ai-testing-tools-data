@@ -1,0 +1,27 @@
+name: Jitpack
+description: Maven repository for JVM and Android projects on GitHub, free for
+  public projects.
+source_url: https://jitpack.io/
+category: Artifact Repos
+tags:
+  - package-management
+  - repository
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Jitpack is a Maven repository for JVM and Android projects on GitHub.
+
+  ## Features
+
+  - Maven repository for JVM and Android projects
+  - GitHub integration
+  - Free for public projects
+
+  ## Pricing
+
+  Free for public projects.
+brand: Jitpack
+brand_logo_url: https://jitpack.io/favicon.ico
+updated_at: 2026-11-29 02:05

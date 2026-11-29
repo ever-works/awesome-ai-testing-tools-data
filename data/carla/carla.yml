@@ -1,0 +1,33 @@
+name: CARLA
+description: Autonomous driving simulation platform, providing an open-source
+  simulator for autonomous driving research and testing.
+source_url: https://carla.org/
+category: Testing AI Agents & LLM Apps
+tags:
+  - simulation
+  - autonomous vehicles
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  CARLA is an open-source autonomous driving simulation platform for autonomous
+  driving research and testing.
+
+
+  ## Features
+
+
+  - Autonomous driving simulation
+
+  - Open-source simulator
+
+  - Autonomous vehicle testing
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: CARLA
+updated_at: 2026-11-29 02:05

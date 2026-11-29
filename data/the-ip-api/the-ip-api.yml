@@ -1,0 +1,29 @@
+name: The IP API
+description: IP Geolocation API with 1000 free requests / day. Provides
+  information about the location of an IP address, including country, city,
+  region, and more.
+source_url: https://theipapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  The IP API is an IP geolocation API.
+
+  ## Features
+
+  - IP geolocation API
+  - Country, city, region information
+  - 1000 free requests per day
+
+  ## Pricing
+
+  1000 free requests per day.
+brand: The IP API
+brand_logo_url: https://theipapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

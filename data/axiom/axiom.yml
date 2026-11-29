@@ -1,0 +1,30 @@
+name: Axiom
+description: Axiom stores up to 0.5 TB of logs with 30-day retention. Includes
+  integrations with platforms like Vercel and advanced data querying with
+  email/Discord notifiers. It is a freemium, cloud-hosted log management and
+  observability platform.
+source_url: https://axiom.co
+category: Log Management
+tags:
+  - freemium
+  - logs
+  - cloud
+  - observability
+featured: false
+markdown: |
+  ## Overview
+
+  Axiom is a log management and observability platform.
+
+  ## Features
+
+  - Store up to 0.5 TB of logs with 30-day retention
+  - Integrations with platforms like Vercel
+  - Advanced data querying
+  - Email and Discord notifiers
+
+  ## Pricing
+
+  Freemium. Free tier includes 0.5 TB storage with 30-day retention.
+brand: Axiom
+updated_at: 2026-11-29 02:05

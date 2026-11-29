@@ -1,0 +1,26 @@
+name: instatus
+description: instatus gets you a beautiful status page in 10 seconds. Free
+  forever with unlimited subs and unlimited teams. It is a free, cloud-hosted
+  status page service.
+source_url: https://instatus.com
+category: Status Page
+tags:
+  - free
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  instatus provides status pages in 10 seconds.
+
+  ## Features
+
+  - Status page creation
+  - Free forever with unlimited subscribers and teams
+
+  ## Pricing
+
+  Free forever.
+brand: instatus
+updated_at: 2026-11-29 02:05

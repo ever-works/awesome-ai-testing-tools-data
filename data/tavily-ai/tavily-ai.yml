@@ -1,0 +1,33 @@
+name: Tavily AI
+description: API for online search and rapid insights and comprehensive
+  research, with the capability of organization of research results. 1000
+  request/month for the Free tier with No credit card required.
+source_url: https://tavily.com/
+category: AI Test Generation
+tags:
+  - API
+  - search
+  - research
+  - ai-powered
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Tavily AI is an API for online search and rapid insights.
+
+  ## Features
+
+  - Online search API
+  - Rapid insights
+  - Comprehensive research
+  - Organization of research results
+  - Free tier: 1000 requests/month
+  - No credit card required
+
+  ## Pricing
+
+  Free tier: 1000 requests/month with no credit card required.
+brand: Tavily AI
+brand_logo_url: https://tavily.com/favicon.ico
+updated_at: 2026-11-29 02:05

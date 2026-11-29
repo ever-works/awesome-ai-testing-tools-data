@@ -1,0 +1,30 @@
+name: ipapi.is
+description: A reliable IP Address API from Developers for Developers with the
+  best Hosting Detection capabilities that exist. The free plan offers 1000
+  lookups without signup.
+source_url: https://ipapi.is/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - hosting-detection
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  ipapi.is is a reliable IP Address API with hosting detection capabilities.
+
+  ## Features
+
+  - IP address API
+  - Hosting detection
+  - Free plan: 1000 lookups without signup
+
+  ## Pricing
+
+  Free plan offers 1000 lookups without signup.
+brand: ipapi.is
+brand_logo_url: https://ipapi.is/favicon.ico
+updated_at: 2026-11-29 02:05

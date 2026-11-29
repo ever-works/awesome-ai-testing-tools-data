@@ -1,0 +1,28 @@
+name: IPTrace
+description: An embarrassingly simple API that provides your business with
+  reliable and helpful IP geolocation data with 50,000 free lookups per month.
+source_url: https://iptrace.io/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IPTrace is a simple API for IP geolocation data.
+
+  ## Features
+
+  - IP geolocation data
+  - Simple API
+  - 50,000 free lookups per month
+
+  ## Pricing
+
+  50,000 free lookups per month.
+brand: IPTrace
+brand_logo_url: https://iptrace.io/favicon.ico
+updated_at: 2026-11-29 02:05

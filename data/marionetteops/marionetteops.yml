@@ -1,0 +1,36 @@
+name: MarionetteOps
+description: MarionetteOps provides server monitoring, public status pages, and
+  service uptime monitoring. It is a freemium, cloud-hosted monitoring service.
+source_url: https://marionetteops.com
+category: Server Monitoring
+tags:
+  - freemium
+  - server-monitoring
+  - status-page
+  - uptime
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  MarionetteOps provides server monitoring, public status pages, and service
+  uptime monitoring.
+
+
+  ## Features
+
+
+  - Server monitoring
+
+  - Public status pages
+
+  - Uptime monitoring
+
+
+  ## Pricing
+
+
+  Freemium.
+brand: MarionetteOps
+updated_at: 2026-11-29 02:05

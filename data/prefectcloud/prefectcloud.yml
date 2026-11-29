@@ -1,0 +1,36 @@
+name: PrefectCloud
+description: A complete platform for dataflow automation. Free plan includes 5
+  deployed workflows and 500 minutes of serverless compute credits per month.
+source_url: https://www.prefect.io/
+category: AI Test Generation
+tags:
+  - workflows
+  - dataflow
+  - automation
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PrefectCloud is a complete platform for dataflow automation.
+
+
+  ## Features
+
+
+  - Dataflow automation platform
+
+  - Free plan: 5 deployed workflows
+
+  - 500 minutes of serverless compute credits per month
+
+
+  ## Pricing
+
+
+  Free plan includes 5 deployed workflows and 500 minutes of serverless compute
+  credits per month.
+brand: Prefect
+brand_logo_url: https://www.prefect.io/favicon.ico
+updated_at: 2026-11-29 02:05

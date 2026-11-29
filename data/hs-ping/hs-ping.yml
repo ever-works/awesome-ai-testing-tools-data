@@ -1,0 +1,29 @@
+name: HS Ping
+description: A multi-country HS (Harmonized System) and HTS (Harmonized Tariff
+  System) code lookup API, with a free plan offering 100 lookups/day.
+source_url: https://hsping.com/
+category: AI Test Generation
+tags:
+  - API
+  - customs
+  - tariff
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  HS Ping is a multi-country HS and HTS code lookup API.
+
+  ## Features
+
+  - HS (Harmonized System) code lookup
+  - HTS (Harmonized Tariff System) code lookup
+  - Multi-country support
+  - Free plan: 100 lookups/day
+
+  ## Pricing
+
+  Free plan offering 100 lookups/day.
+brand: HS Ping
+brand_logo_url: https://hsping.com/favicon.ico
+updated_at: 2026-11-29 02:05

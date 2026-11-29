@@ -1,0 +1,31 @@
+name: Publora
+description: "Publishing API: post or schedule to 10 social networks with one
+  HTTPS call, or from an AI agent over MCP. Free forever: 15 posts/month, 3
+  connected accounts, all networks except X."
+source_url: https://publora.com/
+category: AI Test Generation
+tags:
+  - API
+  - social-media
+  - publishing
+  - ai-agents
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Publora is a publishing API for social networks.
+
+  ## Features
+
+  - Post or schedule to 10 social networks with one HTTPS call
+  - AI agent integration over MCP
+  - Free forever: 15 posts/month, 3 connected accounts
+  - All networks except X
+
+  ## Pricing
+
+  Free forever: 15 posts/month, 3 connected accounts, all networks except X.
+brand: Publora
+brand_logo_url: https://publora.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,37 @@
+name: DistApp
+description: DistApp manages and distributes Android, iOS, and Desktop apps,
+  useful for testers or self-distribution. It offers a free tier with 2 apps, 1
+  org, 100 MB storage, and unlimited downloads, and can also be self-hosted.
+source_url: https://distapp.io
+category: Mobile App Distribution
+tags:
+  - freemium
+  - self-hosted
+  - android
+  - ios
+  - desktop
+featured: false
+markdown: >
+  ## Overview
+
+
+  DistApp manages and distributes Android, iOS, and Desktop apps for testers or
+  self-distribution.
+
+
+  ## Features
+
+
+  - Manage and distribute Android, iOS, and Desktop apps
+
+  - Free tier: 2 apps, 1 org, 100 MB storage, unlimited downloads
+
+  - Self-hosting option available
+
+
+  ## Pricing
+
+
+  Freemium with a free tier; self-hosted option available.
+brand: DistApp
+updated_at: 2026-11-29 02:05

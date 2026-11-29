@@ -1,0 +1,28 @@
+name: Jamf
+description: Jamf provides device management for iPads, iPhones, and Macs, with
+  three devices free. It is a freemium, cloud-hosted Apple device management
+  platform.
+source_url: https://www.jamf.com
+category: MDM
+tags:
+  - freemium
+  - ios
+  - macos
+  - mdm
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Jamf is a device management platform for iPads, iPhones, and Macs.
+
+  ## Features
+
+  - Device management for iPads, iPhones, and Macs
+  - Three devices free
+
+  ## Pricing
+
+  Freemium. Free tier covers three devices.
+brand: Jamf
+updated_at: 2026-11-29 02:05

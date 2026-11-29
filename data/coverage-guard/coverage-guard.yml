@@ -1,0 +1,46 @@
+name: coverage-guard
+description: AI agent skill that enforces 100% test coverage for any
+  JavaScript/TypeScript project. Works with Vitest, Jest, react-scripts, and
+  more. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub
+  Copilot.
+source_url: https://github.com/sametcelikbicak/coverage-guard
+category: Code Coverage with AI
+tags:
+  - open-source
+  - test-coverage
+  - ai-agent-skill
+  - javascript
+  - typescript
+featured: false
+markdown: >-
+  # coverage-guard
+
+
+  ## Overview
+
+
+  coverage-guard is an AI agent skill that enforces 100% test coverage for any
+  JavaScript/TypeScript project. Works with Vitest, Jest, react-scripts, and
+  more. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub
+  Copilot.
+
+
+  ## Features
+
+
+  - 100% test coverage enforcement
+
+  - JavaScript/TypeScript support
+
+  - Vitest, Jest, react-scripts compatibility
+
+  - Compatible with opencode, Claude Code, Cursor, Windsurf, GitHub Copilot
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,26 @@
+name: PageCrawl
+description: PageCrawl monitors website changes, free for up to 6 monitors with
+  daily checks. It is a freemium, cloud-hosted website change monitoring
+  service.
+source_url: https://pagecrawl.io
+category: Change Monitoring
+tags:
+  - freemium
+  - website-change
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  PageCrawl monitors website changes.
+
+  ## Features
+
+  - Website change monitoring
+  - Free for up to 6 monitors with daily checks
+
+  ## Pricing
+
+  Freemium. Free tier includes 6 monitors with daily checks.
+brand: PageCrawl
+updated_at: 2026-11-29 02:05

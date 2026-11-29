@@ -1,0 +1,43 @@
+name: coderabbit.ai
+description: AI-powered code review tool that integrates with GitHub/GitLab.
+  Free tier includes 200 files/hour, 3 reviews per hour, and 50
+  conversations/hour. Free forever for open source projects.
+source_url: https://coderabbit.ai/
+category: AI Test Generation
+tags:
+  - ai-powered
+  - free-plan
+  - github
+  - gitlab
+featured: false
+markdown: >-
+  ## Overview
+
+
+  coderabbit.ai is an AI-powered code review tool that integrates with GitHub
+  and GitLab.
+
+
+  ## Features
+
+
+  - AI-powered code review
+
+  - Integrates with GitHub and GitLab
+
+  - Free tier: 200 files/hour, 3 reviews per hour, 50 conversations/hour
+
+  - Free forever for open source projects
+
+  - Pull request review automation
+
+
+  ## Pricing
+
+
+  Free tier available. Free forever for open source projects. Paid plans for
+  additional capacity.
+brand: coderabbit.ai
+brand_logo_url: https://coderabbit.ai/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,32 @@
+name: kogiQA
+description: A web UI automation tool that functions without the need for
+  selectors. Every developer gets 500 actions per month for free.
+source_url: https://kogiqa.com/
+category: AI Test Generation
+tags:
+  - AI-Powered
+  - Free Plan
+  - Web Testing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  kogiQA is a web UI automation tool that functions without the need for
+  selectors, making test creation more resilient to UI changes.
+
+
+  ## Features
+
+
+  - Web UI automation without selectors
+
+  - 500 actions per month free for every developer
+
+
+  ## Pricing
+
+
+  Free tier includes 500 actions per month.
+brand: kogiQA
+updated_at: 2026-11-29 02:05

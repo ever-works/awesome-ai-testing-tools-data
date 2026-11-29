@@ -1,0 +1,27 @@
+name: Financial Data
+description: Stock market and financial data API. Free plan allows 300 requests per day.
+source_url: https://financialdatapro.com/
+category: AI Test Generation
+tags:
+  - API
+  - financial
+  - stock-market
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Financial Data is a stock market and financial data API.
+
+  ## Features
+
+  - Stock market data
+  - Financial data
+  - Free plan: 300 requests per day
+
+  ## Pricing
+
+  Free plan allows 300 requests per day.
+brand: Financial Data
+brand_logo_url: https://financialdatapro.com/favicon.ico
+updated_at: 2026-11-29 02:05

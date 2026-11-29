@@ -1,0 +1,29 @@
+name: OCR.Space
+description: An OCR API parses image and pdf files that return the text results
+  in JSON format. 25,000 requests per month are free and a 1MB file size limit.
+source_url: https://ocr.space/
+category: AI Test Generation
+tags:
+  - API
+  - ocr
+  - pdf
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  OCR.Space is an OCR API that parses image and PDF files.
+
+  ## Features
+
+  - OCR API for images and PDFs
+  - Returns text results in JSON
+  - 25,000 requests per month free
+  - 1MB file size limit
+
+  ## Pricing
+
+  25,000 requests per month are free.
+brand: OCR.Space
+brand_logo_url: https://ocr.space/favicon.ico
+updated_at: 2026-11-29 02:05

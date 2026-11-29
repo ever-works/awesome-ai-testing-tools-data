@@ -1,0 +1,33 @@
+name: OnlineOrNot
+description: OnlineOrNot provides uptime monitoring for websites and APIs,
+  monitoring for cron jobs and scheduled tasks. Also provides status pages. The
+  first five checks with a 3-minute interval are free. The free tier sends
+  alerts via Slack, Discord, and Email. It is a freemium, cloud-hosted uptime
+  monitoring service.
+source_url: https://onlineornot.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - api-monitoring
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  OnlineOrNot provides uptime monitoring for websites and APIs.
+
+  ## Features
+
+  - Uptime monitoring for websites and APIs
+  - Cron job and scheduled task monitoring
+  - Status pages
+  - First five checks with 3-minute interval free
+  - Alerts via Slack, Discord, Email
+
+  ## Pricing
+
+  Freemium. First five checks free with 3-minute interval.
+brand: OnlineOrNot
+updated_at: 2026-11-29 02:05

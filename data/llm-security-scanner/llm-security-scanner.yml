@@ -1,0 +1,41 @@
+name: llm-security-scanner
+description: Red-team toolkit with OWASP LLM Top 10 alignment and Turkish payload library.
+source_url: https://github.com/tugkanboz/llm-security-scanner
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-security
+  - red-team
+  - owasp-llm-top-10
+  - turkish-payload
+featured: false
+markdown: >-
+  # llm-security-scanner
+
+
+  ## Overview
+
+
+  llm-security-scanner is a red-team toolkit with OWASP LLM Top 10 alignment and
+  Turkish payload library.
+
+
+  ## Features
+
+
+  - LLM security testing
+
+  - Red teaming
+
+  - OWASP LLM Top 10 alignment
+
+  - Turkish payload library
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

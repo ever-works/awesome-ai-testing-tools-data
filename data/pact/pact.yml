@@ -1,0 +1,28 @@
+name: Pact
+description: Contract testing framework for microservices and API consumers.
+source_url: https://docs.pact.io/
+category: Mock and Service Virtualization
+tags:
+  - open-source
+  - contract-testing
+  - microservices
+  - api-consumers
+featured: false
+markdown: |-
+  # Pact
+
+  ## Overview
+
+  Pact is a contract testing framework for microservices and API consumers.
+
+  ## Features
+
+  - Contract testing
+  - Microservices support
+  - API consumer testing
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

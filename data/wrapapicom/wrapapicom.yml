@@ -1,0 +1,25 @@
+name: wrapapi.com
+description: Turn any website into a parameterized API. 30k API calls per month.
+source_url: https://wrapapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - web-scraping
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  wrapapi.com turns any website into a parameterized API.
+
+  ## Features
+
+  - Turn any website into parameterized API
+  - 30k API calls per month
+
+  ## Pricing
+
+  30k API calls per month.
+brand: wrapapi.com
+brand_logo_url: https://wrapapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,27 @@
+name: JSON to Table
+description: Convert JSON into an interactive table for quick viewing, editing,
+  and sharing online.
+source_url: https://json-to-table.com/
+category: AI Test Generation
+tags:
+  - API
+  - json
+  - data-visualization
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  JSON to Table converts JSON into an interactive table.
+
+  ## Features
+
+  - Convert JSON to interactive table
+  - Quick viewing, editing, and sharing
+
+  ## Pricing
+
+  Free.
+brand: JSON to Table
+brand_logo_url: https://json-to-table.com/favicon.ico
+updated_at: 2026-11-29 02:05

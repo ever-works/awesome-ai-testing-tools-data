@@ -1,0 +1,45 @@
+name: StructEval
+description: Benchmark for structured-output generation and cross-format
+  conversion across text and renderable formats, with syntax, structural, and
+  visual-fidelity checks. Open-source project hosted on GitHub under the
+  TIGER-AI-Lab organization.
+source_url: https://github.com/TIGER-AI-Lab/StructEval
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - LLM-evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  StructEval is an open-source benchmark for evaluating structured-output
+  generation and cross-format conversion across text and renderable formats.
+
+
+  ## Features
+
+
+  - Syntax checks for structured outputs
+
+  - Structural validation across formats
+
+  - Visual-fidelity checks for renderable formats
+
+  - Cross-format conversion evaluation
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/TIGER-AI-Lab/StructEval
+brand: TIGER-AI-Lab
+images: []
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,41 @@
+name: timezone.io
+description: Current time, UTC offset and DST for any time zone or IP address,
+  compatible with the shut-down WorldTimeAPI (clients only change the host).
+  Free with no API key or sign-up, 60 requests/minute per IP, over HTTPS or
+  plain HTTP.
+source_url: https://timezone.io/
+category: AI Test Generation
+tags:
+  - API
+  - timezone
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  timezone.io provides current time, UTC offset, and DST for any time zone or IP
+  address.
+
+
+  ## Features
+
+
+  - Current time, UTC offset, and DST
+
+  - Compatible with WorldTimeAPI
+
+  - Free with no API key or sign-up
+
+  - 60 requests/minute per IP
+
+  - HTTPS or plain HTTP
+
+
+  ## Pricing
+
+
+  Free with no API key or sign-up.
+brand: timezone.io
+brand_logo_url: https://timezone.io/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,37 @@
+name: EvoSuite
+description: Open source tool that generates JUnit tests using evolutionary and
+  genetic search-based algorithms for Java.
+source_url: https://github.com/EvoSuite/evosuite
+category: AI Test Generation
+tags:
+  - open-source
+  - test-generation
+  - java
+  - junit
+featured: false
+markdown: >-
+  # EvoSuite
+
+
+  ## Overview
+
+
+  EvoSuite generates JUnit tests using evolutionary and genetic search-based
+  algorithms for Java.
+
+
+  ## Features
+
+
+  - JUnit test generation for Java
+
+  - Evolutionary and genetic search-based algorithms
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

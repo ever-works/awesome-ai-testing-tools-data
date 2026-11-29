@@ -1,0 +1,43 @@
+name: MASON
+description: Open-source multi-agent simulation toolkit with testing
+  capabilities for agent-based modeling and simulation, developed at George
+  Mason University. Licensed under Apache 2.0.
+source_url: https://cs.gmu.edu/~eclab/projects/mason/
+category: Multi-Agent Testing Frameworks
+tags:
+  - open-source
+  - simulation
+  - java
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MASON is an open-source multi-agent simulation toolkit with testing
+  capabilities for agent-based modeling.
+
+
+  ## Features
+
+
+  - Multi-agent simulation toolkit
+
+  - Testing capabilities for agent systems
+
+  - Fast discrete-event simulation
+
+  - Visualization tools
+
+  - Geographic information systems integration
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license.
+brand: George Mason University
+brand_logo_url: https://cs.gmu.edu/~eclab/projects/mason/images/mason-logo.png
+images:
+  - https://cs.gmu.edu/~eclab/projects/mason/images/mason-screenshot.png
+updated_at: 2026-11-29 02:05

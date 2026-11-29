@@ -1,0 +1,30 @@
+name: Skyvern
+description: Automate browser-based workflows using LLMs and computer vision.
+source_url: https://github.com/Skyvern-AI/skyvern
+category: Browser Automation for AI Agents
+tags:
+  - open-core
+  - browser-automation
+  - llm
+  - computer-vision
+  - workflow-automation
+featured: false
+markdown: |-
+  # Skyvern
+
+  ## Overview
+
+  Skyvern automates browser-based workflows using LLMs and computer vision.
+
+  ## Features
+
+  - Browser-based workflow automation
+  - LLM-powered
+  - Computer vision
+  - Open source
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: Skyvern AI
+updated_at: 2026-11-29 02:05

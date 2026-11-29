@@ -1,0 +1,28 @@
+name: UptimeToolbox
+description: UptimeToolbox provides free monitoring for five websites, 3-minute
+  intervals, public status page. It is a freemium, cloud-hosted uptime
+  monitoring service.
+source_url: https://uptimetoolbox.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  UptimeToolbox provides free monitoring for websites.
+
+  ## Features
+
+  - Free monitoring for five websites
+  - 3-minute intervals
+  - Public status page
+
+  ## Pricing
+
+  Freemium. Free tier includes 5 websites with 3-minute intervals.
+brand: UptimeToolbox
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,28 @@
+name: Pingzo
+description: Pingzo offers a free tier with 1 uptime/API monitor with 15-minute
+  check intervals and instant email alerts. It is a freemium, cloud-hosted
+  uptime monitoring service.
+source_url: https://pingzo.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - api-monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Pingzo offers uptime/API monitoring.
+
+  ## Features
+
+  - Free tier: 1 uptime/API monitor
+  - 15-minute check intervals
+  - Instant email alerts
+
+  ## Pricing
+
+  Freemium. Free tier includes 1 monitor with 15-minute check intervals.
+brand: Pingzo
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,28 @@
+name: Perfecto
+description: Cloud testing platform with self-healing locators.
+source_url: https://www.perforce.com/products/perfecto
+category: Self-Healing E2E Tests
+tags:
+  - commercial
+  - cloud-testing
+  - self-healing
+  - device-cloud
+featured: false
+markdown: |-
+  # Perfecto
+
+  ## Overview
+
+  Perfecto is a cloud testing platform with self-healing locators.
+
+  ## Features
+
+  - Cloud testing platform
+  - Self-healing locators
+  - Real device cloud
+
+  ## Pricing
+
+  Commercial (paid).
+brand: Perforce
+updated_at: 2026-11-29 02:05

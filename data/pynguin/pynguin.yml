@@ -1,0 +1,37 @@
+name: Pynguin
+description: Open source automated unit test generation for Python via
+  evolutionary algorithms, from Saarland University.
+source_url: https://github.com/se2p/pynguin
+category: AI Test Generation
+tags:
+  - open-source
+  - test-generation
+  - python
+  - unit-testing
+featured: false
+markdown: >-
+  # Pynguin
+
+
+  ## Overview
+
+
+  Pynguin is automated unit test generation for Python via evolutionary
+  algorithms, from Saarland University.
+
+
+  ## Features
+
+
+  - Automated unit test generation for Python
+
+  - Evolutionary algorithm-based test generation
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

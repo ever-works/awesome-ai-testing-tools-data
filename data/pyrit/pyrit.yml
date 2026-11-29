@@ -1,0 +1,30 @@
+name: PyRIT
+description: Microsoft's Python Risk Identification Tool for generative AI.
+source_url: https://github.com/microsoft/PyRIT
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - generative-ai-security
+  - microsoft
+  - risk-identification
+featured: false
+markdown: |-
+  # PyRIT
+
+  ## Overview
+
+  PyRIT is Microsoft's Python Risk Identification Tool for generative AI.
+
+  ## Features
+
+  - Generative AI security
+  - Risk identification
+  - Python framework
+  - Microsoft
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: Microsoft
+updated_at: 2026-11-29 02:05

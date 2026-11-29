@@ -1,0 +1,46 @@
+name: Twinbay
+description: Stateful copies of third-party APIs (Shopify, Slack, Zendesk and
+  ten more) for testing AI agents. A model compiles outcomes you write in plain
+  language into checks, and Twinbay grades the agent's captured API calls
+  against them.
+source_url: https://twinbay.ai
+category: Mock and Service Virtualization
+tags:
+  - open-core
+  - api-mocking
+  - ai-agent-testing
+  - third-party-apis
+featured: false
+markdown: >-
+  # Twinbay
+
+
+  ## Overview
+
+
+  Twinbay provides stateful copies of third-party APIs (Shopify, Slack, Zendesk
+  and ten more) for testing AI agents. A model compiles outcomes you write in
+  plain language into checks, and Twinbay grades the agent's captured API calls
+  against them.
+
+
+  ## Features
+
+
+  - Stateful API copies
+
+  - Third-party API simulation
+
+  - AI agent testing
+
+  - Plain language outcome compilation
+
+  - API call grading
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Twinbay
+updated_at: 2026-11-29 02:05

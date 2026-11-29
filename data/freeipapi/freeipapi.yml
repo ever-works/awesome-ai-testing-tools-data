@@ -1,0 +1,28 @@
+name: FreeIPAPI
+description: Free, Fast and Reliable IP Geolocation API for commercial and
+  non-commercial users available in JSON.
+source_url: https://freeipapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  FreeIPAPI is a free, fast, and reliable IP geolocation API.
+
+  ## Features
+
+  - IP geolocation API
+  - Commercial and non-commercial use
+  - JSON response
+
+  ## Pricing
+
+  Free.
+brand: FreeIPAPI
+brand_logo_url: https://freeipapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

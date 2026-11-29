@@ -1,0 +1,44 @@
+name: QA.tech
+description: AI testing agent that verifies every pull request with exploratory
+  and end-to-end tests across web, mobile, and APIs, before or after merge.
+source_url: https://qa.tech/
+category: Autonomous QA Agents
+tags:
+  - commercial
+  - autonomous-qa
+  - pr-verification
+  - e2e-testing
+  - api-testing
+featured: false
+markdown: >-
+  # QA.tech
+
+
+  ## Overview
+
+
+  QA.tech is an AI testing agent that verifies every pull request with
+  exploratory and end-to-end tests across web, mobile, and APIs, before or after
+  merge.
+
+
+  ## Features
+
+
+  - AI testing agent
+
+  - Pull request verification
+
+  - Exploratory and end-to-end tests
+
+  - Web, mobile, and API testing
+
+  - Pre- and post-merge testing
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: QA.tech
+updated_at: 2026-11-29 02:05

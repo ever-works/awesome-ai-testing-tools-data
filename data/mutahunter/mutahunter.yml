@@ -1,0 +1,29 @@
+name: Mutahunter
+description: LLM-based mutation testing for stronger test suites.
+source_url: https://github.com/codeintegrity-ai/mutahunter
+category: Code Coverage with AI
+tags:
+  - open-source
+  - mutation-testing
+  - llm-based
+  - test-suites
+featured: false
+markdown: |-
+  # Mutahunter
+
+  ## Overview
+
+  Mutahunter is an LLM-based mutation testing tool for stronger test suites.
+
+  ## Features
+
+  - Mutation testing
+  - LLM-based
+  - Test suite strengthening
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: Code Integrity AI
+updated_at: 2026-11-29 02:05

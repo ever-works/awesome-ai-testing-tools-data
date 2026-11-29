@@ -1,0 +1,40 @@
+name: Playwright CLI
+description: Token-efficient CLI for coding agents like Claude Code and GitHub
+  Copilot, with installable skills.
+source_url: https://github.com/microsoft/playwright-cli
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - cli
+  - mcp
+  - playwright
+featured: false
+markdown: >-
+  # Playwright CLI
+
+
+  ## Overview
+
+
+  Playwright CLI is a token-efficient CLI for coding agents like Claude Code and
+  GitHub Copilot, with installable skills.
+
+
+  ## Features
+
+
+  - Token-efficient CLI
+
+  - For coding agents (Claude Code, GitHub Copilot)
+
+  - Installable skills
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Microsoft
+updated_at: 2026-11-29 02:05

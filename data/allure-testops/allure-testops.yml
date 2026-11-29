@@ -1,0 +1,37 @@
+name: Allure TestOps
+description: Test management with AI-driven analytics and flaky detection.
+source_url: https://qameta.io/
+category: Test Analytics and Triage
+tags:
+  - commercial
+  - test-management
+  - ai-analytics
+  - flaky-detection
+featured: false
+markdown: >-
+  # Allure TestOps
+
+
+  ## Overview
+
+
+  Allure TestOps is a test management platform with AI-driven analytics and
+  flaky detection.
+
+
+  ## Features
+
+
+  - Test management
+
+  - AI-driven analytics
+
+  - Flaky test detection
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: Qameta
+updated_at: 2026-11-29 02:05

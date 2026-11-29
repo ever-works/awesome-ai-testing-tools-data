@@ -1,0 +1,30 @@
+name: What Is My IP
+description: A free service to check your public IPv4 and IPv6 address and
+  related request data through an API with different output formats for
+  automation, scripts, and network troubleshooting.
+source_url: https://www.whatismyip.com/
+category: AI Test Generation
+tags:
+  - API
+  - ip
+  - network
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  What Is My IP is a free service to check public IP addresses.
+
+  ## Features
+
+  - Check public IPv4 and IPv6 address
+  - Related request data
+  - API with different output formats
+  - For automation, scripts, and network troubleshooting
+
+  ## Pricing
+
+  Free.
+brand: What Is My IP
+brand_logo_url: https://www.whatismyip.com/favicon.ico
+updated_at: 2026-11-29 02:05

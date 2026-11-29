@@ -1,0 +1,27 @@
+name: Rollbar
+description: Rollbar provides exception and error monitoring, free plan with
+  5,000 errors/month, unlimited users, 30 days retention. It is a freemium,
+  cloud-hosted error monitoring platform.
+source_url: https://rollbar.com
+category: Error Tracking
+tags:
+  - freemium
+  - error-tracking
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Rollbar provides exception and error monitoring.
+
+  ## Features
+
+  - Exception monitoring
+  - Error tracking
+  - Free plan: 5,000 errors/month, unlimited users, 30 days retention
+
+  ## Pricing
+
+  Freemium. Free plan includes 5,000 errors/month.
+brand: Rollbar
+updated_at: 2026-11-29 02:05

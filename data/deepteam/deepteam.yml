@@ -1,0 +1,42 @@
+name: DeepTeam
+description: LLM red teaming for prompt injection, jailbreaks, and data leaks.
+source_url: https://github.com/confident-ai/deepteam
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-red-teaming
+  - prompt-injection
+  - jailbreaks
+  - data-leaks
+featured: false
+markdown: >-
+  # DeepTeam
+
+
+  ## Overview
+
+
+  DeepTeam is an LLM red teaming tool for prompt injection, jailbreaks, and data
+  leaks.
+
+
+  ## Features
+
+
+  - LLM red teaming
+
+  - Prompt injection testing
+
+  - Jailbreak testing
+
+  - Data leak testing
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Confident AI
+updated_at: 2026-11-29 02:05

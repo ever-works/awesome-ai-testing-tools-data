@@ -1,0 +1,34 @@
+name: PettingZoo
+description: Multi-agent reinforcement learning environments library, providing
+  a collection of multi-agent environments for RL research.
+source_url: https://pettingzoo.farama.org/
+category: Testing AI Agents & LLM Apps
+tags:
+  - multi-agent
+  - RL
+  - environment
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  PettingZoo is a library of multi-agent reinforcement learning environments,
+  providing a collection of multi-agent environments for RL research.
+
+
+  ## Features
+
+
+  - Multi-agent RL environments
+
+  - RL research platform
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: PettingZoo
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,28 @@
+name: Geolocated.io
+description: IP Geolocation API with multi-continent servers, offering a free
+  plan with 2,000 requests per day.
+source_url: https://geolocated.io/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Geolocated.io is an IP Geolocation API with multi-continent servers.
+
+  ## Features
+
+  - IP geolocation API
+  - Multi-continent servers
+  - Free plan: 2,000 requests per day
+
+  ## Pricing
+
+  Free plan with 2,000 requests per day.
+brand: Geolocated.io
+brand_logo_url: https://geolocated.io/favicon.ico
+updated_at: 2026-11-29 02:05

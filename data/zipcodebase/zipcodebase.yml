@@ -1,0 +1,28 @@
+name: Zipcodebase
+description: Free Zip Code API, access to Worldwide Postal Code Data. 5,000 free
+  requests/month.
+source_url: https://www.zipcodebase.com/
+category: AI Test Generation
+tags:
+  - API
+  - zipcode
+  - postal-code
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Zipcodebase is a free Zip Code API for worldwide postal code data.
+
+  ## Features
+
+  - Zip code API
+  - Worldwide postal code data
+  - 5,000 free requests per month
+
+  ## Pricing
+
+  5,000 free requests per month.
+brand: Zipcodebase
+brand_logo_url: https://www.zipcodebase.com/favicon.ico
+updated_at: 2026-11-29 02:05

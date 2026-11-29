@@ -1,0 +1,38 @@
+name: ip-api
+description: IP Geolocation API, Free for non-commercial use, no API key
+  required, limited to 45 req/minute from the same IP address for the free plan.
+source_url: https://ip-api.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ip-api is an IP Geolocation API free for non-commercial use.
+
+
+  ## Features
+
+
+  - IP geolocation API
+
+  - Free for non-commercial use
+
+  - No API key required
+
+  - 45 req/minute from the same IP address
+
+
+  ## Pricing
+
+
+  Free for non-commercial use, limited to 45 req/minute from the same IP
+  address.
+brand: ip-api
+brand_logo_url: https://ip-api.com/favicon.ico
+updated_at: 2026-11-29 02:05

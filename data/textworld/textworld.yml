@@ -1,0 +1,34 @@
+name: TextWorld
+description: Text-based game environments for RL agents, developed by Microsoft
+  Research for reinforcement learning agent testing in text-based games.
+source_url: https://www.microsoft.com/en-us/research/project/textworld/
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - environment
+  - RL
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  TextWorld is a text-based game environment platform for reinforcement learning
+  agents, developed by Microsoft Research.
+
+
+  ## Features
+
+
+  - Text-based game environments
+
+  - Reinforcement learning agent testing
+
+  - Microsoft Research project
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Microsoft Research
+updated_at: 2026-11-29 02:05

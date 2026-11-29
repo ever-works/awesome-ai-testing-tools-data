@@ -1,0 +1,30 @@
+name: Loadly
+description: Loadly is an iOS and Android beta apps distribution service that
+  offers completely free services with unlimited downloads, high-speed
+  downloads, and unlimited uploads. It is a free, cloud-hosted beta distribution
+  platform.
+source_url: https://loadly.io
+category: Mobile App Distribution
+tags:
+  - free
+  - ios
+  - android
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Loadly is a beta app distribution service for iOS and Android.
+
+  ## Features
+
+  - iOS and Android beta distribution
+  - Unlimited downloads
+  - High-speed downloads
+  - Unlimited uploads
+
+  ## Pricing
+
+  Completely free.
+brand: Loadly
+updated_at: 2026-11-29 02:05

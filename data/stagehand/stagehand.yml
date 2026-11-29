@@ -1,0 +1,29 @@
+name: Stagehand
+description: AI browser automation with predictable yet flexible APIs.
+source_url: https://github.com/browserbase/stagehand
+category: Browser Automation for AI Agents
+tags:
+  - open-source
+  - ai-browser-automation
+  - predictable-apis
+  - browserbase
+featured: false
+markdown: |-
+  # Stagehand
+
+  ## Overview
+
+  Stagehand is AI browser automation with predictable yet flexible APIs.
+
+  ## Features
+
+  - AI browser automation
+  - Predictable APIs
+  - Flexible APIs
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: Browserbase
+updated_at: 2026-11-29 02:05

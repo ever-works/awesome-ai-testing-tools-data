@@ -1,0 +1,27 @@
+name: Better Stack Logs
+description: Better Stack Logs is a ClickHouse-based SQL-compatible log
+  management service. The free plan includes 3 GB of logs retained for three
+  days. It is a freemium, cloud-hosted log management platform.
+source_url: https://betterstack.com
+category: Log Management
+tags:
+  - freemium
+  - clickhouse
+  - logs
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Better Stack Logs is a ClickHouse-based SQL-compatible log management service.
+
+  ## Features
+
+  - ClickHouse-based, SQL-compatible log management
+  - Free plan: 3 GB of logs retained for three days
+
+  ## Pricing
+
+  Freemium. Free plan includes 3 GB of logs retained for 3 days.
+brand: Better Stack
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,44 @@
+name: SIMA Benchmark
+description: Open-source 3D virtual environment testing benchmark with 600+
+  tasks across multiple games, visual understanding and control, and
+  generalization metrics. Licensed under Apache 2.0.
+source_url: https://github.com/google-deepmind/sima
+category: Embodied Agent Testing
+tags:
+  - open-source
+  - 3d-environment
+  - gaming
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SIMA Benchmark is an open-source 3D virtual environment testing benchmark with
+  tasks across multiple games.
+
+
+  ## Features
+
+
+  - 600+ tasks across multiple games
+
+  - Visual understanding and control
+
+  - Generalization metrics
+
+  - 3D virtual environment testing
+
+  - Agent-environment interaction
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license. Repository:
+  https://github.com/google-deepmind/sima
+brand: Google DeepMind
+brand_logo_url: https://github.com/google-deepmind/sima/raw/main/logo.png
+images:
+  - https://github.com/google-deepmind/sima/raw/main/docs/environment.png
+updated_at: 2026-11-29 02:05

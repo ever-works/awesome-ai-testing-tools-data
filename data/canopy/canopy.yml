@@ -1,0 +1,26 @@
+name: Canopy
+description: GraphQL API for Amazon.com product, search, and category data. The
+  free plan includes 100 calls per month.
+source_url: https://canopyapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - GraphQL
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Canopy is a GraphQL API for Amazon.com product data.
+
+  ## Features
+
+  - GraphQL API for Amazon.com product, search, and category data
+  - Free plan: 100 calls per month
+
+  ## Pricing
+
+  Free plan includes 100 calls per month.
+brand: Canopy
+brand_logo_url: https://canopyapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

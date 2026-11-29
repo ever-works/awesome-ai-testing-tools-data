@@ -1,0 +1,31 @@
+name: JSON IP
+description: Returns the Public IP address of the client it is requested from.
+  No registration is required for the free tier. Using CORS, data can be
+  requested using client-side JS directly from the browser. Useful for services
+  monitoring change in client and server IPs. Unlimited Requests.
+source_url: https://jsonip.com/
+category: AI Test Generation
+tags:
+  - API
+  - ip
+  - cors
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  JSON IP returns the public IP address of the client.
+
+  ## Features
+
+  - Returns public IP address
+  - No registration required
+  - CORS support for client-side JS
+  - Unlimited requests
+
+  ## Pricing
+
+  Unlimited requests, free tier.
+brand: JSON IP
+brand_logo_url: https://jsonip.com/favicon.ico
+updated_at: 2026-11-29 02:05

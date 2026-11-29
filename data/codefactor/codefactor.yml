@@ -1,0 +1,41 @@
+name: CodeFactor
+description: Automated Code Review for Git. The free version includes unlimited
+  users, public repositories, and one private repo. Provides automated code
+  quality analysis and issue detection.
+source_url: https://codefactor.io/
+category: AI Test Generation
+tags:
+  - free-plan
+  - ai-powered
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CodeFactor is an automated code review tool for Git repositories. It provides
+  automated code quality analysis and issue detection.
+
+
+  ## Features
+
+
+  - Automated code review for Git
+
+  - Unlimited users on free plan
+
+  - Public repositories supported
+
+  - One private repository on free plan
+
+  - Code quality metrics
+
+
+  ## Pricing
+
+
+  Free tier available with unlimited users, public repositories, and one private
+  repo.
+brand: CodeFactor
+brand_logo_url: https://codefactor.io/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

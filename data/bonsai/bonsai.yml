@@ -1,0 +1,26 @@
+name: Bonsai
+description: Bonsai is a hosted Elasticsearch service. Free 1 GB memory and 1 GB
+  storage. It is a freemium, cloud-hosted search service.
+source_url: https://bonsai.io
+category: Search
+tags:
+  - freemium
+  - elasticsearch
+  - cloud
+  - search
+featured: false
+markdown: |
+  ## Overview
+
+  Bonsai is a hosted Elasticsearch service.
+
+  ## Features
+
+  - Hosted Elasticsearch
+  - Free: 1 GB memory and 1 GB storage
+
+  ## Pricing
+
+  Freemium. Free tier includes 1 GB memory and 1 GB storage.
+brand: Bonsai
+updated_at: 2026-11-29 02:05

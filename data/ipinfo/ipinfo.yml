@@ -1,0 +1,30 @@
+name: IPinfo
+description: Fast, accurate, and free (up to 50k/month) IP address data API.
+  Offers APIs with details on geolocation, companies, carriers, IP ranges,
+  domains, abuse contacts, and more. All paid APIs can be trialed for free.
+source_url: https://ipinfo.io/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IPinfo is a fast, accurate IP address data API.
+
+  ## Features
+
+  - IP address data API
+  - Geolocation, companies, carriers, IP ranges, domains, abuse contacts
+  - Free tier: up to 50k/month
+  - All paid APIs can be trialed for free
+
+  ## Pricing
+
+  Free tier up to 50k/month.
+brand: IPinfo
+brand_logo_url: https://ipinfo.io/favicon.ico
+updated_at: 2026-11-29 02:05

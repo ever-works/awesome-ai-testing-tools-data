@@ -1,0 +1,37 @@
+name: TextAttack
+description: Framework for adversarial attacks on NLP models, enabling
+  adversarial example generation and data augmentation for natural language
+  processing systems.
+source_url: https://github.com/QData/TextAttack
+category: Safety and Security Testing
+tags:
+  - adversarial
+  - NLP
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  TextAttack is a framework for adversarial attacks on NLP models, enabling
+  adversarial example generation and data augmentation for natural language
+  processing systems.
+
+
+  ## Features
+
+
+  - Adversarial attacks on NLP models
+
+  - Adversarial example generation
+
+  - Data augmentation for NLP
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: TextAttack
+updated_at: 2026-11-29 02:05

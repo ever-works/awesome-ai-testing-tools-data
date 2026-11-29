@@ -1,0 +1,30 @@
+name: CometML
+description: The MLOps platform for experiment tracking, model production
+  management, model registry, and complete data lineage, covering your workflow
+  from training to production. Free for individuals and academics.
+source_url: https://www.comet.com/
+category: AI Test Generation
+tags:
+  - MLOps
+  - experiment-tracking
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  CometML is an MLOps platform for experiment tracking and model management.
+
+  ## Features
+
+  - Experiment tracking
+  - Model production management
+  - Model registry
+  - Complete data lineage
+  - Training to production workflow
+
+  ## Pricing
+
+  Free for individuals and academics.
+brand: CometML
+brand_logo_url: https://www.comet.com/favicon.ico
+updated_at: 2026-11-29 02:05

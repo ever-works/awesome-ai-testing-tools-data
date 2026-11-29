@@ -1,0 +1,28 @@
+name: DB-IP
+description: Free IP geolocation API with 1k request per IP per day. lite
+  database under the CC-BY 4.0 License is free too.
+source_url: https://db-ip.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  DB-IP is a free IP geolocation API.
+
+  ## Features
+
+  - IP geolocation API
+  - 1k request per IP per day
+  - Lite database under CC-BY 4.0 License
+
+  ## Pricing
+
+  Free API with 1k requests per IP per day.
+brand: DB-IP
+brand_logo_url: https://db-ip.com/favicon.ico
+updated_at: 2026-11-29 02:05

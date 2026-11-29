@@ -1,0 +1,37 @@
+name: EvoMaster
+description: Open source AI tool that automatically generates test cases via
+  evolutionary algorithms for REST, GraphQL, and RPC APIs.
+source_url: https://github.com/WebFuzzing/EvoMaster
+category: AI Test Generation
+tags:
+  - open-source
+  - test-generation
+  - api-testing
+  - evolutionary-algorithms
+featured: false
+markdown: >-
+  # EvoMaster
+
+
+  ## Overview
+
+
+  EvoMaster is the first open source AI tool that automatically generates test
+  cases via evolutionary algorithms for REST, GraphQL, and RPC APIs.
+
+
+  ## Features
+
+
+  - Automatic test case generation for REST, GraphQL, and RPC APIs
+
+  - Evolutionary algorithm-based test generation
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

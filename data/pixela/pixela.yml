@@ -1,0 +1,28 @@
+name: Pixela
+description: Free daystream database service. All operations are performed by
+  API. Visualization with heat maps and line graphs is also possible.
+source_url: https://pixe.la/
+category: AI Test Generation
+tags:
+  - API
+  - database
+  - visualization
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Pixela is a free daystream database service.
+
+  ## Features
+
+  - Daystream database service
+  - All operations performed by API
+  - Visualization with heat maps and line graphs
+
+  ## Pricing
+
+  Free.
+brand: Pixela
+brand_logo_url: https://pixe.la/favicon.ico
+updated_at: 2026-11-29 02:05

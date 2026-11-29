@@ -1,0 +1,35 @@
+name: Pingram
+description: Pingram is communication infrastructure in 5 minutes. The free tier
+  includes 100 SMS and calls, 3,000 Emails, Push, Slack, MS Teams, WhatsApp, and
+  more. It is a freemium, cloud-hosted communication API platform.
+source_url: https://pingram.io
+category: Communication API
+tags:
+  - freemium
+  - sms
+  - email
+  - api
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Pingram is communication infrastructure set up in 5 minutes.
+
+
+  ## Features
+
+
+  - Free tier: 100 SMS and calls, 3,000 Emails
+
+  - Push, Slack, MS Teams, WhatsApp, and more
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 100 SMS and calls, 3,000 Emails, Push, Slack, MS
+  Teams, WhatsApp.
+brand: Pingram
+updated_at: 2026-11-29 02:05

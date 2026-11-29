@@ -1,0 +1,31 @@
+name: Apify
+description: Web scraping and automation platform to create an API for any
+  website and extract data. Ready-made scrapers, integrated proxies, and custom
+  solutions. Free plan with $5 platform credits included every month.
+source_url: https://apify.com/
+category: AI Test Generation
+tags:
+  - web-scraping
+  - API
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Apify is a web scraping and automation platform.
+
+  ## Features
+
+  - Create an API for any website
+  - Extract data from websites
+  - Ready-made scrapers
+  - Integrated proxies
+  - Custom solutions
+  - Free plan: $5 platform credits every month
+
+  ## Pricing
+
+  Free plan includes $5 platform credits included every month.
+brand: Apify
+brand_logo_url: https://apify.com/favicon.ico
+updated_at: 2026-11-29 02:05

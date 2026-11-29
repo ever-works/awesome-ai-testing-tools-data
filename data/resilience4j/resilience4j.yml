@@ -1,0 +1,43 @@
+name: Resilience4j
+description: Open-source fault tolerance library with circuit breaker patterns,
+  rate limiting, retry mechanisms, and bulkhead isolation. Licensed under Apache
+  2.0.
+source_url: https://resilience4j.github.io/
+category: Resilience Testing
+tags:
+  - open-source
+  - fault-tolerance
+  - java
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Resilience4j is an open-source fault tolerance library designed for Java 8 and
+  functional programming.
+
+
+  ## Features
+
+
+  - Circuit breaker patterns
+
+  - Rate limiting
+
+  - Retry mechanisms
+
+  - Bulkhead isolation
+
+  - Time limiter
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license.
+brand: Resilience4j
+brand_logo_url: https://resilience4j.github.io/images/logo.png
+images:
+  - https://resilience4j.github.io/images/resilience4j-architecture.png
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,27 @@
+name: Tinyfish
+description: Free web search and fetch API with rate limits.
+source_url: https://tinyfish.dev/
+category: AI Test Generation
+tags:
+  - API
+  - web-search
+  - fetch
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Tinyfish is a free web search and fetch API.
+
+  ## Features
+
+  - Web search API
+  - Fetch API
+  - Rate limits
+
+  ## Pricing
+
+  Free.
+brand: Tinyfish
+brand_logo_url: https://tinyfish.dev/favicon.ico
+updated_at: 2026-11-29 02:05

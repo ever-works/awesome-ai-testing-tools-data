@@ -1,0 +1,44 @@
+name: Passmark
+description: Open-source AI regression testing framework on Playwright with
+  intelligent caching, auto-healing, and multi-model verification.
+source_url: https://github.com/bug0inc/passmark
+category: Natural Language Test Authoring
+tags:
+  - open-source
+  - ai-regression-testing
+  - playwright
+  - auto-healing
+featured: false
+markdown: >-
+  # Passmark
+
+
+  ## Overview
+
+
+  Passmark is an open-source AI regression testing framework on Playwright with
+  intelligent caching, auto-healing, and multi-model verification.
+
+
+  ## Features
+
+
+  - AI regression testing
+
+  - Playwright-based
+
+  - Intelligent caching
+
+  - Auto-healing
+
+  - Multi-model verification
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Bug0
+updated_at: 2026-11-29 02:05

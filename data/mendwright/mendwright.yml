@@ -1,0 +1,49 @@
+name: Mendwright
+description: Self-healing selectors for Playwright and Selenium in Python, and
+  Playwright Test in TypeScript, that try a saved element fingerprint first,
+  then an LLM (your provider or its own 1 GB local model through Ollama), and
+  check every repair on the live page before saving it.
+source_url: https://github.com/saadbuilt/mendwright
+category: Self-Healing E2E Tests
+tags:
+  - open-source
+  - self-healing
+  - playwright
+  - selenium
+  - python
+  - typescript
+featured: false
+markdown: >-
+  # Mendwright
+
+
+  ## Overview
+
+
+  Mendwright provides self-healing selectors for Playwright and Selenium in
+  Python, and Playwright Test in TypeScript. It tries a saved element
+  fingerprint first, then an LLM (your provider or its own 1 GB local model
+  through Ollama), and checks every repair on the live page before saving it.
+
+
+  ## Features
+
+
+  - Self-healing selectors for Playwright and Selenium
+
+  - Python and TypeScript support
+
+  - Element fingerprint matching
+
+  - LLM-powered healing (custom provider or local Ollama model)
+
+  - Repair verification on live page
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

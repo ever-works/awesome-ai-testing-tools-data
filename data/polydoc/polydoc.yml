@@ -1,0 +1,32 @@
+name: PolyDoc
+description: REST API for HTML to PDF and screenshot generation. Including
+  templates, PDF/A and PDF/UA output, privacy-focused, and more features. The
+  free plan includes 150 conversions/month.
+source_url: https://polydoc.io/
+category: AI Test Generation
+tags:
+  - API
+  - pdf
+  - screenshot
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  PolyDoc is a REST API for HTML to PDF and screenshot generation.
+
+  ## Features
+
+  - HTML to PDF API
+  - Screenshot generation
+  - Templates
+  - PDF/A and PDF/UA output
+  - Privacy-focused
+  - Free plan: 150 conversions/month
+
+  ## Pricing
+
+  Free plan includes 150 conversions/month.
+brand: PolyDoc
+brand_logo_url: https://polydoc.io/favicon.ico
+updated_at: 2026-11-29 02:05

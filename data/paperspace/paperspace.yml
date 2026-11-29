@@ -1,0 +1,29 @@
+name: Paperspace
+description: Build and scale AI models, develop, train, and deploy AI
+  applications. Free plan includes public projects, 5GB storage, and basic
+  instances.
+source_url: https://www.paperspace.com/
+category: Artifact Repos
+tags:
+  - AI-Powered
+  - cloud
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Paperspace is a platform for building and scaling AI models.
+
+  ## Features
+
+  - Develop, train, and deploy AI applications
+  - Free plan for public projects
+  - 5GB storage
+  - Basic instances
+
+  ## Pricing
+
+  Free tier: public projects, 5GB storage, basic instances.
+brand: Paperspace
+brand_logo_url: https://www.paperspace.com/favicon.ico
+updated_at: 2026-11-29 02:05

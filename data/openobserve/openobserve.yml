@@ -1,0 +1,27 @@
+name: OpenObserve
+description: OpenObserve is an observability platform offering 200 GB ingestion
+  per month free, with 15 days retention. It is a freemium, cloud-hosted
+  observability and log management service.
+source_url: https://openobserve.ai
+category: Log Management
+tags:
+  - freemium
+  - observability
+  - logs
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  OpenObserve is an observability platform.
+
+  ## Features
+
+  - 200 GB ingestion/month free
+  - 15 days retention
+
+  ## Pricing
+
+  Freemium. Free tier includes 200 GB ingestion/month with 15 days retention.
+brand: OpenObserve
+updated_at: 2026-11-29 02:05

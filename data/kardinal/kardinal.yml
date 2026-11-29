@@ -1,0 +1,34 @@
+name: Kardinal
+description: "Route optimization API for delivery and field service fleets:
+  multi-vehicle routing with time windows, vehicle capacities and other
+  real-world constraints, also usable by AI agents. Free tier includes 1,000
+  stops that never expire, no credit card required."
+source_url: https://kardinal.io/
+category: AI Test Generation
+tags:
+  - API
+  - route-optimization
+  - logistics
+  - ai-agents
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Kardinal is a route optimization API for delivery and field service fleets.
+
+  ## Features
+
+  - Route optimization API
+  - Multi-vehicle routing with time windows
+  - Vehicle capacities and real-world constraints
+  - Usable by AI agents
+  - Free tier: 1,000 stops that never expire
+  - No credit card required
+
+  ## Pricing
+
+  Free tier includes 1,000 stops that never expire, no credit card required.
+brand: Kardinal
+brand_logo_url: https://kardinal.io/favicon.ico
+updated_at: 2026-11-29 02:05

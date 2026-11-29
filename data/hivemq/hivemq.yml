@@ -1,0 +1,29 @@
+name: HiveMQ
+description: HiveMQ connects your MQTT devices to the Cloud Native IoT Messaging
+  Broker. It is free to connect up to 100 devices (no credit card required)
+  forever. It is a freemium, cloud-hosted MQTT broker for IoT.
+source_url: https://www.hivemq.com
+category: MQTT Broker
+tags:
+  - freemium
+  - mqtt
+  - iot
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  HiveMQ connects MQTT devices to the Cloud Native IoT Messaging Broker.
+
+  ## Features
+
+  - MQTT broker for IoT devices
+  - Cloud native
+  - Free to connect up to 100 devices forever
+  - No credit card required
+
+  ## Pricing
+
+  Freemium. Free tier supports up to 100 devices forever.
+brand: HiveMQ
+updated_at: 2026-11-29 02:05

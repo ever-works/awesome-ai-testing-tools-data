@@ -1,0 +1,25 @@
+name: Syagent
+description: Syagent is a noncommercial free server monitoring service, alerts
+  and metrics. It is a free, cloud-hosted server monitoring service.
+source_url: https://syagent.com
+category: Server Monitoring
+tags:
+  - free
+  - server-monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Syagent is a noncommercial free server monitoring service.
+
+  ## Features
+
+  - Server monitoring
+  - Alerts and metrics
+
+  ## Pricing
+
+  Free.
+brand: Syagent
+updated_at: 2026-11-29 02:05

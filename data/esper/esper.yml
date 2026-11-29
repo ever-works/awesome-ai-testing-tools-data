@@ -1,0 +1,29 @@
+name: Esper
+description: Esper is MDM and MAM for Android devices with DevOps capabilities.
+  The free tier covers one hundred devices with one user license and 25 MB
+  application storage. It is a freemium, cloud-hosted mobile device management
+  platform.
+source_url: https://esper.com
+category: MDM
+tags:
+  - freemium
+  - android
+  - mdm
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Esper provides MDM and MAM for Android devices with DevOps features.
+
+  ## Features
+
+  - MDM and MAM for Android devices
+  - DevOps integration
+  - Free tier: 100 devices, one user license, 25 MB application storage
+
+  ## Pricing
+
+  Freemium. Free tier supports up to 100 devices with one user license.
+brand: Esper
+updated_at: 2026-11-29 02:05

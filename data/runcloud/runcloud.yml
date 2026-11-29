@@ -1,0 +1,26 @@
+name: RunCloud
+description: RunCloud is a server management platform focusing mainly on PHP
+  projects. It is free for up to one server. It is a freemium, cloud-hosted
+  server management service.
+source_url: https://runcloud.io
+category: Server Management
+tags:
+  - freemium
+  - php
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  RunCloud is a server management platform focused mainly on PHP projects.
+
+  ## Features
+
+  - Server management for PHP projects
+  - Free for up to one server
+
+  ## Pricing
+
+  Freemium. Free for up to one server.
+brand: RunCloud
+updated_at: 2026-11-29 02:05

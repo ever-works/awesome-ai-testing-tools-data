@@ -1,0 +1,28 @@
+name: elmah.io
+description: elmah.io provides error logging and uptime monitoring for web
+  developers. Free Small Business subscription for open-source projects. It is a
+  freemium, cloud-hosted error logging service.
+source_url: https://elmah.io
+category: Error Logging
+tags:
+  - freemium
+  - error-logging
+  - opensource
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  elmah.io provides error logging and uptime monitoring for web developers.
+
+  ## Features
+
+  - Error logging
+  - Uptime monitoring
+  - Free Small Business subscription for open-source projects
+
+  ## Pricing
+
+  Freemium. Free for open-source projects.
+brand: elmah.io
+updated_at: 2026-11-29 02:05

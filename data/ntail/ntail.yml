@@ -1,0 +1,38 @@
+name: Ntail
+description: Ntail is a serverless Apache Kafka streaming service. The free plan
+  includes 200 KiB/s in, 400 KiB/s out, 1-day retention and up to 10 topics. No
+  card required and no time limit. It is a freemium, cloud-hosted Kafka
+  streaming service.
+source_url: https://ntail.io
+category: Streaming
+tags:
+  - freemium
+  - kafka
+  - streaming
+  - cloud
+  - serverless
+featured: false
+markdown: >
+  ## Overview
+
+
+  Ntail is a serverless Apache Kafka streaming service.
+
+
+  ## Features
+
+
+  - Serverless Apache Kafka streaming
+
+  - Free plan: 200 KiB/s in, 400 KiB/s out, 1-day retention, up to 10 topics
+
+  - No card required, no time limit
+
+
+  ## Pricing
+
+
+  Freemium. Free plan includes 200 KiB/s in, 400 KiB/s out, 1-day retention, up
+  to 10 topics.
+brand: Ntail
+updated_at: 2026-11-29 02:05

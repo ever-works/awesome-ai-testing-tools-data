@@ -1,0 +1,37 @@
+name: Hypermonitors
+description: Hypermonitors monitors your infrastructure from three different
+  locations (ZH - NYC - SG) with every outage checked from a 2nd location before
+  alerts go out. Free forever for 5 monitors and 5 minute checks. It is a free,
+  cloud-hosted uptime monitoring service.
+source_url: https://hypermonitors.com
+category: Uptime Monitoring
+tags:
+  - free
+  - uptime
+  - multi-region
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Hypermonitors monitors infrastructure from three locations with secondary
+  location verification before alerts.
+
+
+  ## Features
+
+
+  - Multi-location monitoring (ZH, NYC, SG)
+
+  - Outage verified from 2nd location
+
+  - Free forever for 5 monitors and 5 minute checks
+
+
+  ## Pricing
+
+
+  Free forever for 5 monitors and 5 minute checks.
+brand: Hypermonitors
+updated_at: 2026-11-29 02:05

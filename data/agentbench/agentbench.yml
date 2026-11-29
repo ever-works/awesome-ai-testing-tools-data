@@ -1,0 +1,45 @@
+name: AgentBench
+description: ICLR 2024 benchmark for evaluating LLMs as autonomous agents across
+  eight environments including OS, database, web browsing, and game tasks.
+  Open-source project hosted on GitHub under THUDM.
+source_url: https://github.com/THUDM/AgentBench
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - autonomous-agent
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentBench is an open-source benchmark introduced at ICLR 2024 for evaluating
+  large language models as autonomous agents.
+
+
+  ## Features
+
+
+  - Evaluates LLMs as autonomous agents
+
+  - Covers eight environments including OS, database, web browsing, and game
+  tasks
+
+  - Introduced at ICLR 2024
+
+  - Comprehensive agent capability assessment
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/THUDM/AgentBench
+brand: THUDM
+images: []
+updated_at: 2026-11-29 02:05

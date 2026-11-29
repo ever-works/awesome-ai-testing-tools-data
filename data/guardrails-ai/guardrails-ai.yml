@@ -1,0 +1,48 @@
+name: Guardrails AI
+description: Python framework for validating and structuring LLM outputs using
+  composable validators covering toxicity, PII leakage, and hallucination
+  detection.
+source_url: https://github.com/guardrails-ai/guardrails
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-validation
+  - output-structuring
+  - toxicity
+  - pii
+  - hallucination-detection
+featured: false
+markdown: >-
+  # Guardrails AI
+
+
+  ## Overview
+
+
+  Guardrails AI is a Python framework for validating and structuring LLM outputs
+  using composable validators covering toxicity, PII leakage, and hallucination
+  detection.
+
+
+  ## Features
+
+
+  - LLM output validation
+
+  - Output structuring
+
+  - Composable validators
+
+  - Toxicity detection
+
+  - PII leakage detection
+
+  - Hallucination detection
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Guardrails AI
+updated_at: 2026-11-29 02:05

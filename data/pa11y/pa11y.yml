@@ -1,0 +1,27 @@
+name: Pa11y
+description: Open-source automated accessibility testing tool.
+source_url: https://github.com/pa11y/pa11y
+category: AI for Accessibility Testing
+tags:
+  - open-source
+  - accessibility-testing
+  - automated
+  - wcag
+featured: false
+markdown: |-
+  # Pa11y
+
+  ## Overview
+
+  Pa11y is an open-source automated accessibility testing tool.
+
+  ## Features
+
+  - Automated accessibility testing
+  - Open source
+  - WCAG compliance
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

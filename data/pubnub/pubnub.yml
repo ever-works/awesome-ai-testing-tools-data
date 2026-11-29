@@ -1,0 +1,28 @@
+name: PubNub
+description: PubNub provides Swift, Kotlin, and React messaging at 1 million
+  transactions each month. Transactions may contain multiple messages. It is a
+  freemium, cloud-hosted realtime messaging platform.
+source_url: https://www.pubnub.com
+category: Realtime Messaging
+tags:
+  - freemium
+  - realtime
+  - api
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  PubNub is a realtime messaging service for Swift, Kotlin, and React.
+
+  ## Features
+
+  - Swift, Kotlin, and React messaging
+  - 1 million transactions per month
+  - Transactions may contain multiple messages
+
+  ## Pricing
+
+  Freemium. Free tier allows 1 million transactions/month.
+brand: PubNub
+updated_at: 2026-11-29 02:05

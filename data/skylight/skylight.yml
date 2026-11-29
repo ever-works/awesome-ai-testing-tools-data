@@ -1,0 +1,26 @@
+name: Skylight
+description: Skylight is free for first 100,000 requests (Rails only). It is a
+  freemium, cloud-hosted APM service for Rails.
+source_url: https://skylight.io
+category: APM
+tags:
+  - freemium
+  - rails
+  - apm
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Skylight is an APM for Rails applications.
+
+  ## Features
+
+  - Rails APM
+  - Free for first 100,000 requests
+
+  ## Pricing
+
+  Freemium. Free for first 100,000 requests.
+brand: Skylight
+updated_at: 2026-11-29 02:05

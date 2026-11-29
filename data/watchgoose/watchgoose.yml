@@ -1,0 +1,32 @@
+name: Watchgoose
+description: "Watchgoose provides cron job and heartbeat monitoring and status
+  pages for scheduled tasks, backups and background jobs, MCP server available.
+  Free tier: 10 checks, 200 ping log entries, email/chat/webhook alerts, no
+  credit card. Open Source support program for qualifying OS projects. It is
+  open-source and cloud-hosted."
+source_url: https://watchgoose.com
+category: Cron Monitoring
+tags:
+  - open-source
+  - cron
+  - heartbeat
+  - cloud
+  - mcp
+featured: false
+markdown: |
+  ## Overview
+
+  Watchgoose provides cron job and heartbeat monitoring with status pages.
+
+  ## Features
+
+  - Cron job and heartbeat monitoring
+  - Status pages for scheduled tasks, backups, background jobs
+  - MCP server available
+  - Free tier: 10 checks, 200 ping log entries, email/chat/webhook alerts
+
+  ## Pricing
+
+  Open-source; free tier includes 10 checks.
+brand: Watchgoose
+updated_at: 2026-11-29 02:05

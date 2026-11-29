@@ -1,0 +1,29 @@
+name: Market Data API
+description: Provides real-time and historical financial data for stocks,
+  options, mutual funds, and more. The Free Forever API tier allows for 100
+  daily API requests at no charge.
+source_url: https://marketdataapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - financial-data
+  - stocks
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Market Data API provides real-time and historical financial data.
+
+  ## Features
+
+  - Real-time and historical financial data
+  - Stocks, options, mutual funds
+  - Free Forever tier: 100 daily API requests
+
+  ## Pricing
+
+  Free Forever tier allows 100 daily API requests at no charge.
+brand: Market Data API
+brand_logo_url: https://marketdataapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

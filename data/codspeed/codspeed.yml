@@ -1,0 +1,41 @@
+name: CodSpeed
+description: Automate performance tracking in CI pipelines. Catch performance
+  regressions before deployment with precise and consistent metrics. Free
+  forever for Open Source projects.
+source_url: https://codspeed.io/
+category: AI Test Generation
+tags:
+  - open-source
+  - free-plan
+  - performance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CodSpeed automates performance tracking in CI pipelines to catch performance
+  regressions before deployment.
+
+
+  ## Features
+
+
+  - Performance tracking in CI pipelines
+
+  - Precise and consistent metrics
+
+  - Performance regression detection
+
+  - Free forever for Open Source projects
+
+  - CI/CD integration
+
+
+  ## Pricing
+
+
+  Free forever for Open Source projects.
+brand: CodSpeed
+brand_logo_url: https://codspeed.io/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,27 @@
+name: Composio
+description: Integration platform for AI Agents and LLMs. Integrate over 200+
+  tools across the agentic internet.
+source_url: https://composio.dev/
+category: Testing AI Agents & LLM Apps
+tags:
+  - AI-Powered
+  - integration
+  - agents
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Composio is an integration platform for AI Agents and LLMs.
+
+  ## Features
+
+  - Integration platform for AI Agents and LLMs
+  - Integrate over 200+ tools across the agentic internet
+
+  ## Pricing
+
+  Free tier available.
+brand: Composio
+brand_logo_url: https://composio.dev/favicon.ico
+updated_at: 2026-11-29 02:05

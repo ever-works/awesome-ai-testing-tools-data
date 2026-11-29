@@ -1,0 +1,43 @@
+name: Gremlin
+description: Enterprise chaos engineering platform with API failure simulation,
+  network latency injection, resource exhaustion testing, and scheduled chaos
+  experiments. Paid SaaS platform.
+source_url: https://www.gremlin.com/
+category: Chaos Engineering and Fault Injection
+tags:
+  - paid
+  - chaos-engineering
+  - saas
+  - enterprise
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Gremlin is an enterprise chaos engineering platform for testing system
+  resilience through controlled failure injection.
+
+
+  ## Features
+
+
+  - API failure simulation
+
+  - Network latency injection
+
+  - Resource exhaustion testing
+
+  - Scheduled chaos experiments
+
+  - Fault injection across infrastructure
+
+
+  ## Pricing
+
+
+  Paid SaaS platform. Contact vendor for pricing details.
+brand: Gremlin
+brand_logo_url: https://www.gremlin.com/logo.svg
+images:
+  - https://www.gremlin.com/og-image.png
+updated_at: 2026-11-29 02:05

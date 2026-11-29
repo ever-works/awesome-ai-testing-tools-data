@@ -1,0 +1,40 @@
+name: Ably
+description: Ably is a realtime messaging service with presence, persistence,
+  and guaranteed delivery. The free plan includes 3 million messages per month,
+  100 peak connections, and 100 peak channels. It is a freemium, cloud-hosted
+  realtime messaging platform.
+source_url: https://ably.com
+category: Realtime Messaging
+tags:
+  - freemium
+  - realtime
+  - cloud
+  - api
+featured: false
+markdown: >
+  ## Overview
+
+
+  Ably is a realtime messaging service with presence, persistence, and
+  guaranteed delivery.
+
+
+  ## Features
+
+
+  - Realtime messaging
+
+  - Presence and persistence
+
+  - Guaranteed delivery
+
+  - Free plan: 3M messages/month, 100 peak connections, 100 peak channels
+
+
+  ## Pricing
+
+
+  Freemium. Free plan includes 3M messages/month, 100 peak connections, and 100
+  peak channels.
+brand: Ably
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,28 @@
+name: IncidentHub
+description: IncidentHub is a cloud and SaaS status page aggregator. 20 monitors
+  and 2 notification channels (Slack and Discord) are free forever. It is a
+  free, cloud-hosted status page aggregator.
+source_url: https://incidenthub.cloud
+category: Status Page
+tags:
+  - free
+  - status-page
+  - cloud
+  - saas
+featured: false
+markdown: |
+  ## Overview
+
+  IncidentHub is a cloud and SaaS status page aggregator.
+
+  ## Features
+
+  - Status page aggregation
+  - 20 monitors free forever
+  - 2 notification channels (Slack and Discord)
+
+  ## Pricing
+
+  Free forever.
+brand: IncidentHub
+updated_at: 2026-11-29 02:05

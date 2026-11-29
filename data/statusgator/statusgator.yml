@@ -1,0 +1,25 @@
+name: StatusGator
+description: StatusGator provides status page monitoring, 3 monitors free. It is
+  a freemium, cloud-hosted status page monitoring service.
+source_url: https://www.statusgator.com
+category: Status Page Monitoring
+tags:
+  - freemium
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  StatusGator provides status page monitoring.
+
+  ## Features
+
+  - Status page monitoring
+  - 3 monitors free
+
+  ## Pricing
+
+  Freemium. Free tier includes 3 monitors.
+brand: StatusGator
+updated_at: 2026-11-29 02:05

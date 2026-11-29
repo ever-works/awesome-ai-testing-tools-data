@@ -1,0 +1,36 @@
+name: SimpleLocalize
+description: SimpleLocalize is a translation management platform. It is free up
+  to 100 translation keys, unlimited strings, unlimited languages, with startup
+  deals. It is a freemium, cloud-hosted translation management platform.
+source_url: https://simplelocalize.io
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: >
+  ## Overview
+
+
+  SimpleLocalize is a translation management platform.
+
+
+  ## Features
+
+
+  - Free up to 100 translation keys
+
+  - Unlimited strings, unlimited languages
+
+  - Startup deals
+
+
+  ## Pricing
+
+
+  Freemium. Free tier allows up to 100 translation keys with unlimited strings
+  and languages.
+brand: SimpleLocalize
+updated_at: 2026-11-29 02:05

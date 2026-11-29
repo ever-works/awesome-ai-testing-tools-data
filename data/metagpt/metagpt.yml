@@ -1,0 +1,44 @@
+name: MetaGPT
+description: Open-source multi-agent meta programming framework with software
+  development lifecycle testing, team collaboration metrics, code quality
+  assessment, and project completion tracking. Licensed under MIT.
+source_url: https://github.com/geekan/MetaGPT
+category: Open Source
+tags:
+  - open-source
+  - multi-agent
+  - code-generation
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MetaGPT is an open-source multi-agent meta programming framework for software
+  development with agent-based collaboration and testing capabilities.
+
+
+  ## Features
+
+
+  - Software development lifecycle testing
+
+  - Team collaboration metrics
+
+  - Code quality assessment
+
+  - Project completion tracking
+
+  - Multi-agent role assignment
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/geekan/MetaGPT
+brand: MetaGPT
+brand_logo_url: https://github.com/geekan/MetaGPT/raw/main/resources/metagpt_logo.png
+images:
+  - https://github.com/geekan/MetaGPT/raw/main/docs/_static/images/architecture.png
+updated_at: 2026-11-29 02:05

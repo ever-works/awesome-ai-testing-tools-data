@@ -1,0 +1,31 @@
+name: ipapi
+description: IP Address Location API by Kloudend, Inc - A reliable geolocation
+  API built on AWS, trusted by Fortune 500. The free tier offers 30k
+  lookups/month (1k/day) without signup.
+source_url: https://ipapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - aws
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  ipapi is an IP Address Location API by Kloudend, Inc.
+
+  ## Features
+
+  - IP address location API
+  - Built on AWS
+  - Trusted by Fortune 500
+  - Free tier: 30k lookups/month (1k/day) without signup
+
+  ## Pricing
+
+  Free tier offers 30k lookups/month (1k/day) without signup.
+brand: Kloudend
+brand_logo_url: https://ipapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

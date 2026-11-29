@@ -1,0 +1,38 @@
+name: k6
+description: Open-source load testing tool, increasingly paired with AI for
+  scenario generation.
+source_url: https://github.com/grafana/k6
+category: Performance Testing with AI
+tags:
+  - open-core
+  - load-testing
+  - ai-scenario-generation
+  - performance-testing
+featured: false
+markdown: >-
+  # k6
+
+
+  ## Overview
+
+
+  k6 is an open-source load testing tool, increasingly paired with AI for
+  scenario generation.
+
+
+  ## Features
+
+
+  - Load testing
+
+  - Open source
+
+  - AI scenario generation
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Grafana
+updated_at: 2026-11-29 02:05

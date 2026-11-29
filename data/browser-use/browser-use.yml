@@ -1,0 +1,27 @@
+name: Browser Use
+description: Make websites accessible to AI agents.
+source_url: https://github.com/browser-use/browser-use
+category: Browser Automation for AI Agents
+tags:
+  - open-source
+  - browser-automation
+  - ai-agents
+  - web-accessibility
+featured: false
+markdown: |-
+  # Browser Use
+
+  ## Overview
+
+  Browser Use makes websites accessible to AI agents.
+
+  ## Features
+
+  - Browser automation for AI agents
+  - Website accessibility for AI
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

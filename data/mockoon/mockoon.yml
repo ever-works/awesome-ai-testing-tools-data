@@ -1,0 +1,28 @@
+name: Mockoon
+description: GUI-based open source API mocking tool, easy to set up.
+source_url: https://github.com/mockoon/mockoon
+category: Mock and Service Virtualization
+tags:
+  - open-source
+  - api-mocking
+  - gui
+  - api-mocking-tool
+featured: false
+markdown: |-
+  # Mockoon
+
+  ## Overview
+
+  Mockoon is a GUI-based open source API mocking tool, easy to set up.
+
+  ## Features
+
+  - API mocking
+  - GUI-based
+  - Easy setup
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

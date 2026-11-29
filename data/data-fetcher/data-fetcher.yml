@@ -1,0 +1,31 @@
+name: Data Fetcher
+description: Connect Airtable to any application or API with no code.
+  Postman-like interface for running API requests in Airtable. Pre-built
+  integrations with dozens of apps. The free plan includes 100 runs per month.
+source_url: https://datafetcher.com/
+category: AI Test Generation
+tags:
+  - API
+  - airtable
+  - integration
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Data Fetcher connects Airtable to any application or API with no code.
+
+  ## Features
+
+  - Connect Airtable to any application or API
+  - No code required
+  - Postman-like interface for running API requests in Airtable
+  - Pre-built integrations with dozens of apps
+  - Free plan: 100 runs per month
+
+  ## Pricing
+
+  Free plan includes 100 runs per month.
+brand: Data Fetcher
+brand_logo_url: https://datafetcher.com/favicon.ico
+updated_at: 2026-11-29 02:05

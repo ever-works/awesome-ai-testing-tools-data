@@ -1,0 +1,29 @@
+name: SweetUptime
+description: SweetUptime provides server monitoring, uptime monitoring, DNS &
+  domain monitoring. Monitor 10 server, 10 uptime, and 10 domain for free. It is
+  a freemium, cloud-hosted monitoring service.
+source_url: https://sweetuptime.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - dns-monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  SweetUptime provides server, uptime, DNS and domain monitoring.
+
+  ## Features
+
+  - Server monitoring
+  - Uptime monitoring
+  - DNS & domain monitoring
+  - Free: 10 servers, 10 uptime, 10 domains
+
+  ## Pricing
+
+  Freemium. Free tier includes 10 servers, 10 uptime monitors, 10 domains.
+brand: SweetUptime
+updated_at: 2026-11-29 02:05

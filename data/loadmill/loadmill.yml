@@ -1,0 +1,39 @@
+name: Loadmill
+description: Automatically create API and load tests by analyzing network
+  traffic. Simulate up to 50 concurrent users for up to 60 minutes for free
+  monthly.
+source_url: https://loadmill.com/
+category: AI Test Generation
+tags:
+  - AI-Powered
+  - Free Plan
+  - API Testing
+  - Load Testing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Loadmill automatically creates API and load tests by analyzing network
+  traffic. It enables teams to generate tests from real user behavior captured
+  in network requests.
+
+
+  ## Features
+
+
+  - Automatically create API tests by analyzing network traffic
+
+  - Automatically create load tests by analyzing network traffic
+
+  - Simulate up to 50 concurrent users
+
+  - Up to 60 minutes test duration for free monthly
+
+
+  ## Pricing
+
+
+  Free tier available with limited concurrent users and duration.
+brand: Loadmill
+updated_at: 2026-11-29 02:05

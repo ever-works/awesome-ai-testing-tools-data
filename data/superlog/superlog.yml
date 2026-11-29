@@ -1,0 +1,43 @@
+name: Superlog
+description: Superlog is open-source OpenTelemetry observability (traces, logs,
+  and metrics) with AI-agent incident investigation. The free tier includes 1M
+  spans, 5M logs, and 10M metric points per month with 30-day retention, no
+  credit card required. Fully open-source and self-hostable. It is open-source
+  and self-hostable.
+source_url: https://superlog.sh
+category: Observability
+tags:
+  - open-source
+  - self-hosted
+  - opentelemetry
+  - observability
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Superlog is open-source OpenTelemetry observability with AI-agent incident
+  investigation.
+
+
+  ## Features
+
+
+  - Traces, logs, and metrics
+
+  - AI-agent incident investigation
+
+  - Free tier: 1M spans, 5M logs, 10M metric points/month, 30-day retention
+
+  - No credit card required
+
+  - Fully open-source and self-hostable
+
+
+  ## Pricing
+
+
+  Open-source; free tier available; self-hostable.
+brand: Superlog
+updated_at: 2026-11-29 02:05

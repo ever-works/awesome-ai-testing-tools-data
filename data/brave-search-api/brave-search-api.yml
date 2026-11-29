@@ -1,0 +1,40 @@
+name: Brave Search API
+description: Independent web, news, image, video search and AI/LLM context API,
+  suitable for RAG pipelines and AI agents. Free tier includes $5 in monthly
+  credits (credit card required for verification).
+source_url: https://brave.com/search/api/
+category: AI Test Generation
+tags:
+  - API
+  - search
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Brave Search API is an independent search API for web, news, image, and video
+  search.
+
+
+  ## Features
+
+
+  - Web, news, image, video search
+
+  - AI/LLM context API
+
+  - Suitable for RAG pipelines and AI agents
+
+  - Free tier: $5 in monthly credits
+
+
+  ## Pricing
+
+
+  Free tier includes $5 in monthly credits (credit card required for
+  verification).
+brand: Brave
+brand_logo_url: https://brave.com/favicon.ico
+updated_at: 2026-11-29 02:05

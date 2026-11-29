@@ -1,0 +1,34 @@
+name: Dataimporter.io
+description: Tool for connecting, cleaning, and importing data into Salesforce.
+  Free Plan includes up to 20,000 records per month.
+source_url: https://dataimporter.io/
+category: AI Test Generation
+tags:
+  - API
+  - salesforce
+  - data-import
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Dataimporter.io is a tool for connecting, cleaning, and importing data into
+  Salesforce.
+
+
+  ## Features
+
+
+  - Connect, clean, and import data into Salesforce
+
+  - Free plan: up to 20,000 records per month
+
+
+  ## Pricing
+
+
+  Free Plan includes up to 20,000 records per month.
+brand: Dataimporter.io
+brand_logo_url: https://dataimporter.io/favicon.ico
+updated_at: 2026-11-29 02:05

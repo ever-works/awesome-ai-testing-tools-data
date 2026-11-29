@@ -1,0 +1,31 @@
+name: GoReportCard
+description: Code Quality for Go projects, free for Open Source. Provides code
+  quality reports and analysis specifically for Go (Golang) projects.
+source_url: https://goreportcard.com/
+category: AI Test Generation
+tags:
+  - open-source
+  - free-plan
+  - go
+  - static-analysis
+featured: false
+markdown: |-
+  ## Overview
+
+  GoReportCard is a code quality tool specifically for Go (Golang) projects.
+
+  ## Features
+
+  - Code quality reports for Go projects
+  - Free for Open Source
+  - Static analysis
+  - Code metrics
+  - Automated reporting
+
+  ## Pricing
+
+  Free for Open Source projects.
+brand: GoReportCard
+brand_logo_url: https://goreportcard.com/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

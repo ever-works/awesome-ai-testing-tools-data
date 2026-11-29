@@ -1,0 +1,31 @@
+name: XFlux
+description: "X/Twitter read REST API (profiles, search, timelines) plus account
+  monitors. Free tier: 1,000 API calls/month, 1 monitor, instant API key. HTTP
+  webhooks on paid plans from $19/mo."
+source_url: https://xflux.app/
+category: AI Test Generation
+tags:
+  - API
+  - twitter
+  - social-media
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  XFlux is an X/Twitter read REST API.
+
+  ## Features
+
+  - X/Twitter read REST API (profiles, search, timelines)
+  - Account monitors
+  - Free tier: 1,000 API calls/month, 1 monitor
+  - Instant API key
+  - HTTP webhooks on paid plans
+
+  ## Pricing
+
+  Free tier: 1,000 API calls/month, 1 monitor, instant API key.
+brand: XFlux
+brand_logo_url: https://xflux.app/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,32 @@
+name: Metashot
+description: "Open Graph (OG) social preview image generation API. Generate
+  dynamic 1200×630 images for Twitter, LinkedIn and Facebook via URL params,
+  edge-cached on Cloudflare Workers. Free tier: 1,000 renders/month. Paid plans
+  from $12/month."
+source_url: https://metashot.io/
+category: AI Test Generation
+tags:
+  - API
+  - og-image
+  - social-preview
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Metashot is an Open Graph (OG) social preview image generation API.
+
+  ## Features
+
+  - Generate dynamic 1200×630 images
+  - For Twitter, LinkedIn, and Facebook
+  - URL params
+  - Edge-cached on Cloudflare Workers
+  - Free tier: 1,000 renders/month
+
+  ## Pricing
+
+  Free tier: 1,000 renders/month. Paid plans from $12/month.
+brand: Metashot
+brand_logo_url: https://metashot.io/favicon.ico
+updated_at: 2026-11-29 02:05

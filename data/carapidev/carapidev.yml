@@ -1,0 +1,31 @@
+name: CarAPI.dev
+description: Comprehensive automotive data API with VIN decoding, stolen vehicle
+  checks, vehicle valuation, inspection data, and more. Free tier includes 100
+  requests/month across all 9 endpoints.
+source_url: https://carapi.dev/
+category: AI Test Generation
+tags:
+  - API
+  - automotive
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  CarAPI.dev is a comprehensive automotive data API.
+
+  ## Features
+
+  - VIN decoding
+  - Stolen vehicle checks
+  - Vehicle valuation
+  - Inspection data
+  - 9 endpoints
+  - Free tier: 100 requests/month across all endpoints
+
+  ## Pricing
+
+  Free tier includes 100 requests/month across all 9 endpoints.
+brand: CarAPI.dev
+brand_logo_url: https://carapi.dev/favicon.ico
+updated_at: 2026-11-29 02:05

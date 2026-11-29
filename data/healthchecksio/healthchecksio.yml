@@ -1,0 +1,27 @@
+name: Healthchecks.io
+description: Healthchecks.io monitors your cron jobs and background tasks. Free
+  for up to 20 checks. It is a freemium, cloud-hosted cron monitoring service.
+source_url: https://healthchecks.io
+category: Cron Monitoring
+tags:
+  - freemium
+  - cron
+  - monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Healthchecks.io monitors cron jobs and background tasks.
+
+  ## Features
+
+  - Cron job monitoring
+  - Background task monitoring
+  - Free for up to 20 checks
+
+  ## Pricing
+
+  Freemium. Free tier supports up to 20 checks.
+brand: Healthchecks.io
+updated_at: 2026-11-29 02:05

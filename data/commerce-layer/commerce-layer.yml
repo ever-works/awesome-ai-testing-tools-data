@@ -1,0 +1,27 @@
+name: Commerce Layer
+description: Composable commerce API that can build, place, and manage orders
+  from any front end. The developer plan allows 100 orders per month and up to
+  1,000 SKUs for free.
+source_url: https://commercelayer.io/
+category: AI Test Generation
+tags:
+  - API
+  - ecommerce
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Commerce Layer is a composable commerce API.
+
+  ## Features
+
+  - Build, place, and manage orders from any front end
+  - Developer plan: 100 orders per month and up to 1,000 SKUs for free
+
+  ## Pricing
+
+  Developer plan allows 100 orders per month and up to 1,000 SKUs for free.
+brand: Commerce Layer
+brand_logo_url: https://commercelayer.io/favicon.ico
+updated_at: 2026-11-29 02:05

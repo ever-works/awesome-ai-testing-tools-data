@@ -1,0 +1,28 @@
+name: IP Geolocation - Forever Free
+description: IP Geolocation API - Forever free plan for developers with a 1,000
+  requests per day limit.
+source_url: https://ipgeolocation.io/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IP Geolocation API with a forever free plan for developers.
+
+  ## Features
+
+  - IP geolocation API
+  - Forever free plan
+  - 1,000 requests per day limit
+
+  ## Pricing
+
+  Forever free plan with 1,000 requests per day limit.
+brand: IP Geolocation
+brand_logo_url: https://ipgeolocation.io/favicon.ico
+updated_at: 2026-11-29 02:05

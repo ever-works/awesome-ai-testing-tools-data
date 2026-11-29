@@ -1,0 +1,24 @@
+name: repsy.io
+description: 1 GB free private/public Maven Repository.
+source_url: https://repsy.io/
+category: Artifact Repos
+tags:
+  - package-management
+  - repository
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  repsy.io provides Maven repository hosting.
+
+  ## Features
+
+  - 1 GB free private/public Maven Repository
+
+  ## Pricing
+
+  Free tier: 1 GB private/public Maven Repository.
+brand: repsy.io
+brand_logo_url: https://repsy.io/favicon.ico
+updated_at: 2026-11-29 02:05

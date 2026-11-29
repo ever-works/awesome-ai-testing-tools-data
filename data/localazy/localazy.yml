@@ -1,0 +1,37 @@
+name: Localazy
+description: Localazy is a localization platform. It is free for 1,000 source
+  language strings, unlimited languages, unlimited contributors, with startup
+  and open source deals. It is a freemium, cloud-hosted translation management
+  platform.
+source_url: https://localazy.com
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: >
+  ## Overview
+
+
+  Localazy is a localization platform.
+
+
+  ## Features
+
+
+  - Free for 1,000 source language strings
+
+  - Unlimited languages, unlimited contributors
+
+  - Startup and open source deals
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 1,000 source strings with unlimited languages and
+  contributors.
+brand: Localazy
+updated_at: 2026-11-29 02:05

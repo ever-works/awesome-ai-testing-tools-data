@@ -1,0 +1,31 @@
+name: Cloudmersive
+description: Utility API platform with full access to expansive API Library
+  including Document Conversion, Virus Scanning, and more with 600 calls/month,
+  North America AZ only, 2.5MB maximum file size.
+source_url: https://www.cloudmersive.com/
+category: AI Test Generation
+tags:
+  - API
+  - utility
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Cloudmersive is a utility API platform.
+
+  ## Features
+
+  - Document Conversion API
+  - Virus Scanning API
+  - Expansive API Library
+  - Free tier: 600 calls/month
+  - North America AZ only
+  - 2.5MB maximum file size
+
+  ## Pricing
+
+  Free tier: 600 calls/month.
+brand: Cloudmersive
+brand_logo_url: https://www.cloudmersive.com/favicon.ico
+updated_at: 2026-11-29 02:05

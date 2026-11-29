@@ -1,0 +1,36 @@
+name: InstallOnAir
+description: InstallOnAir distributes iOS and Android apps over the air. The
+  free plan includes unlimited uploads, private links, 2-day expiration for
+  guests, and 60 days for registered users. It is a freemium, cloud-hosted
+  over-the-air distribution service.
+source_url: https://installonair.com
+category: Mobile App Distribution
+tags:
+  - freemium
+  - ios
+  - android
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  InstallOnAir distributes iOS and Android apps over the air (OTA).
+
+
+  ## Features
+
+
+  - iOS and Android OTA distribution
+
+  - Free plan: unlimited uploads, private links, 2-day expiration for guests, 60
+  days for registered users
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes unlimited uploads and private links with
+  time-limited expiration.
+brand: InstallOnAir
+updated_at: 2026-11-29 02:05

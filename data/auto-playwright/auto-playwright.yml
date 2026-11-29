@@ -1,0 +1,36 @@
+name: Auto Playwright
+description: Run Playwright tests with AI through plain text prompts.
+source_url: https://github.com/lucgagan/auto-playwright
+category: Natural Language Test Authoring
+tags:
+  - open-source
+  - natural-language
+  - playwright
+  - plain-text-prompts
+featured: false
+markdown: >-
+  # Auto Playwright
+
+
+  ## Overview
+
+
+  Auto Playwright lets you run Playwright tests with AI through plain text
+  prompts.
+
+
+  ## Features
+
+
+  - Playwright test execution via AI
+
+  - Plain text prompt interface
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

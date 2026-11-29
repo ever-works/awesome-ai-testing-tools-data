@@ -1,0 +1,45 @@
+name: CrewAI
+description: Open-source framework for orchestrating role-playing autonomous AI
+  agents, offering role-based testing scenarios, team collaboration testing,
+  process validation tools, and performance metrics tracking. Licensed under
+  MIT.
+source_url: https://github.com/joaomdmoura/crewAI
+category: Open Source
+tags:
+  - open-source
+  - multi-agent
+  - autonomous-agents
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CrewAI is an open-source framework for orchestrating role-playing autonomous
+  AI agents with role-based testing and collaboration features.
+
+
+  ## Features
+
+
+  - Role-based testing scenarios
+
+  - Team collaboration testing
+
+  - Process validation tools
+
+  - Performance metrics tracking
+
+  - Agent role definition and assignment
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/joaomdmoura/crewAI
+brand: CrewAI
+brand_logo_url: https://github.com/joaomdmoura/crewAI/raw/main/docs/assets/logo.png
+images:
+  - https://github.com/joaomdmoura/crewAI/raw/main/docs/assets/crewai-diagram.png
+updated_at: 2026-11-29 02:05

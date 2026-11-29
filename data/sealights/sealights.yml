@@ -1,0 +1,27 @@
+name: Sealights
+description: Quality intelligence platform using ML for test gap analysis.
+source_url: https://www.tricentis.com/products/quality-intelligence-sealights
+category: Test Analytics and Triage
+tags:
+  - commercial
+  - quality-intelligence
+  - ml
+  - test-gap-analysis
+featured: false
+markdown: |-
+  # Sealights
+
+  ## Overview
+
+  Sealights is a quality intelligence platform using ML for test gap analysis.
+
+  ## Features
+
+  - Quality intelligence
+  - ML-based test gap analysis
+
+  ## Pricing
+
+  Commercial (paid).
+brand: Tricentis
+updated_at: 2026-11-29 02:05

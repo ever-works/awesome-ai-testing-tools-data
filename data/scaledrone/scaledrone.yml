@@ -1,0 +1,28 @@
+name: Scaledrone
+description: Scaledrone is a realtime messaging service. It is free for up to 20
+  simultaneous connections and 100,000 events per day. It is a freemium,
+  cloud-hosted realtime messaging platform.
+source_url: https://www.scaledrone.com
+category: Realtime Messaging
+tags:
+  - freemium
+  - realtime
+  - api
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Scaledrone is a realtime messaging service.
+
+  ## Features
+
+  - Realtime messaging
+  - Free for up to 20 simultaneous connections
+  - 100,000 events/day
+
+  ## Pricing
+
+  Freemium. Free for up to 20 simultaneous connections and 100,000 events/day.
+brand: Scaledrone
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,14 @@
+## Overview
+
+GlitchTip provides simple, open-source error tracking.
+
+## Features
+
+- Error tracking
+- Compatible with open-source Sentry SDKs
+- 1000 events per month for free
+- Self-host with no limits
+
+## Pricing
+
+Open-source; 1000 events/month free; self-hosted unlimited.

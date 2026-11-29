@@ -1,0 +1,41 @@
+name: JADE Test Suite
+description: Open-source testing framework for JADE (Java Agent DEvelopment
+  Framework) multi-agent systems, providing testing capabilities for agent-based
+  distributed systems. Licensed under LGPL.
+source_url: https://jade.tilab.com/
+category: Multi-Agent Testing Frameworks
+tags:
+  - open-source
+  - java
+  - multi-agent
+  - lgpl
+featured: false
+markdown: >-
+  ## Overview
+
+
+  JADE Test Suite is an open-source testing framework for JADE multi-agent
+  systems built in Java.
+
+
+  ## Features
+
+
+  - Testing framework for JADE multi-agent systems
+
+  - Agent communication testing
+
+  - Distributed agent testing
+
+  - FIPA-compliant agent testing
+
+
+  ## Pricing
+
+
+  Free and open-source under the LGPL license.
+brand: TILab
+brand_logo_url: https://jade.tilab.com/images/logo.png
+images:
+  - https://jade.tilab.com/images/jade-architecture.png
+updated_at: 2026-11-29 02:05

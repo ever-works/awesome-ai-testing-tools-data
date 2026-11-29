@@ -1,0 +1,32 @@
+name: Network Data Labs
+description: An IP geolocation API with accuracy radius and confidence level,
+  ASN, and Tor, known VPN, privacy relay and hosting signals. The free plan
+  includes 1,000 requests per day.
+source_url: https://networkdatalabs.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - vpn-detection
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Network Data Labs is an IP geolocation API.
+
+  ## Features
+
+  - IP geolocation API
+  - Accuracy radius and confidence level
+  - ASN data
+  - Tor, VPN, privacy relay and hosting signals
+  - Free plan: 1,000 requests per day
+
+  ## Pricing
+
+  Free plan includes 1,000 requests per day.
+brand: Network Data Labs
+brand_logo_url: https://networkdatalabs.com/favicon.ico
+updated_at: 2026-11-29 02:05

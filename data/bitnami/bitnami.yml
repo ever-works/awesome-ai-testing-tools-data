@@ -1,0 +1,26 @@
+name: Bitnami
+description: Bitnami deploys prepared apps on IaaS and offers management of one
+  AWS micro instance free. It is a cloud application deployment and management
+  platform with a free tier for a single micro instance.
+source_url: https://bitnami.com
+category: Server Management
+tags:
+  - free
+  - cloud
+  - iaas
+featured: false
+markdown: |
+  ## Overview
+
+  Bitnami deploys prepared applications on IaaS infrastructure.
+
+  ## Features
+
+  - Deploy prepared apps on IaaS
+  - Management of 1 AWS micro instance free
+
+  ## Pricing
+
+  Free tier for one AWS micro instance; paid tiers beyond that.
+brand: Bitnami
+updated_at: 2026-11-29 02:05

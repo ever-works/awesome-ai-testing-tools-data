@@ -1,0 +1,50 @@
+name: Qmax MCP
+description: "MCP server and CLI that gives coding agents independent QA
+  evidence before declaring a web change done: scans a URL for console errors,
+  broken links, accessibility, Core Web Vitals, SEO, and security headers, then
+  generates and runs a deterministic Playwright repro behind a human-approval
+  gate."
+source_url: https://github.com/Quality-Max/qmax-mcp
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - mcp
+  - qa-evidence
+  - playwright
+  - web-testing
+featured: false
+markdown: >-
+  # Qmax MCP
+
+
+  ## Overview
+
+
+  Qmax MCP is an MCP server and CLI that gives coding agents independent QA
+  evidence before declaring a web change done. It scans a URL for console
+  errors, broken links, accessibility, Core Web Vitals, SEO, and security
+  headers, then generates and runs a deterministic Playwright repro behind a
+  human-approval gate.
+
+
+  ## Features
+
+
+  - MCP server and CLI for QA evidence
+
+  - URL scanning (console errors, broken links, accessibility, Core Web Vitals,
+  SEO, security headers)
+
+  - Deterministic Playwright repro generation
+
+  - Human-approval gate
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Quality Max
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,33 @@
+name: WebShop
+description: E-commerce environment for grounded language agents, providing a
+  simulated web shopping environment for testing agent capabilities.
+source_url: https://webshop-pnlp.github.io/
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - environment
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  WebShop is an e-commerce environment designed for grounded language agents,
+  providing a simulated web shopping environment for testing agent capabilities.
+
+
+  ## Features
+
+
+  - E-commerce simulation environment
+
+  - Grounded language agent testing
+
+  - Web shopping scenario simulation
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: WebShop
+updated_at: 2026-11-29 02:05

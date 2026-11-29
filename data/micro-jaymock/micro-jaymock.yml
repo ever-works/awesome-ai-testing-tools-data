@@ -1,0 +1,40 @@
+name: micro-jaymock
+description: micro-jaymock is a tiny API mocking microservice for generating
+  fake JSON data. It is designed to be lightweight and easy to deploy for API
+  mocking during development and testing.
+source_url: https://github.com/jaymoulin/micro-jaymock
+category: AI Test Generation
+tags:
+  - mock-api
+  - open-source
+  - microservice
+  - fake-JSON
+featured: false
+markdown: >-
+  ## Overview
+
+
+  micro-jaymock is a tiny API mocking microservice for generating fake JSON
+  data. It provides a lightweight solution for mocking APIs during development
+  and testing.
+
+
+  ## Features
+
+
+  - Tiny API mocking microservice
+
+  - Generate fake JSON data
+
+  - Lightweight and easy to deploy
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Open source, free to use and self-host. Licensed under MIT.
+brand: micro-jaymock
+brand_logo_url: https://github.com/github.png
+updated_at: 2026-11-29 02:05

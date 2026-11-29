@@ -1,0 +1,28 @@
+name: CustomJS
+description: HTML to PDF or PDF to PNG/Text & PDF merging/extraction/merging
+  APIs. Free tier has 600 calls a month.
+source_url: https://customjs.com/
+category: AI Test Generation
+tags:
+  - API
+  - PDF
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  CustomJS provides HTML to PDF and PDF manipulation APIs.
+
+  ## Features
+
+  - HTML to PDF API
+  - PDF to PNG/Text API
+  - PDF merging/extraction APIs
+  - Free tier: 600 calls per month
+
+  ## Pricing
+
+  Free tier has 600 calls a month.
+brand: CustomJS
+brand_logo_url: https://customjs.com/favicon.ico
+updated_at: 2026-11-29 02:05

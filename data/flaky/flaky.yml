@@ -1,0 +1,43 @@
+name: flaky
+description: A mock API where you can paste your JSON and simulate API problems
+  like delays, errors, failed requests, and malformed responses. 1,000 requests
+  per day without a key, or 10,000 requests per day with a free key. No paid
+  tier.
+source_url: https://flakyapi.com/
+category: AI Test Generation
+tags:
+  - mocking
+  - API
+  - testing
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  flaky is a mock API for simulating API problems during development and
+  testing.
+
+
+  ## Features
+
+
+  - Paste JSON to create mock APIs
+
+  - Simulate delays, errors, failed requests, and malformed responses
+
+  - 1,000 requests per day without a key
+
+  - 10,000 requests per day with a free key
+
+  - No paid tier
+
+
+  ## Pricing
+
+
+  Free: 1,000 requests/day without key, 10,000 requests/day with free key. No
+  paid tier.
+brand: flaky
+brand_logo_url: https://flakyapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

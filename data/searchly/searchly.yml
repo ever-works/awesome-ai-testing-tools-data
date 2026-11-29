@@ -1,0 +1,25 @@
+name: Searchly
+description: Searchly is a hosted search service. Free 2 indices and 20 MB
+  storage. It is a freemium, cloud-hosted search service.
+source_url: https://searchly.com
+category: Search
+tags:
+  - freemium
+  - search
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Searchly is a hosted search service.
+
+  ## Features
+
+  - Hosted search
+  - Free: 2 indices and 20 MB storage
+
+  ## Pricing
+
+  Freemium. Free tier includes 2 indices and 20 MB storage.
+brand: Searchly
+updated_at: 2026-11-29 02:05

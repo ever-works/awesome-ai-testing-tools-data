@@ -1,0 +1,69 @@
+name: Future AGI
+description: Future AGI is an open-source platform to evaluate, observe, and
+  improve LLM and AI agent applications, providing tracing, evaluations,
+  simulations, and guardrails. Its free tier includes 50 GB storage, 2K eval
+  credits, 100K AI-gateway requests per month, 1M tokens of text agent
+  simulation, 60 minutes of voice simulation, unlimited projects and seats, and
+  BYOK LLM-as-judge at no platform cost.
+source_url: https://futureagi.com/
+category: Testing AI Agents & LLM Apps
+tags:
+  - Open Source
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Future AGI is an open-source platform for evaluating, observing, and improving
+  LLM and AI agent applications. It provides tracing, evaluations, simulations,
+  and guardrails to help teams improve AI application quality.
+
+
+  ## Features
+
+
+  - Tracing for LLM and AI agent applications
+
+  - Evaluations to assess AI output quality
+
+  - Simulations for testing AI behavior
+
+  - Guardrails for AI applications
+
+  - Free tier: 50 GB storage
+
+  - Free tier: 2,000 eval credits
+
+  - Free tier: 100,000 AI-gateway requests per month
+
+  - Free tier: 1 million tokens of text agent simulation
+
+  - Free tier: 60 minutes of voice simulation
+
+  - Unlimited projects and seats on the free tier
+
+  - BYOK (bring your own key) LLM-as-judge at $0 platform cost
+
+
+  ## Pricing
+
+
+  Freemium / open source. Free tier includes the allowances listed above. The
+  platform is open source.
+
+
+  ## Deployment
+
+
+  Open source, self-hostable; also available as a managed platform.
+
+
+  ## License
+
+
+  Open source.
+brand: Future AGI
+images: []
+updated_at: 2026-11-29 02:05

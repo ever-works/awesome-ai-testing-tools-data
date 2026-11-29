@@ -1,0 +1,28 @@
+name: News API
+description: Search news on the web with code, and get JSON results. Developers
+  get 100 queries free each day. Articles have a 24 hour delay.
+source_url: https://newsapi.org/
+category: AI Test Generation
+tags:
+  - API
+  - news
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  News API allows searching news on the web with code.
+
+  ## Features
+
+  - Search news on the web
+  - JSON results
+  - 100 queries free each day
+  - Articles have 24 hour delay
+
+  ## Pricing
+
+  Developers get 100 queries free each day.
+brand: News API
+brand_logo_url: https://newsapi.org/favicon.ico
+updated_at: 2026-11-29 02:05

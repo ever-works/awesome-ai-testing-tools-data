@@ -1,0 +1,32 @@
+name: PDF-API.io
+description: PDF Automation API, visual template editor or HTML to PDF, dynamic
+  data integration, and PDF rendering with an API. The free plan comes with one
+  template, 100 PDFs/month.
+source_url: https://pdf-api.io/
+category: AI Test Generation
+tags:
+  - API
+  - pdf
+  - automation
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  PDF-API.io is a PDF Automation API.
+
+  ## Features
+
+  - PDF automation API
+  - Visual template editor
+  - HTML to PDF
+  - Dynamic data integration
+  - PDF rendering with API
+  - Free plan: one template, 100 PDFs/month
+
+  ## Pricing
+
+  Free plan comes with one template, 100 PDFs/month.
+brand: PDF-API.io
+brand_logo_url: https://pdf-api.io/favicon.ico
+updated_at: 2026-11-29 02:05

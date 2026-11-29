@@ -1,0 +1,32 @@
+name: Webhooker
+description: Webhook gateway hosted in Germany with signature verification,
+  retries, dead letter queue and replay. Free plan includes 10,000 events per
+  month.
+source_url: https://webhooker.de/
+category: AI Test Generation
+tags:
+  - webhooks
+  - API
+  - Free Plan
+  - Self-Hosted
+featured: false
+markdown: |-
+  ## Overview
+
+  Webhooker is a webhook gateway hosted in Germany.
+
+  ## Features
+
+  - Webhook gateway hosted in Germany
+  - Signature verification
+  - Retries
+  - Dead letter queue
+  - Replay functionality
+  - Free plan: 10,000 events per month
+
+  ## Pricing
+
+  Free tier: 10,000 events per month.
+brand: Webhooker
+brand_logo_url: https://webhooker.de/favicon.ico
+updated_at: 2026-11-29 02:05

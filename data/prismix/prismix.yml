@@ -1,0 +1,38 @@
+name: Prismix
+description: Prismix is a free REST API (GET /api/v1/statuses) returning
+  real-time operational status for 75+ AI services including OpenAI, Anthropic,
+  Gemini, Mistral, and more. No authentication required. Free tier available
+  with Pro at $10/month. It is a freemium, cloud-hosted status API.
+source_url: https://prismix.io
+category: Status API
+tags:
+  - freemium
+  - api
+  - status
+  - ai
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Prismix is a free REST API returning real-time operational status for AI
+  services.
+
+
+  ## Features
+
+
+  - REST API: GET /api/v1/statuses
+
+  - 75+ AI services (OpenAI, Anthropic, Gemini, Mistral, etc.)
+
+  - No authentication required
+
+
+  ## Pricing
+
+
+  Freemium. Free tier available; Pro at $10/month.
+brand: Prismix
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,43 @@
+name: HumanEval
+description: Benchmark for evaluating large language models trained on code.
+  Open-source project hosted on GitHub by OpenAI.
+source_url: https://github.com/openai/human-eval
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - code-evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HumanEval is an open-source benchmark for evaluating large language models
+  trained on code, developed by OpenAI.
+
+
+  ## Features
+
+
+  - Evaluates code generation capabilities of LLMs
+
+  - Consists of hand-written programming problems
+
+  - Tests functional correctness through unit tests
+
+  - Widely used in LLM code evaluation research
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/openai/human-eval
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 02:05

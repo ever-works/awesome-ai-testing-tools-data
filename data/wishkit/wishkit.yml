@@ -1,0 +1,37 @@
+name: WishKit
+description: "WishKit is an in-app feature request and feedback board for iOS
+  and web apps where users submit and vote on features. It offers a free forever
+  plan with no card: 1 project, iOS and web SDKs, unlimited users, and shows the
+  first 5 feature requests. It is a freemium, cloud-hosted feedback platform."
+source_url: https://wishkit.com
+category: Mobile App Distribution
+tags:
+  - freemium
+  - ios
+  - web
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  WishKit is an in-app feature request and feedback board for iOS and web apps.
+
+
+  ## Features
+
+
+  - Users submit and vote on features
+
+  - iOS and web SDKs
+
+  - Free forever plan: 1 project, unlimited users, shows the first 5 feature
+  requests, no card required
+
+
+  ## Pricing
+
+
+  Freemium. Free forever plan available; paid plans unlock more.
+brand: WishKit
+updated_at: 2026-11-29 02:05

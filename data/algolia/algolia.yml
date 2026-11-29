@@ -1,0 +1,30 @@
+name: Algolia
+description: Algolia is a hosted search solution with typo-tolerance, relevance,
+  and UI libraries to easily create search experiences. The free "Build" plan
+  includes 1M documents and 10K searches/month. Also offers developer
+  documentation search for free. It is a freemium, cloud-hosted search platform.
+source_url: https://www.algolia.com
+category: Search
+tags:
+  - freemium
+  - search
+  - cloud
+  - api
+featured: false
+markdown: |
+  ## Overview
+
+  Algolia is a hosted search solution.
+
+  ## Features
+
+  - Typo-tolerance and relevance
+  - UI libraries
+  - Free "Build" plan: 1M documents, 10K searches/month
+  - Developer documentation search free
+
+  ## Pricing
+
+  Freemium. Free Build plan includes 1M documents and 10K searches/month.
+brand: Algolia
+updated_at: 2026-11-29 02:05

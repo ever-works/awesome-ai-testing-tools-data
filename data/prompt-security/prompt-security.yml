@@ -1,0 +1,39 @@
+name: Prompt Security
+description: Runtime prompt injection and data leak protection platform.
+source_url: https://prompt.security/
+category: Testing AI Agents & LLM Apps
+tags:
+  - commercial
+  - prompt-injection-protection
+  - data-leak-protection
+  - runtime
+featured: false
+markdown: >-
+  # Prompt Security
+
+
+  ## Overview
+
+
+  Prompt Security is a runtime prompt injection and data leak protection
+  platform.
+
+
+  ## Features
+
+
+  - Prompt injection protection
+
+  - Data leak protection
+
+  - Runtime security
+
+  - LLM security
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: Prompt Security
+updated_at: 2026-11-29 02:05

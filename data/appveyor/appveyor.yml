@@ -1,0 +1,41 @@
+name: AppVeyor
+description: CD service for Windows, free for Open Source. Provides continuous
+  delivery for Windows applications with CI/CD pipeline automation.
+source_url: https://www.appveyor.com/
+category: CI/CD
+tags:
+  - open-source
+  - free-plan
+  - windows
+  - cd
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AppVeyor is a continuous delivery service for Windows applications, providing
+  CI/CD pipeline automation.
+
+
+  ## Features
+
+
+  - Continuous delivery for Windows
+
+  - CI/CD pipeline automation
+
+  - Free for Open Source
+
+  - Windows build environment
+
+  - Automated testing and deployment
+
+
+  ## Pricing
+
+
+  Free for Open Source projects.
+brand: AppVeyor
+brand_logo_url: https://www.appveyor.com/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

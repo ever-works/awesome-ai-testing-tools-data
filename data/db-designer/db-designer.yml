@@ -1,0 +1,27 @@
+name: DB Designer
+description: Cloud-based Database schema design and modeling tool with a free
+  starter plan of 2 Database models and ten tables per model.
+source_url: https://dbdesigner.net/
+category: AI Test Generation
+tags:
+  - database
+  - design
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  DB Designer is a cloud-based database schema design and modeling tool.
+
+  ## Features
+
+  - Cloud-based database schema design
+  - Modeling tool
+  - Free starter plan: 2 database models and ten tables per model
+
+  ## Pricing
+
+  Free starter plan of 2 database models and ten tables per model.
+brand: DB Designer
+brand_logo_url: https://dbdesigner.net/favicon.ico
+updated_at: 2026-11-29 02:05

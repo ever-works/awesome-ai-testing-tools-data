@@ -1,0 +1,40 @@
+name: Drumbeats
+description: Drumbeats provides cron, heartbeat, and uptime monitoring with
+  incident management and status pages. Free for up to 50 monitors with 1-min
+  interval and unlimited team seats. It is a freemium, cloud-hosted monitoring
+  platform.
+source_url: https://drumbeats.io
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - cron
+  - heartbeat
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Drumbeats provides cron, heartbeat, and uptime monitoring with incident
+  management and status pages.
+
+
+  ## Features
+
+
+  - Cron, heartbeat, and uptime monitoring
+
+  - Incident management
+
+  - Status pages
+
+  - Free: up to 50 monitors with 1-min interval and unlimited team seats
+
+
+  ## Pricing
+
+
+  Freemium. Free tier supports up to 50 monitors.
+brand: Drumbeats
+updated_at: 2026-11-29 02:05

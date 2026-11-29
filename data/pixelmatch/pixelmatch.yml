@@ -1,0 +1,27 @@
+name: Pixelmatch
+description: Pixel-level image comparison library.
+source_url: https://github.com/mapbox/pixelmatch
+category: Visual AI Testing
+tags:
+  - open-source
+  - image-comparison
+  - pixel-level
+featured: false
+markdown: |-
+  # Pixelmatch
+
+  ## Overview
+
+  Pixelmatch is a pixel-level image comparison library.
+
+  ## Features
+
+  - Pixel-level image comparison
+  - Image diff
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: Mapbox
+updated_at: 2026-11-29 02:05

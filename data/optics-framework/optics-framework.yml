@@ -1,0 +1,47 @@
+name: Optics Framework
+description: Open-source test automation for mobile, web and Smart TV with a
+  locator fallback ladder across XPath, text, OCR and image strategies, plus
+  optional LLM-driven self-healing that recovers failed steps through the same
+  keyword API.
+source_url: https://github.com/mozarkai/optics-framework
+category: Self-Healing E2E Tests
+tags:
+  - open-source
+  - self-healing
+  - mobile-testing
+  - web-testing
+  - ocr
+featured: false
+markdown: >-
+  # Optics Framework
+
+
+  ## Overview
+
+
+  Optics Framework is an open-source test automation tool for mobile, web and
+  Smart TV with a locator fallback ladder across XPath, text, OCR and image
+  strategies, plus optional LLM-driven self-healing that recovers failed steps
+  through the same keyword API.
+
+
+  ## Features
+
+
+  - Test automation for mobile, web, and Smart TV
+
+  - Locator fallback ladder (XPath, text, OCR, image)
+
+  - Optional LLM-driven self-healing
+
+  - Failed step recovery
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Mozark AI
+updated_at: 2026-11-29 02:05

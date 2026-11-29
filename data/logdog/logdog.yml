@@ -1,0 +1,30 @@
+name: LogDog
+description: LogDog is a remote debugging/logging SDK (iOS and Android) with a
+  web UI. It captures all logs, requests and events in real-time and allows to
+  intercept them. It is free for up to 100MB of logs every month. It is a
+  freemium, cloud-hosted mobile logging service.
+source_url: https://log.dog
+category: Log Management
+tags:
+  - freemium
+  - ios
+  - android
+  - cloud
+  - debugging
+featured: false
+markdown: |
+  ## Overview
+
+  LogDog is a remote debugging/logging SDK for iOS and Android with a web UI.
+
+  ## Features
+
+  - Captures all logs, requests and events in real-time
+  - Allows interception of logs
+  - Free for up to 100MB of logs every month
+
+  ## Pricing
+
+  Freemium. Free for up to 100MB of logs/month.
+brand: LogDog
+updated_at: 2026-11-29 02:05

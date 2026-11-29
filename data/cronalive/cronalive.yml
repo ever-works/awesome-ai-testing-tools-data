@@ -1,0 +1,41 @@
+name: CronAlive
+description: CronAlive provides heartbeat monitoring for cron jobs, plus HTTP
+  uptime and TLS expiry checks, and a Laravel package that creates checks from
+  your scheduler. Free tier with 10 checks, HTTP interval from 5 min, 30 days of
+  history, 50k pings/mo. It is a freemium, cloud-hosted cron monitoring service.
+source_url: https://cronalive.com
+category: Cron Monitoring
+tags:
+  - freemium
+  - cron
+  - heartbeat
+  - cloud
+  - laravel
+featured: false
+markdown: >
+  ## Overview
+
+
+  CronAlive provides heartbeat monitoring for cron jobs, plus HTTP uptime and
+  TLS expiry checks.
+
+
+  ## Features
+
+
+  - Heartbeat monitoring for cron jobs
+
+  - HTTP uptime and TLS expiry checks
+
+  - Laravel package
+
+  - Free tier: 10 checks, HTTP interval from 5 min, 30 days history, 50k
+  pings/mo
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 10 checks with 5 min HTTP interval.
+brand: CronAlive
+updated_at: 2026-11-29 02:05

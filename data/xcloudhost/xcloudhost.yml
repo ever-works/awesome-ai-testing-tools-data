@@ -1,0 +1,35 @@
+name: xcloud.host
+description: xcloud.host is a server management and deployment platform with a
+  user-friendly interface. A free tier is available for one server. It is a
+  freemium, cloud-hosted server management and deployment service.
+source_url: https://xcloud.host
+category: Server Management
+tags:
+  - freemium
+  - cloud
+  - deployment
+featured: false
+markdown: >
+  ## Overview
+
+
+  xcloud.host is a server management and deployment platform with a
+  user-friendly interface.
+
+
+  ## Features
+
+
+  - Server management and deployment
+
+  - User-friendly interface
+
+  - Free tier available for one server
+
+
+  ## Pricing
+
+
+  Freemium. Free tier for one server.
+brand: xcloud.host
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,43 @@
+name: LitmusChaos
+description: Open-source cloud-native chaos engineering platform with
+  Kubernetes-native experiments, application-level chaos, and infrastructure
+  chaos. Licensed under Apache 2.0.
+source_url: https://litmuschaos.io/
+category: Chaos Engineering and Fault Injection
+tags:
+  - open-source
+  - kubernetes
+  - cloud-native
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LitmusChaos is an open-source cloud-native chaos engineering platform with
+  Kubernetes-native experiments.
+
+
+  ## Features
+
+
+  - Kubernetes-native experiments
+
+  - Application-level chaos
+
+  - Infrastructure chaos
+
+  - Chaos hub with pre-built experiments
+
+  - Chaos operator and custom resources
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license.
+brand: LitmusChaos
+brand_logo_url: https://litmuschaos.io/images/logo.svg
+images:
+  - https://litmuschaos.io/images/litmus-architecture.png
+updated_at: 2026-11-29 02:05

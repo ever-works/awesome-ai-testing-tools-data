@@ -1,0 +1,24 @@
+name: TinyMCE
+description: Rich text editing API with core features free for unlimited usage.
+source_url: https://www.tiny.cloud/
+category: AI Test Generation
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  TinyMCE is a rich text editing API.
+
+  ## Features
+
+  - Rich text editing
+  - Core features free for unlimited usage
+
+  ## Pricing
+
+  Core features are free for unlimited usage.
+brand: TinyMCE
+brand_logo_url: https://www.tiny.cloud/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,35 @@
+name: ALFWorld
+description: Text-based embodied agents environment for interactive text-based
+  agent testing, providing aligned text and embodied environments for agent
+  research.
+source_url: https://alfworld.github.io/
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - environment
+  - embodied AI
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  ALFWorld provides text-based embodied agents in interactive environments,
+  aligned with text and embodied environments for agent research.
+
+
+  ## Features
+
+
+  - Text-based embodied agent environment
+
+  - Interactive text environments
+
+  - Agent research platform
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: ALFWorld
+updated_at: 2026-11-29 02:05

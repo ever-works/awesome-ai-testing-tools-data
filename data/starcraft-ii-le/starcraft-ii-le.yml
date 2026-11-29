@@ -1,0 +1,34 @@
+name: StarCraft II LE
+description: StarCraft II Learning Environment, providing an API for
+  reinforcement learning research on StarCraft II.
+source_url: https://github.com/Blizzard/s2client-proto
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - RL
+  - game
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  StarCraft II LE (Learning Environment) provides an API for reinforcement
+  learning research on StarCraft II.
+
+
+  ## Features
+
+
+  - StarCraft II RL environment
+
+  - API for RL research
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Blizzard
+updated_at: 2026-11-29 02:05

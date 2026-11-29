@@ -1,0 +1,26 @@
+name: BuildPulse
+description: Flaky test detection and analytics platform.
+source_url: https://buildpulse.io/
+category: Test Analytics and Triage
+tags:
+  - commercial
+  - flaky-test-detection
+  - analytics
+featured: false
+markdown: |-
+  # BuildPulse
+
+  ## Overview
+
+  BuildPulse is a flaky test detection and analytics platform.
+
+  ## Features
+
+  - Flaky test detection
+  - Test analytics
+
+  ## Pricing
+
+  Commercial (paid).
+brand: BuildPulse
+updated_at: 2026-11-29 02:05

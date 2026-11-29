@@ -1,0 +1,25 @@
+name: Calendarific
+description: Enterprise-grade Public holiday API service for over 200 countries.
+  The free plan includes 500 calls per month.
+source_url: https://calendarific.com/
+category: AI Test Generation
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Calendarific is an enterprise-grade public holiday API service.
+
+  ## Features
+
+  - Public holiday data for over 200 countries
+  - Free plan: 500 calls per month
+
+  ## Pricing
+
+  Free plan includes 500 calls per month.
+brand: Calendarific
+brand_logo_url: https://calendarific.com/favicon.ico
+updated_at: 2026-11-29 02:05

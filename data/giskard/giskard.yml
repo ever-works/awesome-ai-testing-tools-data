@@ -1,0 +1,28 @@
+name: Giskard
+description: Testing framework for LLMs and ML models.
+source_url: https://github.com/Giskard-AI/giskard-oss
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-testing
+  - ml-testing
+  - testing-framework
+featured: false
+markdown: |-
+  # Giskard
+
+  ## Overview
+
+  Giskard is a testing framework for LLMs and ML models.
+
+  ## Features
+
+  - LLM testing
+  - ML model testing
+  - Testing framework
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: Giskard AI
+updated_at: 2026-11-29 02:05

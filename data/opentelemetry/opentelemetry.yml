@@ -1,0 +1,38 @@
+name: OpenTelemetry
+description: Observability framework for distributed tracing and metrics
+  collection, providing vendor-neutral instrumentation for cloud-native
+  applications.
+source_url: https://opentelemetry.io/
+category: Observability and Monitoring
+tags:
+  - observability
+  - tracing
+  - metrics
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  OpenTelemetry is an observability framework for distributed tracing and
+  metrics collection, providing vendor-neutral instrumentation for cloud-native
+  applications.
+
+
+  ## Features
+
+
+  - Distributed tracing
+
+  - Metrics collection
+
+  - Language support
+
+  - Vendor neutral
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: CNCF
+updated_at: 2026-11-29 02:05

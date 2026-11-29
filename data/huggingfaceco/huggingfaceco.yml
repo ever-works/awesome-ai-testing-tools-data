@@ -1,0 +1,28 @@
+name: huggingface.co
+description: Build, train, and deploy NLP models for Pytorch, TensorFlow, and
+  JAX. Free up to 30k input characters/mo.
+source_url: https://huggingface.co/
+category: Testing AI Agents & LLM Apps
+tags:
+  - AI-Powered
+  - nlp
+  - machine-learning
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  huggingface.co is a platform for building, training, and deploying NLP models.
+
+  ## Features
+
+  - Build, train, and deploy NLP models
+  - Support for PyTorch, TensorFlow, and JAX
+  - Free tier: up to 30k input characters per month
+
+  ## Pricing
+
+  Free up to 30k input characters/month.
+brand: Hugging Face
+brand_logo_url: https://huggingface.co/favicon.ico
+updated_at: 2026-11-29 02:05

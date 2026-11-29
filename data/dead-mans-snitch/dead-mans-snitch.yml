@@ -1,0 +1,28 @@
+name: Dead Man's Snitch
+description: Dead Man's Snitch provides monitoring for cron jobs. One free
+  snitch (monitor), more if you refer others to sign up. It is a freemium,
+  cloud-hosted cron monitoring service.
+source_url: https://deadmanssnitch.com
+category: Cron Monitoring
+tags:
+  - freemium
+  - cron
+  - monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Dead Man's Snitch provides monitoring for cron jobs.
+
+  ## Features
+
+  - Cron job monitoring
+  - One free snitch (monitor)
+  - More snitches via referrals
+
+  ## Pricing
+
+  Freemium. One free monitor; additional monitors via referrals.
+brand: Dead Man's Snitch
+updated_at: 2026-11-29 02:05

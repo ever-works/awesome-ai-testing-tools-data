@@ -1,0 +1,27 @@
+name: Abstract API
+description: API suite for various use cases, including IP geolocation, phone
+  number validation, or email validation.
+source_url: https://www.abstractapi.com/
+category: AI Test Generation
+tags:
+  - API
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Abstract API is an API suite for various use cases.
+
+  ## Features
+
+  - IP geolocation API
+  - Phone number validation API
+  - Email validation API
+  - Various other API services
+
+  ## Pricing
+
+  Free tier available.
+brand: Abstract API
+brand_logo_url: https://www.abstractapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

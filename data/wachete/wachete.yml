@@ -1,0 +1,25 @@
+name: Wachete
+description: Wachete monitors five pages, checks every 24 hours. It is a
+  freemium, cloud-hosted page monitoring service.
+source_url: https://wachete.com
+category: Page Monitoring
+tags:
+  - freemium
+  - page-monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Wachete monitors web pages for changes.
+
+  ## Features
+
+  - Monitor five pages
+  - Checks every 24 hours
+
+  ## Pricing
+
+  Freemium. Free tier includes 5 pages checked daily.
+brand: Wachete
+updated_at: 2026-11-29 02:05

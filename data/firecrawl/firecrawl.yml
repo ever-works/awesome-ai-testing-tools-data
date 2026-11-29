@@ -1,0 +1,42 @@
+name: Firecrawl
+description: API that crawls websites and converts them into clean, LLM-ready
+  markdown or structured data, handling JavaScript rendering, proxies, and rate
+  limits. The free plan includes 1,000 credits per month with no credit card
+  required.
+source_url: https://firecrawl.dev/
+category: AI Test Generation
+tags:
+  - web-scraping
+  - api
+  - llm
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Firecrawl is an API that crawls websites and converts them into clean,
+  LLM-ready markdown or structured data.
+
+
+  ## Features
+
+
+  - Crawl websites
+
+  - Convert to LLM-ready markdown or structured data
+
+  - JavaScript rendering
+
+  - Proxies and rate limit handling
+
+  - Free plan: 1,000 credits per month
+
+
+  ## Pricing
+
+
+  Free plan includes 1,000 credits per month with no credit card required.
+brand: Firecrawl
+brand_logo_url: https://firecrawl.dev/favicon.ico
+updated_at: 2026-11-29 02:05

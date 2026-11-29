@@ -1,0 +1,43 @@
+name: Habitat
+description: Open-source embodied AI platform with photorealistic 3D
+  environments, navigation and interaction tasks, and sim-to-real transfer
+  evaluation. Licensed under MIT.
+source_url: https://aihabitat.org/
+category: Embodied Agent Testing
+tags:
+  - open-source
+  - embodied-ai
+  - 3d-environments
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Habitat is an open-source embodied AI platform with photorealistic 3D
+  environments for navigation and interaction testing.
+
+
+  ## Features
+
+
+  - Photorealistic 3D environments
+
+  - Navigation and interaction tasks
+
+  - Sim-to-real transfer evaluation
+
+  - High-performance simulator
+
+  - Replica and HM3D datasets
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license.
+brand: Facebook AI Research
+brand_logo_url: https://aihabitat.org/images/habitat-logo.png
+images:
+  - https://aihabitat.org/images/habitat-screenshot.png
+updated_at: 2026-11-29 02:05

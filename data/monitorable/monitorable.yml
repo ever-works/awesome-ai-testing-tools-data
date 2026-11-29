@@ -1,0 +1,32 @@
+name: Monitorable
+description: "Monitorable provides server health monitoring for Linux (bare
+  metal, VMs, LXC): host and Docker metrics, systemd services and SMART disk
+  health, with alerting, OpenTelemetry Collector agent. Free for 3 servers, no
+  card required. It is a freemium, cloud-hosted server monitoring service."
+source_url: https://monitorable.io
+category: Server Monitoring
+tags:
+  - freemium
+  - linux
+  - server-monitoring
+  - opentelemetry
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Monitorable provides server health monitoring for Linux.
+
+  ## Features
+
+  - Host and Docker metrics
+  - systemd services and SMART disk health
+  - Alerting
+  - OpenTelemetry Collector agent
+  - Free for 3 servers, no card required
+
+  ## Pricing
+
+  Freemium. Free for 3 servers.
+brand: Monitorable
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,29 @@
+name: Loco
+description: Loco is a translation management platform. It is free up to 2000
+  translations, unlimited translators, ten languages/project, 1000 translatable
+  assets/project. It is a freemium, cloud-hosted translation management
+  platform.
+source_url: https://localise.biz
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Loco is a translation management platform.
+
+  ## Features
+
+  - Free up to 2000 translations
+  - Unlimited translators
+  - Ten languages/project, 1000 translatable assets/project
+
+  ## Pricing
+
+  Freemium. Free tier allows up to 2000 translations with unlimited translators.
+brand: Loco
+updated_at: 2026-11-29 02:05

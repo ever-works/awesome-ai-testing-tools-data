@@ -1,0 +1,32 @@
+name: Relvato
+description: Relvato provides continuous website monitoring - rechecks all your
+  site vitals (performance, critical user journeys, visual design, security,
+  SEO, legal compliance, accessibility etc) after every code update. Free for
+  one site, no card needed. MCP also available. It is a freemium, cloud-hosted
+  website monitoring service.
+source_url: https://relvato.com
+category: Website Monitoring
+tags:
+  - freemium
+  - website-monitoring
+  - cloud
+  - mcp
+featured: false
+markdown: |
+  ## Overview
+
+  Relvato provides continuous website monitoring after every code update.
+
+  ## Features
+
+  - Performance, critical user journeys, visual design monitoring
+  - Security, SEO, legal compliance, accessibility checks
+  - Free for one site
+  - No card needed
+  - MCP available
+
+  ## Pricing
+
+  Freemium. Free for one site.
+brand: Relvato
+updated_at: 2026-11-29 02:05

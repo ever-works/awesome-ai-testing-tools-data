@@ -1,0 +1,29 @@
+name: CurlHub
+description: Proxy service for inspecting and debugging API calls. The free plan
+  includes 10,000 requests per month.
+source_url: https://curlhub.io/
+category: AI Test Generation
+tags:
+  - API
+  - debugging
+  - proxy
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  CurlHub is a proxy service for inspecting and debugging API calls.
+
+  ## Features
+
+  - Inspect API calls
+  - Debug API calls
+  - Proxy service
+  - Free plan: 10,000 requests per month
+
+  ## Pricing
+
+  Free plan includes 10,000 requests per month.
+brand: CurlHub
+brand_logo_url: https://curlhub.io/favicon.ico
+updated_at: 2026-11-29 02:05

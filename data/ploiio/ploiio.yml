@@ -1,0 +1,33 @@
+name: ploi.io
+description: ploi.io is a server management tool to easily manage and deploy
+  servers and sites. It is free for one server. It is a freemium, cloud-hosted
+  server management and deployment platform.
+source_url: https://ploi.io
+category: Server Management
+tags:
+  - freemium
+  - cloud
+  - deployment
+featured: false
+markdown: >
+  ## Overview
+
+
+  ploi.io is a server management tool for managing and deploying servers and
+  sites.
+
+
+  ## Features
+
+
+  - Manage and deploy servers and sites
+
+  - Free for one server
+
+
+  ## Pricing
+
+
+  Freemium. Free for one server.
+brand: ploi.io
+updated_at: 2026-11-29 02:05

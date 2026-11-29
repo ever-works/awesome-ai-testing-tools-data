@@ -1,0 +1,41 @@
+name: Hoverfly
+description: Lightweight service virtualization with proxy-based recording and replay.
+source_url: https://github.com/SpectoLabs/hoverfly
+category: Mock and Service Virtualization
+tags:
+  - open-source
+  - service-virtualization
+  - proxy-based
+  - recording
+  - replay
+featured: false
+markdown: >-
+  # Hoverfly
+
+
+  ## Overview
+
+
+  Hoverfly is a lightweight service virtualization tool with proxy-based
+  recording and replay.
+
+
+  ## Features
+
+
+  - Service virtualization
+
+  - Proxy-based recording
+
+  - Replay
+
+  - Lightweight
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

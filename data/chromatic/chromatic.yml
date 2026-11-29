@@ -1,0 +1,28 @@
+name: Chromatic
+description: Visual and interaction tests for Storybook.
+source_url: https://www.chromatic.com/
+category: Visual AI Testing
+tags:
+  - commercial
+  - visual-testing
+  - storybook
+  - interaction-testing
+featured: false
+markdown: |-
+  # Chromatic
+
+  ## Overview
+
+  Chromatic provides visual and interaction tests for Storybook.
+
+  ## Features
+
+  - Visual testing for Storybook
+  - Interaction tests
+  - Storybook integration
+
+  ## Pricing
+
+  Commercial (paid).
+brand: Chromatic
+updated_at: 2026-11-29 02:05

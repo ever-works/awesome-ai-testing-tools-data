@@ -1,0 +1,34 @@
+name: Synadia
+description: Synadia is NATS.io as a service, available on Global, AWS, GCP, and
+  Azure. It is free forever with 4k msg size, 50 active connections, and 5GB of
+  data per month. It is a freemium, cloud-hosted NATS messaging service.
+source_url: https://synadia.com
+category: Message Broker
+tags:
+  - freemium
+  - nats
+  - cloud
+  - messaging
+featured: false
+markdown: >
+  ## Overview
+
+
+  Synadia is NATS.io as a service on Global, AWS, GCP, and Azure.
+
+
+  ## Features
+
+
+  - NATS.io as a service
+
+  - Free forever: 4k msg size, 50 active connections, 5GB data per month
+
+
+  ## Pricing
+
+
+  Freemium. Free forever tier with 4k msg size, 50 active connections, and 5GB
+  of data per month.
+brand: Synadia
+updated_at: 2026-11-29 02:05

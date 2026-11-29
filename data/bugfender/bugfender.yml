@@ -1,0 +1,27 @@
+name: Bugfender
+description: Bugfender is a remote logging service. It is free up to 100k log
+  lines/day with 24 hours retention. It is a freemium, cloud-hosted log
+  management service.
+source_url: https://bugfender.com
+category: Log Management
+tags:
+  - freemium
+  - logs
+  - cloud
+  - mobile
+featured: false
+markdown: |
+  ## Overview
+
+  Bugfender is a remote logging service.
+
+  ## Features
+
+  - Remote logging
+  - Free up to 100k log lines/day with 24 hours retention
+
+  ## Pricing
+
+  Freemium. Free up to 100k log lines/day with 24h retention.
+brand: Bugfender
+updated_at: 2026-11-29 02:05

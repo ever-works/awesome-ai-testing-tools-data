@@ -1,0 +1,36 @@
+name: ServerAvatar
+description: ServerAvatar manages and monitors PHP-based web servers with
+  automated configurations. It is free for one server. It is a freemium,
+  cloud-hosted server management and monitoring platform.
+source_url: https://serveravatar.com
+category: Server Management
+tags:
+  - freemium
+  - php
+  - cloud
+  - monitoring
+featured: false
+markdown: >
+  ## Overview
+
+
+  ServerAvatar manages and monitors PHP-based web servers with automated
+  configurations.
+
+
+  ## Features
+
+
+  - Manage and monitor PHP-based web servers
+
+  - Automated configurations
+
+  - Free for one server
+
+
+  ## Pricing
+
+
+  Freemium. Free for one server.
+brand: ServerAvatar
+updated_at: 2026-11-29 02:05

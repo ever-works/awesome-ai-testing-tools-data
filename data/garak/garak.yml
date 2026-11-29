@@ -1,0 +1,29 @@
+name: Garak
+description: LLM vulnerability scanner from NVIDIA.
+source_url: https://github.com/NVIDIA/garak
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-vulnerability-scanner
+  - nvidia
+  - red-teaming
+featured: false
+markdown: |-
+  # Garak
+
+  ## Overview
+
+  Garak is an LLM vulnerability scanner from NVIDIA.
+
+  ## Features
+
+  - LLM vulnerability scanning
+  - Red teaming
+  - NVIDIA
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: NVIDIA
+updated_at: 2026-11-29 02:05

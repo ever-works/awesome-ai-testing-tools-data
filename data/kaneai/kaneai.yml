@@ -1,0 +1,41 @@
+name: KaneAI
+description: GenAI-native test agent for authoring, executing, and maintaining
+  tests using natural language.
+source_url: https://www.testmuai.com/kane-ai/
+category: Autonomous QA Agents
+tags:
+  - commercial
+  - genai
+  - test-agent
+  - natural-language
+  - test-maintenance
+featured: false
+markdown: >-
+  # KaneAI
+
+
+  ## Overview
+
+
+  KaneAI is a GenAI-native test agent for authoring, executing, and maintaining
+  tests using natural language.
+
+
+  ## Features
+
+
+  - GenAI-native test agent
+
+  - Natural language test authoring
+
+  - Test execution
+
+  - Test maintenance
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: LambdaTest
+updated_at: 2026-11-29 02:05

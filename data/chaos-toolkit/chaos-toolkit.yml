@@ -1,0 +1,43 @@
+name: Chaos Toolkit
+description: Open-source chaos engineering toolkit with extensible experiment
+  format, multiple platform support, and automated experiment execution.
+  Licensed under Apache 2.0.
+source_url: https://chaostoolkit.org/
+category: Chaos Engineering and Fault Injection
+tags:
+  - open-source
+  - chaos-engineering
+  - extensible
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Chaos Toolkit is an open-source chaos engineering toolkit with extensible
+  experiment format and automated execution.
+
+
+  ## Features
+
+
+  - Extensible experiment format
+
+  - Multiple platform support
+
+  - Automated experiment execution
+
+  - Discovery and probe capabilities
+
+  - Steady-state hypothesis validation
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license.
+brand: Chaos Toolkit
+brand_logo_url: https://chaostoolkit.org/images/logo.png
+images:
+  - https://chaostoolkit.org/images/chaos-toolkit-diagram.png
+updated_at: 2026-11-29 02:05

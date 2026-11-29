@@ -1,0 +1,37 @@
+name: GravEx Chat
+description: GravEx Chat is a free chat SDK that works for any client (web,
+  Android, iOS, or whatever). You create an API key and hand it over to your own
+  Agent (Claude, Codex...) with llms.txt, then you get your messenger to your
+  service. It is a free, cloud-hosted chat SDK.
+source_url: https://grex.chat
+category: Chat SDK
+tags:
+  - free
+  - chat-sdk
+  - api
+  - llm
+featured: false
+markdown: >
+  ## Overview
+
+
+  GravEx Chat is a free chat SDK that works for any client.
+
+
+  ## Features
+
+
+  - Free chat SDK for web, Android, iOS, or any client
+
+  - Create API key and hand it over to your own Agent (Claude, Codex...) with
+  llms.txt
+
+  - Get your messenger to your service
+
+
+  ## Pricing
+
+
+  Free.
+brand: GravEx Chat
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,37 @@
+name: Maestro
+description: YAML-based mobile UI automation that reads accessibility tree, no XPath needed.
+source_url: https://github.com/mobile-dev-inc/maestro
+category: Mobile AI Testing
+tags:
+  - open-core
+  - mobile-testing
+  - yaml
+  - accessibility-tree
+featured: false
+markdown: >-
+  # Maestro
+
+
+  ## Overview
+
+
+  Maestro is a YAML-based mobile UI automation tool that reads the accessibility
+  tree, with no XPath needed.
+
+
+  ## Features
+
+
+  - YAML-based mobile UI automation
+
+  - Accessibility tree reading
+
+  - No XPath required
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Mobile Dev Inc
+updated_at: 2026-11-29 02:05

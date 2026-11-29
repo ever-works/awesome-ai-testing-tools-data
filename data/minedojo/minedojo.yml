@@ -1,0 +1,36 @@
+name: MineDojo
+description: Minecraft-based agent environment for testing AI agents in
+  open-ended environments, providing a framework for embodied agent research in
+  Minecraft.
+source_url: https://minedojo.org/
+category: Testing AI Agents & LLM Apps
+tags:
+  - simulation
+  - Minecraft
+  - embodied AI
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  MineDojo is a Minecraft-based agent environment for testing AI agents in
+  open-ended environments, providing a framework for embodied agent research in
+  Minecraft.
+
+
+  ## Features
+
+
+  - Minecraft-based agent environment
+
+  - Open-ended environment testing
+
+  - Embodied agent research
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: MineDojo
+updated_at: 2026-11-29 02:05

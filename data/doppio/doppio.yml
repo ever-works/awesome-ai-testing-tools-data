@@ -1,0 +1,30 @@
+name: Doppio
+description: Managed API to generate and privately store PDFs and Screenshots
+  using top rendering technology. The free plan allows 400 PDFs and Screenshots
+  per month.
+source_url: https://doppio.io/
+category: AI Test Generation
+tags:
+  - API
+  - PDF
+  - screenshot
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Doppio is a managed API to generate and privately store PDFs and screenshots.
+
+  ## Features
+
+  - Generate PDFs and screenshots
+  - Privately store documents
+  - Top rendering technology
+  - Free plan: 400 PDFs and screenshots per month
+
+  ## Pricing
+
+  Free plan allows 400 PDFs and screenshots per month.
+brand: Doppio
+brand_logo_url: https://doppio.io/favicon.ico
+updated_at: 2026-11-29 02:05

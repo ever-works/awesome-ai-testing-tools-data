@@ -1,0 +1,28 @@
+name: Phare
+description: Phare provides uptime monitoring free for up to 100,000 events for
+  unlimited projects and unlimited status pages. It is a freemium, cloud-hosted
+  uptime monitoring service.
+source_url: https://phare.io
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Phare provides uptime monitoring.
+
+  ## Features
+
+  - Free for up to 100,000 events
+  - Unlimited projects
+  - Unlimited status pages
+
+  ## Pricing
+
+  Freemium. Free tier allows up to 100,000 events.
+brand: Phare
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,26 @@
+name: IP Geolocation API - Abstract
+description: IP Geolocation API from Abstract - Allows 1,000 free requests.
+source_url: https://www.abstractapi.com/api/ip-geolocation-api
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  IP Geolocation API from Abstract provides IP geolocation data.
+
+  ## Features
+
+  - IP geolocation API
+  - 1,000 free requests
+
+  ## Pricing
+
+  Allows 1,000 free requests.
+brand: Abstract API
+brand_logo_url: https://www.abstractapi.com/favicon.ico
+updated_at: 2026-11-29 02:05

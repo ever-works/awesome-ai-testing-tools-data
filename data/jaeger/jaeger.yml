@@ -1,0 +1,37 @@
+name: Jaeger
+description: Distributed tracing system for end-to-end latency tracking and root
+  cause analysis, monitoring and troubleshooting microservices-based distributed
+  systems.
+source_url: https://www.jaegertracing.io/
+category: Observability and Monitoring
+tags:
+  - tracing
+  - observability
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  Jaeger is a distributed tracing system for end-to-end latency tracking and
+  root cause analysis, monitoring and troubleshooting microservices-based
+  distributed systems.
+
+
+  ## Features
+
+
+  - End-to-end latency tracking
+
+  - Root cause analysis
+
+  - Service dependencies
+
+  - Performance optimization
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: CNCF
+updated_at: 2026-11-29 02:05

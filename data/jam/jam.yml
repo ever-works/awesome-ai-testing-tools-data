@@ -1,0 +1,25 @@
+name: Jam
+description: Jam provides developer friendly bug reports in one click. Free plan
+  with unlimited jams. It is a freemium, cloud-hosted bug reporting tool.
+source_url: https://jam.dev
+category: Bug Reporting
+tags:
+  - freemium
+  - bug-reporting
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Jam provides developer-friendly bug reports in one click.
+
+  ## Features
+
+  - One-click bug reports
+  - Free plan with unlimited jams
+
+  ## Pricing
+
+  Freemium. Free plan includes unlimited jams.
+brand: Jam
+updated_at: 2026-11-29 02:05

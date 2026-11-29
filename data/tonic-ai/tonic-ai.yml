@@ -1,0 +1,30 @@
+name: Tonic.ai
+description: Generate realistic safe test data from production using AI.
+source_url: https://www.tonic.ai/
+category: AI Test Data Generation
+tags:
+  - commercial
+  - test-data
+  - ai
+  - production-data
+  - data-masking
+featured: false
+markdown: |-
+  # Tonic.ai
+
+  ## Overview
+
+  Tonic.ai generates realistic safe test data from production using AI.
+
+  ## Features
+
+  - Realistic test data generation
+  - Production data subsetting
+  - AI-driven
+  - Data masking
+
+  ## Pricing
+
+  Commercial (paid).
+brand: Tonic.ai
+updated_at: 2026-11-29 02:05

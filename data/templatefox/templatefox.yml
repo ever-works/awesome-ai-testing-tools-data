@@ -1,0 +1,31 @@
+name: TemplateFox
+description: PDF generation API with a visual template editor, dynamic data
+  merging, and SDKs for 7 languages. Free plan includes 60 PDFs/month and 3
+  templates.
+source_url: https://templatefox.com/
+category: AI Test Generation
+tags:
+  - API
+  - pdf
+  - templates
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  TemplateFox is a PDF generation API with a visual template editor.
+
+  ## Features
+
+  - PDF generation API
+  - Visual template editor
+  - Dynamic data merging
+  - SDKs for 7 languages
+  - Free plan: 60 PDFs/month and 3 templates
+
+  ## Pricing
+
+  Free plan includes 60 PDFs/month and 3 templates.
+brand: TemplateFox
+brand_logo_url: https://templatefox.com/favicon.ico
+updated_at: 2026-11-29 02:05

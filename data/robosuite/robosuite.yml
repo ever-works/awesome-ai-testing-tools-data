@@ -1,0 +1,43 @@
+name: RoboSuite
+description: Open-source robot learning benchmark with standardized robot tasks,
+  multi-robot coordination testing, and physics-based simulation. Licensed under
+  MIT.
+source_url: https://robosuite.ai/
+category: Embodied Agent Testing
+tags:
+  - open-source
+  - robotics
+  - physics-simulation
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  RoboSuite is an open-source robot learning benchmark with standardized robot
+  tasks and physics-based simulation.
+
+
+  ## Features
+
+
+  - Standardized robot tasks
+
+  - Multi-robot coordination testing
+
+  - Physics-based simulation
+
+  - Robot manipulation benchmarks
+
+  - Gym-compatible interface
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license.
+brand: RoboSuite
+brand_logo_url: https://robosuite.ai/images/logo.png
+images:
+  - https://robosuite.ai/images/robosuite-screenshot.png
+updated_at: 2026-11-29 02:05

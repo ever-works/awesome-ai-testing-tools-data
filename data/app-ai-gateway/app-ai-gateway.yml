@@ -1,0 +1,43 @@
+name: App AI Gateway
+description: Gateway/proxy for calling AI providers from iOS applications
+  without shipping provider keys or building your own backend. Only allows
+  requests from your real app via App Attest, with rate limits and budgets per
+  user and per app. The free plan includes 1,000 requests per month, no card
+  required.
+source_url: https://appaigateway.com/
+category: Testing AI Agents & LLM Apps
+tags:
+  - AI-Powered
+  - gateway
+  - iOS
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  App AI Gateway is a gateway/proxy for calling AI providers from iOS
+  applications.
+
+
+  ## Features
+
+
+  - Call AI providers from iOS apps without shipping provider keys
+
+  - No need to build your own backend
+
+  - App Attest verification for real app requests
+
+  - Rate limits and budgets per user and per app
+
+  - Free plan: 1,000 requests per month
+
+
+  ## Pricing
+
+
+  Free plan includes 1,000 requests per month, no card required.
+brand: App AI Gateway
+brand_logo_url: https://appaigateway.com/favicon.ico
+updated_at: 2026-11-29 02:05

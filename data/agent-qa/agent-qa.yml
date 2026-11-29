@@ -1,0 +1,44 @@
+name: agent-qa
+description: Self-improving QA agent for natural-language web and mobile tests
+  with run memory, UI-change adaptation, and regression detection.
+source_url: https://github.com/vostride/agent-qa
+category: Autonomous QA Agents
+tags:
+  - open-source
+  - autonomous-qa
+  - natural-language
+  - web-testing
+  - mobile-testing
+featured: false
+markdown: >-
+  # agent-qa
+
+
+  ## Overview
+
+
+  agent-qa is a self-improving QA agent for natural-language web and mobile
+  tests with run memory, UI-change adaptation, and regression detection.
+
+
+  ## Features
+
+
+  - Self-improving QA agent
+
+  - Natural-language web and mobile tests
+
+  - Run memory
+
+  - UI-change adaptation
+
+  - Regression detection
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

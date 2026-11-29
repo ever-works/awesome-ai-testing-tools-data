@@ -1,0 +1,40 @@
+name: PingWise
+description: PingWise provides quorum-based uptime monitoring, using 15 probes
+  in 6 different continents. Pricing is credit based, offering 650,000 free
+  checks per month (translates to 75 free monitors at 5-minute checks). No
+  credit card, unlimited users. It is a freemium, cloud-hosted uptime monitoring
+  service.
+source_url: https://pingwise.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - multi-region
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  PingWise provides quorum-based uptime monitoring using 15 probes in 6
+  continents.
+
+
+  ## Features
+
+
+  - Quorum-based monitoring
+
+  - 15 probes, 6 continents
+
+  - 650,000 free checks/month (~75 monitors at 5-min checks)
+
+  - No credit card, unlimited users
+
+
+  ## Pricing
+
+
+  Freemium. Credit-based pricing with 650,000 free checks/month.
+brand: PingWise
+updated_at: 2026-11-29 02:05

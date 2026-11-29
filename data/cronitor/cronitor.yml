@@ -1,0 +1,37 @@
+name: Cronitor
+description: Cronitor provides performance insights and uptime monitoring for
+  cron jobs, websites, APIs and more. A free tier with five monitors. It is a
+  freemium, cloud-hosted monitoring platform.
+source_url: https://cronitor.io
+category: Cron Monitoring
+tags:
+  - freemium
+  - cron
+  - uptime
+  - api-monitoring
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Cronitor provides performance insights and uptime monitoring for cron jobs,
+  websites, APIs and more.
+
+
+  ## Features
+
+
+  - Cron job monitoring
+
+  - Uptime monitoring
+
+  - Free tier: five monitors
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes five monitors.
+brand: Cronitor
+updated_at: 2026-11-29 02:05

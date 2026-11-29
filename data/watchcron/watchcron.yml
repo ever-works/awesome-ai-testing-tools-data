@@ -1,0 +1,28 @@
+name: Watchcron
+description: Watchcron provides cron job monitoring with heartbeat pings and
+  alerts. Free tier with up to 5 monitors and email notifications. It is a
+  freemium, cloud-hosted cron monitoring service.
+source_url: https://watchcron.com
+category: Cron Monitoring
+tags:
+  - freemium
+  - cron
+  - heartbeat
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Watchcron provides cron job monitoring with heartbeat pings and alerts.
+
+  ## Features
+
+  - Cron job monitoring
+  - Heartbeat pings and alerts
+  - Free tier: up to 5 monitors and email notifications
+
+  ## Pricing
+
+  Freemium. Free tier includes up to 5 monitors.
+brand: Watchcron
+updated_at: 2026-11-29 02:05

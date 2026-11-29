@@ -1,0 +1,54 @@
+name: Coder Eval
+description: Framework for testing AI coding agents (Claude Code, Codex, Gemini)
+  and their skills by running them in a sandbox against declarative YAML tasks.
+  Grades the resulting files and commands with weighted criteria, LLM- and
+  agent-judged rubrics, and skill-activation precision/recall gates, then fails
+  CI on regressions.
+source_url: https://github.com/UiPath/coder_eval
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - ai-coding-agent-testing
+  - sandbox
+  - yaml-tasks
+featured: false
+markdown: >-
+  # Coder Eval
+
+
+  ## Overview
+
+
+  Coder Eval is a framework for testing AI coding agents (Claude Code, Codex,
+  Gemini) and their skills by running them in a sandbox against declarative YAML
+  tasks. It grades resulting files and commands with weighted criteria, LLM- and
+  agent-judged rubrics, and skill-activation precision/recall gates, then fails
+  CI on regressions.
+
+
+  ## Features
+
+
+  - AI coding agent testing
+
+  - Sandbox execution
+
+  - Declarative YAML tasks
+
+  - Weighted criteria grading
+
+  - LLM- and agent-judged rubrics
+
+  - Skill-activation precision/recall gates
+
+  - CI regression failure
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: UiPath
+updated_at: 2026-11-29 02:05

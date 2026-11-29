@@ -1,0 +1,47 @@
+name: finlight
+description: "Real-time financial news API with entity resolution (tickers,
+  ISIN) and sentiment tagging, available over REST, WebSocket, webhooks and an
+  MCP server. Free tier: 5,000 requests/month on both REST and MCP, 12-hour
+  delayed articles, no card required."
+source_url: https://finlight.ai/
+category: AI Test Generation
+tags:
+  - API
+  - financial-news
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  finlight is a real-time financial news API with entity resolution and
+  sentiment tagging.
+
+
+  ## Features
+
+
+  - Real-time financial news API
+
+  - Entity resolution (tickers, ISIN)
+
+  - Sentiment tagging
+
+  - REST, WebSocket, webhooks, and MCP server
+
+  - Free tier: 5,000 requests/month on both REST and MCP
+
+  - 12-hour delayed articles
+
+  - No card required
+
+
+  ## Pricing
+
+
+  Free tier: 5,000 requests/month on both REST and MCP, 12-hour delayed
+  articles, no card required.
+brand: finlight
+brand_logo_url: https://finlight.ai/favicon.ico
+updated_at: 2026-11-29 02:05

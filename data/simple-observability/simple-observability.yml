@@ -1,0 +1,29 @@
+name: Simple Observability
+description: Simple Observability is powerful server monitoring in a unified
+  platform for metrics and logs, with no setup complexity. Free for one server.
+  It is a freemium, cloud-hosted server monitoring platform.
+source_url: https://simpleobservability.com
+category: Server Monitoring
+tags:
+  - freemium
+  - server-monitoring
+  - metrics
+  - logs
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Simple Observability is server monitoring for metrics and logs.
+
+  ## Features
+
+  - Unified metrics and logs platform
+  - No setup complexity
+  - Free for one server
+
+  ## Pricing
+
+  Freemium. Free for one server.
+brand: Simple Observability
+updated_at: 2026-11-29 02:05

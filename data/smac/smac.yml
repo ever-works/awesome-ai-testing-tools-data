@@ -1,0 +1,35 @@
+name: SMAC
+description: StarCraft Multi-Agent Challenge, a benchmark for multi-agent
+  reinforcement learning research built on StarCraft II.
+source_url: https://github.com/oxwhirl/smac
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - multi-agent
+  - RL
+  - game
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  SMAC (StarCraft Multi-Agent Challenge) is a benchmark for multi-agent
+  reinforcement learning research built on StarCraft II.
+
+
+  ## Features
+
+
+  - StarCraft II-based multi-agent benchmark
+
+  - Multi-agent reinforcement learning research
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: SMAC
+updated_at: 2026-11-29 02:05

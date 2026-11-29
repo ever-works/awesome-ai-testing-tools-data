@@ -1,0 +1,29 @@
+name: Trophy
+description: Trophy is the gamification layer for consumer apps. Use pre-built
+  APIs and open-source UI components to ship achievements, streaks, points,
+  leaderboards and more. Free for up to 1,000 monthly active users.
+source_url: https://trophy.so/
+category: AI Test Generation
+tags:
+  - API
+  - gamification
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Trophy is a gamification layer for consumer apps.
+
+  ## Features
+
+  - Pre-built APIs for gamification
+  - Open-source UI components
+  - Achievements, streaks, points, leaderboards
+  - Free for up to 1,000 monthly active users
+
+  ## Pricing
+
+  Free for up to 1,000 monthly active users.
+brand: Trophy
+brand_logo_url: https://trophy.so/favicon.ico
+updated_at: 2026-11-29 02:05

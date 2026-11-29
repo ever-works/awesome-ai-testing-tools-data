@@ -1,0 +1,40 @@
+name: Coveralls
+description: Display test coverage reports, free for Open Source. Provides test
+  coverage reporting and analytics for software projects.
+source_url: https://coveralls.io/
+category: AI Test Generation
+tags:
+  - open-source
+  - free-plan
+  - coverage
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Coveralls is a test coverage reporting tool that displays test coverage
+  reports for software projects.
+
+
+  ## Features
+
+
+  - Test coverage reports
+
+  - Coverage analytics
+
+  - Free for Open Source projects
+
+  - CI/CD integration
+
+  - Multiple language support
+
+
+  ## Pricing
+
+
+  Free for Open Source projects.
+brand: Coveralls
+brand_logo_url: https://coveralls.io/assets/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

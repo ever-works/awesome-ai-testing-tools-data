@@ -1,0 +1,29 @@
+name: EMQX Serverless
+description: EMQX Serverless is a scalable and secure serverless MQTT broker you
+  can get in seconds. It offers 1 million session minutes per month free forever
+  (no credit card required). It is a free, cloud-hosted MQTT broker service.
+source_url: https://www.emqx.com
+category: MQTT Broker
+tags:
+  - free
+  - mqtt
+  - serverless
+  - cloud
+  - iot
+featured: false
+markdown: |
+  ## Overview
+
+  EMQX Serverless is a scalable and secure serverless MQTT broker.
+
+  ## Features
+
+  - Scalable and secure serverless MQTT broker
+  - 1M session minutes/month free forever
+  - No credit card required
+
+  ## Pricing
+
+  Free forever (1M session minutes/month, no credit card required).
+brand: EMQX
+updated_at: 2026-11-29 02:05

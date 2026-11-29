@@ -1,0 +1,30 @@
+name: MonitorMonk
+description: MonitorMonk is minimalist uptime monitoring with beautiful status
+  pages. The Forever Free plan offers HTTPS, Keyword, SSL and Response-time
+  monitoring for 10 websites or api-endpoints, and provides 2 dashboards/status
+  pages. It is a freemium, cloud-hosted uptime monitoring service.
+source_url: https://monitormonk.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  MonitorMonk is minimalist uptime monitoring with beautiful status pages.
+
+  ## Features
+
+  - HTTPS, Keyword, SSL, Response-time monitoring
+  - 10 websites or API endpoints
+  - 2 dashboards/status pages
+  - Forever Free plan
+
+  ## Pricing
+
+  Freemium. Forever Free plan for 10 endpoints.
+brand: MonitorMonk
+updated_at: 2026-11-29 02:05

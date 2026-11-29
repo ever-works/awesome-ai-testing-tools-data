@@ -1,0 +1,37 @@
+name: LLM Guard
+description: Security toolkit for LLMs, providing input/output sanitization,
+  prompt injection protection, and security scanning for language model
+  applications.
+source_url: https://github.com/protectai/llm-guard
+category: Safety and Security Testing
+tags:
+  - security
+  - LLM
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  LLM Guard is a security toolkit for LLMs, providing input/output sanitization,
+  prompt injection protection, and security scanning for language model
+  applications.
+
+
+  ## Features
+
+
+  - Input/output sanitization
+
+  - Prompt injection protection
+
+  - Security scanning for LLM applications
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Protect AI
+updated_at: 2026-11-29 02:05

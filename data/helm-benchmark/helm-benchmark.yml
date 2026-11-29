@@ -1,0 +1,46 @@
+name: HELM
+description: Stanford CRFM's open-source Python framework for holistic,
+  reproducible, and transparent evaluation of LLMs and multimodal models across
+  dozens of scenarios covering accuracy, robustness, efficiency, bias, and
+  safety.
+source_url: https://github.com/stanford-crfm/helm
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - LLM-evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  HELM (Holistic Evaluation of Language Models) is an open-source Python
+  framework developed by Stanford CRFM for the holistic, reproducible, and
+  transparent evaluation of LLMs and multimodal models.
+
+
+  ## Features
+
+
+  - Evaluation across dozens of scenarios
+
+  - Covers accuracy, robustness, efficiency, bias, and safety
+
+  - Supports both LLMs and multimodal models
+
+  - Designed for reproducibility and transparency
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/stanford-crfm/helm
+brand: Stanford CRFM
+images: []
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,36 @@
+name: TruthfulQA
+description: Benchmark dataset of 817 questions testing agent truthfulness
+  across domains, designed to measure the tendency of language models to produce
+  false or misleading answers.
+source_url: https://github.com/sylinrl/TruthfulQA
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - dataset
+  - truthfulness
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  TruthfulQA is a benchmark dataset of 817 questions designed to test agent
+  truthfulness across domains, measuring the tendency of language models to
+  produce false or misleading answers.
+
+
+  ## Features
+
+
+  - 817 questions across multiple domains
+
+  - Truthfulness evaluation for language models
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: TruthfulQA
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,25 @@
+name: StatusCake
+description: StatusCake provides website monitoring, unlimited tests free with
+  limitations. It is a freemium, cloud-hosted uptime monitoring service.
+source_url: https://www.statuscake.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  StatusCake provides website monitoring.
+
+  ## Features
+
+  - Website monitoring
+  - Unlimited tests free with limitations
+
+  ## Pricing
+
+  Freemium. Unlimited free tests with limitations.
+brand: StatusCake
+updated_at: 2026-11-29 02:05

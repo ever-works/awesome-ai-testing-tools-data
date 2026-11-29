@@ -1,0 +1,37 @@
+name: CloudAMQP
+description: CloudAMQP is RabbitMQ as a Service. The Little Lemur plan includes
+  max 1 million messages/month, max 20 concurrent connections, max 100 queues,
+  max 10,000 queued messages, and multiple nodes in different AZ's. It is a
+  freemium, cloud-hosted message broker service.
+source_url: https://www.cloudamqp.com
+category: Message Broker
+tags:
+  - freemium
+  - rabbitmq
+  - cloud
+  - messaging
+featured: false
+markdown: >
+  ## Overview
+
+
+  CloudAMQP is RabbitMQ as a Service.
+
+
+  ## Features
+
+
+  - RabbitMQ as a service
+
+  - Little Lemur plan: max 1M messages/month, max 20 concurrent connections, max
+  100 queues, max 10,000 queued messages
+
+  - Multiple nodes in different AZ's
+
+
+  ## Pricing
+
+
+  Freemium. Little Lemur free plan available.
+brand: CloudAMQP
+updated_at: 2026-11-29 02:05

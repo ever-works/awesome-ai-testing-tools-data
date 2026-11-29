@@ -1,0 +1,39 @@
+name: TruLens
+description: Evaluation framework for LLM apps with feedback functions and tracing.
+source_url: https://github.com/truera/trulens
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-evaluation
+  - feedback-functions
+  - tracing
+featured: false
+markdown: >-
+  # TruLens
+
+
+  ## Overview
+
+
+  TruLens is an evaluation framework for LLM apps with feedback functions and
+  tracing.
+
+
+  ## Features
+
+
+  - LLM app evaluation
+
+  - Feedback functions
+
+  - Tracing
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: TruEra
+updated_at: 2026-11-29 02:05

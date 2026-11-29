@@ -1,0 +1,29 @@
+name: PingPong
+description: PingPong is an advanced status page platform with monitoring. The
+  free tier includes one public customizable status page with an SSL subdomain.
+  Pro plan is offered to open-source projects and non-profits free of charge. It
+  is a freemium, cloud-hosted status page platform.
+source_url: https://pingpong.one
+category: Status Page
+tags:
+  - freemium
+  - status-page
+  - cloud
+  - opensource
+featured: false
+markdown: |
+  ## Overview
+
+  PingPong is a status page platform with monitoring.
+
+  ## Features
+
+  - Public customizable status page
+  - SSL subdomain
+  - Pro plan free for open-source projects and non-profits
+
+  ## Pricing
+
+  Freemium. Free tier includes one public status page.
+brand: PingPong
+updated_at: 2026-11-29 02:05

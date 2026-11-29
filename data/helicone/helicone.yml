@@ -1,0 +1,27 @@
+name: Helicone
+description: Open source LLM observability and prompt evaluation platform.
+source_url: https://github.com/Helicone/helicone
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-observability
+  - prompt-evaluation
+featured: false
+markdown: |-
+  # Helicone
+
+  ## Overview
+
+  Helicone is an open source LLM observability and prompt evaluation platform.
+
+  ## Features
+
+  - LLM observability
+  - Prompt evaluation
+  - Open source
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: Helicone
+updated_at: 2026-11-29 02:05

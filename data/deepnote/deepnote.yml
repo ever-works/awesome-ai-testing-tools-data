@@ -1,0 +1,43 @@
+name: Deepnote
+description: A new data science notebook. Jupyter is compatible with real-time
+  collaboration and running in the cloud. The free tier includes unlimited
+  personal projects, unlimited basic machines with 5GB RAM and 2vCPU, and teams
+  with up to 3 editors.
+source_url: https://deepnote.com/
+category: AI Test Generation
+tags:
+  - notebooks
+  - data-science
+  - collaboration
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Deepnote is a data science notebook compatible with Jupyter.
+
+
+  ## Features
+
+
+  - Data science notebook
+
+  - Jupyter compatible
+
+  - Real-time collaboration
+
+  - Runs in the cloud
+
+  - Free tier: unlimited personal projects, unlimited basic machines (5GB RAM,
+  2vCPU), teams up to 3 editors
+
+
+  ## Pricing
+
+
+  Free tier includes unlimited personal projects, unlimited basic machines with
+  5GB RAM and 2vCPU, and teams with up to 3 editors.
+brand: Deepnote
+brand_logo_url: https://deepnote.com/favicon.ico
+updated_at: 2026-11-29 02:05

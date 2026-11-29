@@ -1,0 +1,30 @@
+name: Pocket Alert
+description: Pocket Alert sends push notifications to your iOS and Android
+  devices. It integrates via API or Webhooks and maintains full control over
+  your alerts. The free plan allows 50 messages per day to 1 device and 1
+  application. It is a freemium, cloud-hosted push notification service.
+source_url: https://pocketalert.app
+category: Push Notifications
+tags:
+  - freemium
+  - push-notifications
+  - ios
+  - android
+  - api
+featured: false
+markdown: |
+  ## Overview
+
+  Pocket Alert sends push notifications to iOS and Android devices.
+
+  ## Features
+
+  - Integrate via API or Webhooks
+  - Full control over alerts
+  - Free plan: 50 messages per day to 1 device and 1 application
+
+  ## Pricing
+
+  Freemium. Free plan allows 50 messages/day to 1 device and 1 application.
+brand: Pocket Alert
+updated_at: 2026-11-29 02:05

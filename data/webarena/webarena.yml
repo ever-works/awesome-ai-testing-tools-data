@@ -1,0 +1,44 @@
+name: WebArena
+description: Self-hostable web environment for building and evaluating
+  autonomous agents on realistic, multi-site tasks. Open-source project hosted
+  on GitHub under web-arena-x.
+source_url: https://github.com/web-arena-x/webarena
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - web-agent
+featured: false
+markdown: >-
+  ## Overview
+
+
+  WebArena is an open-source, self-hostable web environment for building and
+  evaluating autonomous agents on realistic, multi-site tasks.
+
+
+  ## Features
+
+
+  - Self-hostable web environment
+
+  - Realistic multi-site tasks
+
+  - Designed for autonomous agent evaluation
+
+  - Supports web navigation and interaction tasks
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/web-arena-x/webarena
+brand: web-arena-x
+images: []
+updated_at: 2026-11-29 02:05

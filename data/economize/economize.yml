@@ -1,0 +1,35 @@
+name: Economize
+description: Economize helps demystify cloud infrastructure costs by organizing
+  cloud resources to optimize and report the same. Free for up to $5,000 spent
+  on Google Cloud Platform every month. It is a freemium, cloud-hosted cost
+  management service.
+source_url: https://economize.cloud
+category: Cloud Cost Management
+tags:
+  - freemium
+  - cost-management
+  - gcp
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Economize helps organize cloud resources to optimize and report cloud
+  infrastructure costs.
+
+
+  ## Features
+
+
+  - Cloud cost optimization and reporting
+
+  - Free for up to $5,000 spent on GCP per month
+
+
+  ## Pricing
+
+
+  Freemium. Free tier covers up to $5,000 GCP spend/month.
+brand: Economize
+updated_at: 2026-11-29 02:05

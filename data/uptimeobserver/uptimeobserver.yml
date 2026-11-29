@@ -1,0 +1,30 @@
+name: UptimeObserver
+description: UptimeObserver provides 20 uptime monitors with 5-minute intervals
+  and a customizable status page—even for commercial use. Unlimited, real-time
+  notifications via email and Telegram. No credit card needed to get started. It
+  is a freemium, cloud-hosted uptime monitoring service.
+source_url: https://uptimeobserver.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  UptimeObserver provides uptime monitoring with customizable status pages.
+
+  ## Features
+
+  - 20 uptime monitors with 5-minute intervals
+  - Customizable status page
+  - Unlimited real-time notifications via email and Telegram
+  - Commercial use allowed
+
+  ## Pricing
+
+  Freemium. Free tier includes 20 monitors.
+brand: UptimeObserver
+updated_at: 2026-11-29 02:05

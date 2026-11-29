@@ -1,0 +1,37 @@
+name: BrowserTools MCP
+description: Browser monitoring and console log access for AI agents via Chrome extension.
+source_url: https://github.com/AgentDeskAI/browser-tools-mcp
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - mcp
+  - browser-monitoring
+  - chrome-extension
+featured: false
+markdown: >-
+  # BrowserTools MCP
+
+
+  ## Overview
+
+
+  BrowserTools MCP is a browser monitoring and console log access tool for AI
+  agents via Chrome extension.
+
+
+  ## Features
+
+
+  - MCP server for browser monitoring
+
+  - Console log access for AI agents
+
+  - Chrome extension
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: AgentDeskAI
+updated_at: 2026-11-29 02:05

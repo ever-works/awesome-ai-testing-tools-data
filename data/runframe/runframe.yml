@@ -1,0 +1,32 @@
+name: Runframe
+description: Runframe provides on-call alerting, incident management, and
+  public/private status pages. The free plan includes up to 5 users, 1 team, 1
+  on-call schedule, basic status pages, incident lifecycle, and Slack-native
+  incident response. It is a freemium, cloud-hosted incident management
+  platform.
+source_url: https://runframe.com
+category: Incident Management
+tags:
+  - freemium
+  - on-call
+  - incident-management
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Runframe provides on-call alerting, incident management, and status pages.
+
+  ## Features
+
+  - On-call alerting
+  - Incident management
+  - Public/private status pages
+  - Free plan: 5 users, 1 team, 1 on-call schedule
+
+  ## Pricing
+
+  Freemium. Free plan includes up to 5 users.
+brand: Runframe
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,29 @@
+name: Mocko.dev
+description: Proxy your API, choose which endpoints to mock in the cloud and
+  inspect traffic, for free. Speed up your development and integration tests.
+source_url: https://mocko.dev/
+category: AI Test Generation
+tags:
+  - mocking
+  - API
+  - testing
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Mocko.dev is a tool for proxying APIs and mocking endpoints in the cloud.
+
+  ## Features
+
+  - Proxy your API
+  - Choose which endpoints to mock in the cloud
+  - Inspect traffic
+  - Free for development and integration tests
+
+  ## Pricing
+
+  Free.
+brand: Mocko.dev
+brand_logo_url: https://mocko.dev/favicon.ico
+updated_at: 2026-11-29 02:05

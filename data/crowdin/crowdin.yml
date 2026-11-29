@@ -1,0 +1,27 @@
+name: Crowdin
+description: Crowdin is a localization platform offering unlimited projects,
+  unlimited strings, and collaborators for Open Source. It is a freemium,
+  cloud-hosted translation management platform.
+source_url: https://crowdin.com
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - opensource
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Crowdin is a localization platform.
+
+  ## Features
+
+  - Unlimited projects, unlimited strings, and collaborators for Open Source
+
+  ## Pricing
+
+  Freemium. Free for Open Source projects.
+brand: Crowdin
+updated_at: 2026-11-29 02:05

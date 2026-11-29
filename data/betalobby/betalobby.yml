@@ -1,0 +1,38 @@
+name: BetaLobby
+description: BetaLobby is a closed testing platform for Android developers to
+  distribute pre-release Google Play builds. It supports internal app sharing
+  across 16-developer teams, install verification, and 14-day daily check-ins to
+  meet the 12-tester production requirement. It is free with no paid plans.
+source_url: https://betalobby.app
+category: Mobile App Distribution
+tags:
+  - free
+  - android
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  BetaLobby is a closed testing platform for Android developers to distribute
+  pre-release Google Play builds across teams.
+
+
+  ## Features
+
+
+  - Distribute pre-release Google Play builds
+
+  - Internal app sharing for 16-developer teams
+
+  - Verify installs and track 14-day daily check-ins
+
+  - Helps meet the 12-tester production requirement
+
+
+  ## Pricing
+
+
+  Free, no paid plans.
+brand: BetaLobby
+updated_at: 2026-11-29 02:05

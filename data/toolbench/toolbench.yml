@@ -1,0 +1,44 @@
+name: ToolBench
+description: Open-source large-scale tool-use evaluation framework with 16,000+
+  real-world APIs, multi-tool scenario testing, and automatic evaluation
+  metrics. Licensed under Apache 2.0.
+source_url: https://github.com/OpenBMB/ToolBench
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - tool-use
+  - api-evaluation
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ToolBench is an open-source large-scale tool-use evaluation framework with
+  16,000+ real-world APIs.
+
+
+  ## Features
+
+
+  - 16,000+ real-world APIs
+
+  - Multi-tool scenario testing
+
+  - Automatic evaluation metrics
+
+  - Tool retrieval and selection
+
+  - Tool execution evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license. Repository:
+  https://github.com/OpenBMB/ToolBench
+brand: OpenBMB
+brand_logo_url: https://github.com/OpenBMB/ToolBench/raw/main/logo.png
+images:
+  - https://github.com/OpenBMB/ToolBench/raw/main/docs/framework.png
+updated_at: 2026-11-29 02:05

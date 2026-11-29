@@ -1,0 +1,38 @@
+name: Localhero.ai
+description: Localhero.ai provides automatic on-brand translations on every pull
+  request, with glossary and translation memory. It is free for 1 project, 250
+  translation credits/month (~4,000 words). It is a freemium, cloud-hosted AI
+  localization platform.
+source_url: https://localhero.ai
+category: Translation Management
+tags:
+  - freemium
+  - ai-powered
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: >
+  ## Overview
+
+
+  Localhero.ai provides automatic on-brand translations on every pull request,
+  with glossary and translation memory.
+
+
+  ## Features
+
+
+  - Automatic on-brand translations on every pull request
+
+  - Glossary and translation memory
+
+  - Free for 1 project, 250 translation credits/month (~4,000 words)
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 1 project, 250 translation credits/month.
+brand: Localhero.ai
+updated_at: 2026-11-29 02:05

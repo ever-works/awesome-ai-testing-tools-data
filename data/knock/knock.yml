@@ -1,0 +1,29 @@
+name: Knock
+description: Knock is notifications infrastructure for developers. It sends to
+  multiple channels like in-app, email, SMS, Slack, and push with a single API
+  call. The free plan includes 10,000 messages per month. It is a freemium,
+  cloud-hosted notification infrastructure service.
+source_url: https://knock.app
+category: Notification API
+tags:
+  - freemium
+  - api
+  - notifications
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Knock is notifications infrastructure for developers.
+
+  ## Features
+
+  - Send to multiple channels: in-app, email, SMS, Slack, push
+  - Single API call
+  - Free plan: 10,000 messages/month
+
+  ## Pricing
+
+  Freemium. Free plan includes 10,000 messages/mo.
+brand: Knock
+updated_at: 2026-11-29 02:05

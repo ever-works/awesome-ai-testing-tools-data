@@ -1,0 +1,43 @@
+name: API-Bank
+description: Open-source tool-augmented LLM evaluation platform with API call
+  sequence validation, domain-specific tool testing, and human-annotated test
+  cases. Licensed under Apache 2.0.
+source_url: https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - api-evaluation
+  - tool-augmented
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  API-Bank is an open-source tool-augmented LLM evaluation platform for testing
+  API call sequences and domain-specific tools.
+
+
+  ## Features
+
+
+  - API call sequence validation
+
+  - Domain-specific tool testing
+
+  - Human-annotated test cases
+
+  - Tool-augmented LLM evaluation
+
+  - Multi-turn API interaction
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license.
+brand: Alibaba DAMO Academy
+brand_logo_url: https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank/logo.png
+images:
+  - https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank/framework.png
+updated_at: 2026-11-29 02:05

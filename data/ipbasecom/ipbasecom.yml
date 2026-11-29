@@ -1,0 +1,27 @@
+name: ipbase.com
+description: IP Geolocation API - Forever free plan that spans 150 monthly requests.
+source_url: https://ipbase.com/
+category: AI Test Generation
+tags:
+  - API
+  - geolocation
+  - ip
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  ipbase.com provides IP geolocation API with a forever free plan.
+
+  ## Features
+
+  - IP geolocation API
+  - Forever free plan
+  - 150 monthly requests
+
+  ## Pricing
+
+  Forever free plan spans 150 monthly requests.
+brand: ipbase.com
+brand_logo_url: https://ipbase.com/favicon.ico
+updated_at: 2026-11-29 02:05

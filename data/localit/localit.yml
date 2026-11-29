@@ -1,0 +1,31 @@
+name: Localit
+description: Localit is a fast, developer-friendly localization platform with
+  seamless and free GitHub/GitLab integration, AI-assisted and manual
+  translations, and a generous free plan (includes 2 users, 500 keys, and
+  unlimited projects). It is a freemium, cloud-hosted localization platform.
+source_url: https://localit.io
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - github
+  - gitlab
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Localit is a fast, developer-friendly localization platform.
+
+  ## Features
+
+  - GitHub/GitLab integration
+  - AI-assisted and manual translations
+  - Free plan: 2 users, 500 keys, unlimited projects
+
+  ## Pricing
+
+  Freemium. Free plan includes 2 users, 500 keys, unlimited projects.
+brand: Localit
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,40 @@
+name: Playwright MCP
+description: Official Playwright MCP server giving AI agents full browser
+  control through structured accessibility snapshots.
+source_url: https://github.com/microsoft/playwright-mcp
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - mcp
+  - playwright
+  - browser-automation
+featured: false
+markdown: >-
+  # Playwright MCP
+
+
+  ## Overview
+
+
+  Playwright MCP is the official Playwright MCP server giving AI agents full
+  browser control through structured accessibility snapshots.
+
+
+  ## Features
+
+
+  - MCP server for Playwright
+
+  - AI agent browser control
+
+  - Structured accessibility snapshots
+
+  - Official Microsoft project
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Microsoft
+updated_at: 2026-11-29 02:05

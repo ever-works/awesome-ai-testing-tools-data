@@ -1,0 +1,35 @@
+name: Orshot
+description: Automate Videos, PDFs and Images from templates via API, n8n,
+  Zapier and AI Agents. Design templates in a visual editor (or import from
+  Canva or Figma), then automate bulk generation from your data source. The free
+  plan includes 100 render credits every month.
+source_url: https://orshot.com/
+category: AI Test Generation
+tags:
+  - API
+  - video
+  - pdf
+  - image
+  - automation
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Orshot automates Videos, PDFs and Images from templates via API.
+
+  ## Features
+
+  - Automate videos, PDFs, and images from templates
+  - API, n8n, Zapier, and AI Agents integration
+  - Visual template editor
+  - Import from Canva or Figma
+  - Bulk generation from data source
+  - Free plan: 100 render credits every month
+
+  ## Pricing
+
+  Free plan includes 100 render credits every month.
+brand: Orshot
+brand_logo_url: https://orshot.com/favicon.ico
+updated_at: 2026-11-29 02:05

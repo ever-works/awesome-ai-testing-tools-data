@@ -1,0 +1,45 @@
+name: IBM Adversarial Robustness Toolbox (ART)
+description: Open-source Python library for ML security testing with evasion,
+  poisoning, extraction, and inference attacks, support for multiple frameworks
+  and domains, and red-team testing capabilities for NLP and vision agents.
+  Licensed under BSD 3-Clause.
+source_url: https://github.com/Trusted-AI/adversarial-robustness-toolbox
+category: Chaos Engineering and Fault Injection
+tags:
+  - open-source
+  - ml-security
+  - adversarial-testing
+  - bsd-3-clause
+featured: false
+markdown: >-
+  ## Overview
+
+
+  IBM Adversarial Robustness Toolbox (ART) is an open-source Python library for
+  ML security testing and adversarial robustness.
+
+
+  ## Features
+
+
+  - Evasion, poisoning, extraction, and inference attacks
+
+  - Support for multiple frameworks and domains
+
+  - Red-team testing capabilities for NLP and vision agents
+
+  - Adversarial attack implementation
+
+  - Defense mechanism evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source under the BSD 3-Clause license. Repository:
+  https://github.com/Trusted-AI/adversarial-robustness-toolbox
+brand: IBM
+brand_logo_url: https://github.com/Trusted-AI/adversarial-robustness-toolbox/raw/main/docs/source/_static/img/ART-logo.png
+images:
+  - https://github.com/Trusted-AI/adversarial-robustness-toolbox/raw/main/docs/source/_static/img/ART-overview.png
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,31 @@
+name: microlink.io
+description: It turns any website into data such as metatags normalization,
+  beauty link previews, scraping capabilities, or screenshots as a service. 50
+  requests per day, every day free.
+source_url: https://microlink.io/
+category: AI Test Generation
+tags:
+  - API
+  - web-scraping
+  - screenshots
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  microlink.io turns any website into data.
+
+  ## Features
+
+  - Metatags normalization
+  - Link previews
+  - Scraping capabilities
+  - Screenshots as a service
+  - 50 requests per day, every day free
+
+  ## Pricing
+
+  50 requests per day, every day free.
+brand: microlink.io
+brand_logo_url: https://microlink.io/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,35 @@
+name: WorkBench
+description: Dataset focusing on workplace tasks like email and scheduling,
+  developed by Microsoft for evaluating AI agent performance in workplace
+  scenarios.
+source_url: https://github.com/microsoft/WorkBench
+category: Testing AI Agents & LLM Apps
+tags:
+  - benchmark
+  - dataset
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  WorkBench is a Microsoft-developed dataset focusing on workplace tasks such as
+  email and scheduling, used for evaluating AI agent performance in workplace
+  scenarios.
+
+
+  ## Features
+
+
+  - Workplace task dataset (email, scheduling)
+
+  - AI agent performance evaluation
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Microsoft
+updated_at: 2026-11-29 02:05

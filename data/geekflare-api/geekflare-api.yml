@@ -1,0 +1,46 @@
+name: Geekflare API
+description: Geekflare API lets you scrape websites into Markdown, take
+  screenshots, perform TLS scans and DNS lookups, test load times, and more. The
+  free plan offers 500 API credits per month (e.g., 500 DNS lookups, 250 web
+  scrapes, or 100 screenshots).
+source_url: https://geekflare.com/api/
+category: AI Test Generation
+tags:
+  - API
+  - web-scraping
+  - screenshots
+  - tls-scanning
+  - dns
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Geekflare API provides web scraping, screenshots, TLS scans, DNS lookups, and
+  load time testing.
+
+
+  ## Features
+
+
+  - Scrape websites into Markdown
+
+  - Take screenshots
+
+  - Perform TLS scans
+
+  - DNS lookups
+
+  - Test load times
+
+  - Free plan: 500 API credits per month
+
+
+  ## Pricing
+
+
+  Free plan offers 500 API credits per month.
+brand: Geekflare
+brand_logo_url: https://geekflare.com/favicon.ico
+updated_at: 2026-11-29 02:05

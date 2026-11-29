@@ -1,0 +1,32 @@
+name: Vinktar
+description: Vinktar provides error tracking and product analytics in one tool,
+  set up and queried by your coding agent over MCP. Free for 1M events and 50k
+  errors per month, no card required. It is a freemium, cloud-hosted error
+  tracking platform.
+source_url: https://vinktar.com
+category: Error Tracking
+tags:
+  - freemium
+  - error-tracking
+  - analytics
+  - mcp
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Vinktar provides error tracking and product analytics in one tool.
+
+  ## Features
+
+  - Error tracking
+  - Product analytics
+  - MCP integration
+  - Free for 1M events and 50k errors per month
+  - No card required
+
+  ## Pricing
+
+  Freemium. Free tier includes 1M events and 50k errors/month.
+brand: Vinktar
+updated_at: 2026-11-29 02:05

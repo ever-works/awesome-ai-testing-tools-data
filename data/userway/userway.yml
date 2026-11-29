@@ -1,0 +1,28 @@
+name: UserWay
+description: AI-powered WCAG compliance scanner.
+source_url: https://userway.org/
+category: AI for Accessibility Testing
+tags:
+  - open-core
+  - ai-powered
+  - wcag
+  - compliance-scanner
+featured: false
+markdown: |-
+  # UserWay
+
+  ## Overview
+
+  UserWay is an AI-powered WCAG compliance scanner.
+
+  ## Features
+
+  - WCAG compliance scanning
+  - AI-powered
+  - Accessibility compliance
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: UserWay
+updated_at: 2026-11-29 02:05

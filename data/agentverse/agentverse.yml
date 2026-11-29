@@ -1,0 +1,44 @@
+name: AgentVerse
+description: Open-source framework for building and testing multi-agent systems
+  with simulation-based testing, agent interaction analysis, scalability testing
+  tools, and visualization of agent behaviors. Licensed under MIT.
+source_url: https://github.com/OpenAgentX/AgentVerse
+category: Open Source
+tags:
+  - open-source
+  - multi-agent
+  - simulation
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AgentVerse is an open-source framework for building and testing multi-agent
+  systems with simulation and visualization capabilities.
+
+
+  ## Features
+
+
+  - Simulation-based testing
+
+  - Agent interaction analysis
+
+  - Scalability testing tools
+
+  - Visualization of agent behaviors
+
+  - Multi-agent orchestration
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/OpenAgentX/AgentVerse
+brand: OpenAgentX
+brand_logo_url: https://github.com/OpenAgentX/AgentVerse/raw/main/logo.png
+images:
+  - https://github.com/OpenAgentX/AgentVerse/raw/main/docs/images/architecture.png
+updated_at: 2026-11-29 02:05

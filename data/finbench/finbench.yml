@@ -1,0 +1,44 @@
+name: FinBench
+description: Open-source financial AI evaluation benchmark with public financial
+  document analysis, numerical reasoning validation, and compliance checking
+  tools. Licensed under MIT.
+source_url: https://github.com/patronus-ai/finance-bench
+category: Domain-Specific Agent Testing
+tags:
+  - open-source
+  - finance
+  - numerical-reasoning
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FinBench is an open-source financial AI evaluation benchmark with document
+  analysis and numerical reasoning validation.
+
+
+  ## Features
+
+
+  - Public financial document analysis
+
+  - Numerical reasoning validation
+
+  - Compliance checking tools
+
+  - Financial QA evaluation
+
+  - Document understanding metrics
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license. Repository:
+  https://github.com/patronus-ai/finance-bench
+brand: Patronus AI
+brand_logo_url: https://github.com/patronus-ai/finance-bench/raw/main/logo.png
+images:
+  - https://github.com/patronus-ai/finance-bench/raw/main/docs/evaluation.png
+updated_at: 2026-11-29 02:05

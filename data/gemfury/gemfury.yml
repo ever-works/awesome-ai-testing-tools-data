@@ -1,0 +1,27 @@
+name: Gemfury
+description: Private and public artifact repos for Maven, PyPi, NPM, Go Module,
+  Nuget, APT, and RPM repositories. Free for public projects.
+source_url: https://gemfury.com/
+category: Artifact Repos
+tags:
+  - package-management
+  - repository
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Gemfury provides private and public artifact repositories.
+
+  ## Features
+
+  - Private and public artifact repos
+  - Support for Maven, PyPi, NPM, Go Module, Nuget, APT, and RPM repositories
+  - Free for public projects
+
+  ## Pricing
+
+  Free for public projects.
+brand: Gemfury
+brand_logo_url: https://gemfury.com/favicon.ico
+updated_at: 2026-11-29 02:05

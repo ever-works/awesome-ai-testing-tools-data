@@ -1,0 +1,31 @@
+name: Pingaroo
+description: Pingaroo provides 1 website, 2 URLs, uptime check with 15 minutes
+  interval, SSL/DNS/domain checks, email alerts, no credit card needed. It is a
+  freemium, cloud-hosted uptime monitoring service.
+source_url: https://pingaroo.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - ssl
+  - dns
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Pingaroo provides uptime monitoring.
+
+  ## Features
+
+  - 1 website, 2 URLs
+  - 15-minute interval checks
+  - SSL/DNS/domain checks
+  - Email alerts
+  - No credit card needed
+
+  ## Pricing
+
+  Freemium. Free tier includes 1 website and 2 URLs.
+brand: Pingaroo
+updated_at: 2026-11-29 02:05

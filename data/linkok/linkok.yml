@@ -1,0 +1,28 @@
+name: LinkOK
+description: LinkOK is an online broken link checker, free for small websites up
+  to 100 pages, completely free for open-source projects. It is a freemium,
+  cloud-hosted broken link checker.
+source_url: https://linkok.com
+category: Broken Link Checker
+tags:
+  - freemium
+  - broken-link
+  - cloud
+  - opensource
+featured: false
+markdown: |
+  ## Overview
+
+  LinkOK is an online broken link checker.
+
+  ## Features
+
+  - Broken link checking
+  - Free for small websites up to 100 pages
+  - Completely free for open-source projects
+
+  ## Pricing
+
+  Freemium. Free for up to 100 pages; free for open-source.
+brand: LinkOK
+updated_at: 2026-11-29 02:05

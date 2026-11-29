@@ -1,0 +1,28 @@
+name: Bleemeo
+description: Bleemeo is free for 3 servers, 5 uptime monitors, unlimited users,
+  unlimited dashboards, unlimited alerting rules. It is a freemium, cloud-hosted
+  server monitoring platform.
+source_url: https://bleemeo.com
+category: Server Monitoring
+tags:
+  - freemium
+  - server-monitoring
+  - uptime
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Bleemeo is a server monitoring platform.
+
+  ## Features
+
+  - Free for 3 servers
+  - 5 uptime monitors
+  - Unlimited users, dashboards, alerting rules
+
+  ## Pricing
+
+  Freemium. Free tier supports 3 servers and 5 uptime monitors.
+brand: Bleemeo
+updated_at: 2026-11-29 02:05

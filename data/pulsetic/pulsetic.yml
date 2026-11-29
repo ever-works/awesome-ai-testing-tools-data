@@ -1,0 +1,31 @@
+name: Pulsetic
+description: Pulsetic offers 10 monitors, 6 months of historical uptime/logs,
+  unlimited status pages, and custom domains included! For infinite time and
+  unlimited email alerts for free. No credit card required. It is a freemium,
+  cloud-hosted uptime monitoring service.
+source_url: https://pulsetic.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Pulsetic provides uptime monitoring with status pages.
+
+  ## Features
+
+  - 10 monitors
+  - 6 months historical uptime/logs
+  - Unlimited status pages and custom domains
+  - Unlimited email alerts for free
+  - No credit card required
+
+  ## Pricing
+
+  Freemium. Free tier includes 10 monitors with 6 months history.
+brand: Pulsetic
+updated_at: 2026-11-29 02:05

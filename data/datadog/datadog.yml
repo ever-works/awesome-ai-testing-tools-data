@@ -1,0 +1,26 @@
+name: Datadog
+description: Datadog is an observability platform. It is free for up to 5 nodes.
+  It is a freemium, cloud-hosted observability platform.
+source_url: https://www.datadoghq.com
+category: Observability
+tags:
+  - freemium
+  - observability
+  - cloud
+  - monitoring
+featured: false
+markdown: |
+  ## Overview
+
+  Datadog is an observability platform.
+
+  ## Features
+
+  - Observability and monitoring
+  - Free for up to 5 nodes
+
+  ## Pricing
+
+  Freemium. Free tier supports up to 5 nodes.
+brand: Datadog
+updated_at: 2026-11-29 02:05

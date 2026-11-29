@@ -1,0 +1,28 @@
+name: Shortest
+description: QA via natural language AI tests, built on Playwright.
+source_url: https://github.com/antiwork/shortest
+category: Natural Language Test Authoring
+tags:
+  - open-source
+  - natural-language
+  - playwright
+  - qa
+featured: false
+markdown: |-
+  # Shortest
+
+  ## Overview
+
+  Shortest provides QA via natural language AI tests, built on Playwright.
+
+  ## Features
+
+  - Natural language AI tests
+  - Playwright-based
+  - QA automation
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,29 @@
+name: LastPing
+description: LastPing is a dead man's switch for AI agents, cron jobs and CI.
+  Free for individuals with unlimited monitors and destinations. Let AI agents
+  build monitoring for everything including themselves. It is a freemium,
+  cloud-hosted dead man's switch service.
+source_url: https://lastping.com
+category: Dead Man's Switch
+tags:
+  - freemium
+  - dead-mans-switch
+  - cron
+  - ci
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  LastPing is a dead man's switch for AI agents, cron jobs and CI.
+
+  ## Features
+
+  - Dead man's switch monitoring
+  - Free for individuals with unlimited monitors and destinations
+
+  ## Pricing
+
+  Freemium. Free for individuals with unlimited monitors.
+brand: LastPing
+updated_at: 2026-11-29 02:05

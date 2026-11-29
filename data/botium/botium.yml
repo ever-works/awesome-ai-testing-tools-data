@@ -1,0 +1,45 @@
+name: Botium
+description: Open-source testing framework for chatbots and voice assistants
+  with automated dialogue flow testing, multi-channel support (web, voice,
+  messaging), and assertion libraries for NLU testing. Licensed under Apache
+  2.0.
+source_url: https://www.botium.ai/
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - chatbots
+  - voice-assistants
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Botium is an open-source testing framework for chatbots and voice assistants
+  with automated dialogue testing capabilities.
+
+
+  ## Features
+
+
+  - Automated dialogue flow testing
+
+  - Multi-channel support (web, voice, messaging)
+
+  - Assertion libraries for NLU testing
+
+  - Conversation flow validation
+
+  - Cross-platform bot testing
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license. Repository:
+  https://github.com/codeforequity-at/botium-core
+brand: Botium
+brand_logo_url: https://www.botium.ai/logo.svg
+images:
+  - https://www.botium.ai/botium-architecture.png
+updated_at: 2026-11-29 02:05

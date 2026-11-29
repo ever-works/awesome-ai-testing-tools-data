@@ -1,0 +1,30 @@
+name: Mockfly
+description: Trusted development tool for API mocking and feature flag
+  management. Quickly generate and control mock APIs with an intuitive
+  interface. Free tier offers 500 requests per day.
+source_url: https://mockfly.com/
+category: AI Test Generation
+tags:
+  - mocking
+  - API
+  - testing
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Mockfly is a development tool for API mocking and feature flag management.
+
+  ## Features
+
+  - API mocking
+  - Feature flag management
+  - Intuitive interface for generating and controlling mock APIs
+  - Free tier: 500 requests per day
+
+  ## Pricing
+
+  Free tier: 500 requests per day.
+brand: Mockfly
+brand_logo_url: https://mockfly.com/favicon.ico
+updated_at: 2026-11-29 02:05

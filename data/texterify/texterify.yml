@@ -1,0 +1,25 @@
+name: Texterify
+description: Texterify is a translation management platform. It is free for a
+  single user. It is a freemium, cloud-hosted translation management platform.
+source_url: https://texterify.com
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Texterify is a translation management platform.
+
+  ## Features
+
+  - Free for a single user
+
+  ## Pricing
+
+  Freemium. Free tier for a single user.
+brand: Texterify
+updated_at: 2026-11-29 02:05

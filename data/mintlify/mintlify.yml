@@ -1,0 +1,30 @@
+name: Mintlify
+description: Modern standard for API documentation. Beautiful and
+  easy-to-maintain UI components, in-app search, and interactive playground.
+  Free for 1 editor.
+source_url: https://mintlify.com/
+category: AI Test Generation
+tags:
+  - API
+  - documentation
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Mintlify is a modern standard for API documentation.
+
+  ## Features
+
+  - API documentation
+  - Beautiful UI components
+  - In-app search
+  - Interactive playground
+  - Free for 1 editor
+
+  ## Pricing
+
+  Free for 1 editor.
+brand: Mintlify
+brand_logo_url: https://mintlify.com/favicon.ico
+updated_at: 2026-11-29 02:05

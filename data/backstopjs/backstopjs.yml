@@ -1,0 +1,26 @@
+name: BackstopJS
+description: Visual regression testing for responsive web UIs.
+source_url: https://github.com/garris/BackstopJS
+category: Visual AI Testing
+tags:
+  - open-source
+  - visual-regression
+  - responsive-web
+featured: false
+markdown: |-
+  # BackstopJS
+
+  ## Overview
+
+  BackstopJS is a visual regression testing tool for responsive web UIs.
+
+  ## Features
+
+  - Visual regression testing
+  - Responsive web UI testing
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

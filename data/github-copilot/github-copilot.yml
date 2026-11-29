@@ -1,0 +1,39 @@
+name: GitHub Copilot
+description: AI pair programmer that generates test code in Playwright, Cypress,
+  Selenium across editors.
+source_url: https://github.com/features/copilot
+category: AI Test Generation
+tags:
+  - commercial
+  - ai-powered
+  - code-generation
+featured: false
+markdown: >-
+  # GitHub Copilot
+
+
+  ## Overview
+
+
+  GitHub Copilot is an AI pair programmer that generates test code in
+  Playwright, Cypress, Selenium across editors.
+
+
+  ## Features
+
+
+  - AI-powered test code generation
+
+  - Support for Playwright, Cypress, Selenium
+
+  - Cross-editor integration
+
+  - AI pair programming
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: GitHub
+updated_at: 2026-11-29 02:05

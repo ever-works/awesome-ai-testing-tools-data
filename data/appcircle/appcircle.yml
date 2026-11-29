@@ -1,0 +1,45 @@
+name: Appcircle
+description: An enterprise-grade mobile DevOps platform that automates the
+  build, test, and publish of mobile apps for faster, efficient release cycles.
+  Free for 30 minutes max build time per build, 20 monthly builds and 1
+  concurrent build.
+source_url: https://appcircle.io/
+category: CI/CD
+tags:
+  - free-plan
+  - mobile
+  - devops
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Appcircle is an enterprise-grade mobile DevOps platform that automates the
+  build, test, and publish of mobile apps.
+
+
+  ## Features
+
+
+  - Mobile app build automation
+
+  - Automated testing
+
+  - App store publishing
+
+  - 30 minutes max build time per build (free)
+
+  - 20 monthly builds (free)
+
+  - 1 concurrent build (free)
+
+
+  ## Pricing
+
+
+  Free tier: 30 minutes max build time per build, 20 monthly builds, 1
+  concurrent build.
+brand: Appcircle
+brand_logo_url: https://appcircle.io/images/logo.svg
+images: []
+updated_at: 2026-11-29 02:05

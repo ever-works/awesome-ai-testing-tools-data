@@ -1,0 +1,28 @@
+name: WebPageTest
+description: Performance testing with AI-suggested optimizations.
+source_url: https://www.webpagetest.org/
+category: Performance Testing with AI
+tags:
+  - open-core
+  - performance-testing
+  - ai-optimizations
+  - web-performance
+featured: false
+markdown: |-
+  # WebPageTest
+
+  ## Overview
+
+  WebPageTest is a performance testing tool with AI-suggested optimizations.
+
+  ## Features
+
+  - Performance testing
+  - AI-suggested optimizations
+  - Web performance
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+brand: WebPageTest
+updated_at: 2026-11-29 02:05

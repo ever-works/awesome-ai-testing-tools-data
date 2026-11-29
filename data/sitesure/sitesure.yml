@@ -1,0 +1,27 @@
+name: SiteSure
+description: SiteSure provides website and cron monitoring - 2 monitors free. It
+  is a freemium, cloud-hosted website monitoring service.
+source_url: https://sitesure.net
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - cron
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  SiteSure provides website and cron monitoring.
+
+  ## Features
+
+  - Website monitoring
+  - Cron monitoring
+  - 2 monitors free
+
+  ## Pricing
+
+  Freemium. Free tier includes 2 monitors.
+brand: SiteSure
+updated_at: 2026-11-29 02:05

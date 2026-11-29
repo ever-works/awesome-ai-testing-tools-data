@@ -1,0 +1,36 @@
+name: Ray
+description: Distributed AI framework for scalable experimentation, distributed
+  training, hyperparameter tuning, and production serving.
+source_url: https://www.ray.io/
+category: Performance Testing
+tags:
+  - distributed
+  - scalable
+  - AI framework
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  Ray is a distributed AI framework for scalable experimentation, distributed
+  training, hyperparameter tuning, and production serving.
+
+
+  ## Features
+
+
+  - Scalable experimentation
+
+  - Distributed training
+
+  - Hyperparameter tuning
+
+  - Production serving
+
+
+  ## Pricing
+
+
+  Free and open source (Ray core); commercial platform available via Anyscale.
+brand: Anyscale
+updated_at: 2026-11-29 02:05

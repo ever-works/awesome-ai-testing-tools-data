@@ -1,0 +1,27 @@
+name: Embrace
+description: Embrace provides mobile app monitoring. Free for small teams with
+  up to 1 million user sessions per year. It is a freemium, cloud-hosted mobile
+  monitoring platform.
+source_url: https://embrace.io
+category: Mobile Monitoring
+tags:
+  - freemium
+  - mobile
+  - monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Embrace provides mobile app monitoring.
+
+  ## Features
+
+  - Mobile app monitoring
+  - Free for small teams with up to 1 million user sessions per year
+
+  ## Pricing
+
+  Freemium. Free tier supports up to 1 million user sessions/year.
+brand: Embrace
+updated_at: 2026-11-29 02:05

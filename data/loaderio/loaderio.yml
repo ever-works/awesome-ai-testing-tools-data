@@ -1,0 +1,25 @@
+name: Loader.io
+description: Loader.io provides free load testing tools with limitations. It is
+  a freemium, cloud-hosted load testing service.
+source_url: https://loader.io
+category: Load Testing
+tags:
+  - freemium
+  - load-testing
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Loader.io provides free load testing tools.
+
+  ## Features
+
+  - Load testing
+  - Free with limitations
+
+  ## Pricing
+
+  Freemium. Free tier with limitations.
+brand: Loader.io
+updated_at: 2026-11-29 02:05

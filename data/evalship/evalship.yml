@@ -1,0 +1,58 @@
+name: evalship
+description: evalship tests, monitors, and optimizes every AI call a product
+  makes, notifying the team when a call fails. It offers a free tier for one
+  private repository (two users, 5,000 events/month, 30 days of history) and is
+  free for public repositories.
+source_url: https://evalship.com/
+category: Testing AI Agents & LLM Apps
+tags:
+  - AI-Powered
+  - Free Plan
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  evalship is an AI testing and observability platform that tests, monitors, and
+  optimizes every AI call a product makes, alerting teams when a call fails.
+
+
+  ## Features
+
+
+  - Tests, monitors, and optimizes AI calls made by a product
+
+  - Notifies when an AI call fails
+
+  - Free for one private repository with up to 2 users
+
+  - 5,000 events per month on the free private-repo tier
+
+  - 30 days of history on the free private-repo tier
+
+  - Free for public repositories
+
+
+  ## Pricing
+
+
+  Freemium. Free for one private repository (2 users, 5,000 events/month, 30
+  days history) and free for public repositories. Paid plans available for
+  higher usage.
+
+
+  ## Deployment
+
+
+  Cloud-hosted.
+
+
+  ## Integrations
+
+
+  Integrates with product AI call instrumentation to monitor LLM and AI agent
+  calls.
+brand: evalship
+images: []
+updated_at: 2026-11-29 02:05

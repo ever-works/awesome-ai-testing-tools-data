@@ -1,0 +1,25 @@
+name: Core Web Vitals History
+description: Core Web Vitals History finds Core Web Vitals history for a URL or
+  a website. It is a free, web-based performance monitoring tool.
+source_url: https://web.dev/vitals/
+category: Performance Monitoring
+tags:
+  - free
+  - web-vitals
+  - performance
+  - web
+featured: false
+markdown: |
+  ## Overview
+
+  Core Web Vitals History finds Core Web Vitals history for a URL or website.
+
+  ## Features
+
+  - Core Web Vitals history lookup
+
+  ## Pricing
+
+  Free.
+brand: Core Web Vitals History
+updated_at: 2026-11-29 02:05

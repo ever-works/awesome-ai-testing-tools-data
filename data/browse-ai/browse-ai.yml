@@ -1,0 +1,28 @@
+name: Browse AI
+description: Extracting and monitoring data on the web. 1k credits per month for
+  free, equals 1k concurrent requests.
+source_url: https://www.browse.ai/
+category: AI Test Generation
+tags:
+  - web-scraping
+  - API
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Browse AI is a tool for extracting and monitoring data on the web.
+
+  ## Features
+
+  - Web data extraction
+  - Web monitoring
+  - 1k credits per month for free
+  - 1k concurrent requests
+
+  ## Pricing
+
+  Free tier: 1k credits per month.
+brand: Browse AI
+brand_logo_url: https://www.browse.ai/favicon.ico
+updated_at: 2026-11-29 02:05

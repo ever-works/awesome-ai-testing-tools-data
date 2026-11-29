@@ -1,0 +1,31 @@
+name: Servervana
+description: Servervana provides advanced uptime monitoring with support for
+  large projects and teams. Provides HTTP monitoring, Browser based monitoring,
+  DNS monitoring, domain monitoring, status pages and more. The free tier
+  includes 10 HTTP monitors, 1 DNS monitor and one status page. It is a
+  freemium, cloud-hosted uptime monitoring service.
+source_url: https://servervana.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - dns-monitoring
+  - status-page
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Servervana provides advanced uptime monitoring for large projects and teams.
+
+  ## Features
+
+  - HTTP, browser-based, DNS, domain monitoring
+  - Status pages
+  - Free tier: 10 HTTP monitors, 1 DNS monitor, one status page
+
+  ## Pricing
+
+  Freemium. Free tier includes 10 HTTP monitors and 1 DNS monitor.
+brand: Servervana
+updated_at: 2026-11-29 02:05

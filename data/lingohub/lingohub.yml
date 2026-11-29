@@ -1,0 +1,28 @@
+name: Lingohub
+description: Lingohub is a translation management platform. It is free up to 3
+  users, and always free for Open Source. It is a freemium, cloud-hosted
+  translation management platform.
+source_url: https://lingohub.com
+category: Translation Management
+tags:
+  - freemium
+  - localization
+  - opensource
+  - cloud
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Lingohub is a translation management platform.
+
+  ## Features
+
+  - Free up to 3 users
+  - Always free for Open Source
+
+  ## Pricing
+
+  Freemium. Free up to 3 users; always free for Open Source.
+brand: Lingohub
+updated_at: 2026-11-29 02:05

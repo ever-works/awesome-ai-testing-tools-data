@@ -1,0 +1,27 @@
+name: Ragas
+description: Evaluation framework for RAG pipelines using LLM judges.
+source_url: https://github.com/vibrantlabsai/ragas
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-as-judge
+  - rag-evaluation
+  - evaluation-framework
+featured: false
+markdown: |-
+  # Ragas
+
+  ## Overview
+
+  Ragas is an evaluation framework for RAG pipelines using LLM judges.
+
+  ## Features
+
+  - RAG pipeline evaluation
+  - LLM judge-based evaluation
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,38 @@
+name: Earnings Feed
+description: Real-time SEC filings, insider trades, and institutional holdings
+  API. Free tier includes 15 requests per minute.
+source_url: https://earningsfeed.app/
+category: AI Test Generation
+tags:
+  - API
+  - sec-filings
+  - fintech
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Earnings Feed is a real-time SEC filings, insider trades, and institutional
+  holdings API.
+
+
+  ## Features
+
+
+  - Real-time SEC filings
+
+  - Insider trades
+
+  - Institutional holdings
+
+  - Free tier: 15 requests per minute
+
+
+  ## Pricing
+
+
+  Free tier includes 15 requests per minute.
+brand: Earnings Feed
+brand_logo_url: https://earningsfeed.app/favicon.ico
+updated_at: 2026-11-29 02:05

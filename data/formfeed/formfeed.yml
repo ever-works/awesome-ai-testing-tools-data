@@ -1,0 +1,29 @@
+name: Formfeed
+description: API for PDF and image generation from JSON with a simple API or
+  automation tools like Zapier & Make. The free plan includes 100 free PDF
+  conversions per month.
+source_url: https://formfeed.io/
+category: AI Test Generation
+tags:
+  - API
+  - PDF
+  - image
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Formfeed is an API for PDF and image generation from JSON.
+
+  ## Features
+
+  - PDF and image generation from JSON
+  - Simple API or automation tools (Zapier, Make)
+  - Free plan: 100 free PDF conversions per month
+
+  ## Pricing
+
+  Free plan includes 100 free PDF conversions per month.
+brand: Formfeed
+brand_logo_url: https://formfeed.io/favicon.ico
+updated_at: 2026-11-29 02:05

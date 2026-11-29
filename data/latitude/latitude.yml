@@ -1,0 +1,59 @@
+name: Latitude
+description: Latitude is an open-source (MIT) LLM observability and evaluation
+  platform to trace, monitor, and evaluate AI agents in production. Its free
+  Starter plan includes 20,000 credits per month, 30-day data retention, and
+  unlimited seats.
+source_url: https://latitudelabs.ai/
+category: Testing AI Agents & LLM Apps
+tags:
+  - Open Source
+  - AI-Powered
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Latitude is an open-source LLM observability and evaluation platform for
+  tracing, monitoring, and evaluating AI agents in production. It is released
+  under the MIT license.
+
+
+  ## Features
+
+
+  - LLM observability for tracing AI agent interactions
+
+  - Monitoring of AI agents in production
+
+  - Evaluation of AI agent performance
+
+  - Open-source (MIT licensed)
+
+  - Free Starter plan: 20,000 credits per month
+
+  - Free Starter plan: 30-day data retention
+
+  - Free Starter plan: unlimited seats
+
+
+  ## Pricing
+
+
+  Freemium / open source. Free Starter plan includes 20K credits/month, 30-day
+  retention, and unlimited seats. Paid tiers available for higher usage.
+
+
+  ## Deployment
+
+
+  Open source, self-hostable; also available as a managed platform.
+
+
+  ## License
+
+
+  MIT.
+brand: Latitude
+images: []
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,45 @@
+name: Weights & Biases Weave
+description: Weights & Biases toolkit for tracing, debugging, and evaluating
+  generative AI applications with built-in LLM-as-judge metrics and dataset
+  management.
+source_url: https://github.com/wandb/weave
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-as-judge
+  - tracing
+  - debugging
+  - generative-ai
+featured: false
+markdown: >-
+  # Weights & Biases Weave
+
+
+  ## Overview
+
+
+  Weights & Biases Weave is a toolkit for tracing, debugging, and evaluating
+  generative AI applications with built-in LLM-as-judge metrics and dataset
+  management.
+
+
+  ## Features
+
+
+  - Tracing for generative AI
+
+  - Debugging
+
+  - Evaluation
+
+  - LLM-as-judge metrics
+
+  - Dataset management
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Weights & Biases
+updated_at: 2026-11-29 02:05

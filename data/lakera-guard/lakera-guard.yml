@@ -1,0 +1,29 @@
+name: Lakera Guard
+description: Real-time prompt injection and jailbreak detection.
+source_url: https://www.lakera.ai/
+category: Testing AI Agents & LLM Apps
+tags:
+  - commercial
+  - prompt-injection-detection
+  - jailbreak-detection
+  - real-time
+featured: false
+markdown: |-
+  # Lakera Guard
+
+  ## Overview
+
+  Lakera Guard is a real-time prompt injection and jailbreak detection platform.
+
+  ## Features
+
+  - Prompt injection detection
+  - Jailbreak detection
+  - Real-time
+  - LLM security
+
+  ## Pricing
+
+  Commercial (paid).
+brand: Lakera
+updated_at: 2026-11-29 02:05

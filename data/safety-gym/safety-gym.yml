@@ -1,0 +1,36 @@
+name: Safety Gym
+description: OpenAI's constrained reinforcement learning environments for
+  testing AI agent safety and constraint satisfaction.
+source_url: https://github.com/openai/safety-gym
+category: Testing AI Agents & LLM Apps
+tags:
+  - safety
+  - benchmark
+  - RL
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  Safety Gym is OpenAI's constrained reinforcement learning environment suite
+  for testing AI agent safety and constraint satisfaction.
+
+
+  ## Features
+
+
+  - Constrained RL environments
+
+  - AI agent safety testing
+
+  - Constraint satisfaction evaluation
+
+  - Open source on GitHub
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: OpenAI
+updated_at: 2026-11-29 02:05

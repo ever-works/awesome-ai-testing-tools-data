@@ -1,0 +1,33 @@
+name: Logflare
+description: Logflare is a log management service. It is free for up to
+  12,960,000 entries per app per month, with 3 days retention. It is a freemium,
+  cloud-hosted log management platform.
+source_url: https://logflare.app
+category: Log Management
+tags:
+  - freemium
+  - logs
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  Logflare is a log management service.
+
+
+  ## Features
+
+
+  - Free for up to 12,960,000 entries per app per month
+
+  - 3 days retention
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes up to 12,960,000 entries/app/month with 3 days
+  retention.
+brand: Logflare
+updated_at: 2026-11-29 02:05

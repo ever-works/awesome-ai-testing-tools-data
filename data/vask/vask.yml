@@ -1,0 +1,30 @@
+name: Vask
+description: Vask is a realtime messaging service, Pusher-compatible. The dev
+  tier is limited to local development only and is free with 100 concurrent
+  connections, 1,000,000 broadcasts/month, unlimited client events, and 32kb
+  message size. It is a freemium, cloud-hosted realtime messaging platform.
+source_url: https://vask.dev
+category: Realtime Messaging
+tags:
+  - freemium
+  - realtime
+  - pusher-compatible
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Vask is a realtime messaging service, Pusher-compatible.
+
+  ## Features
+
+  - Pusher-compatible realtime messaging
+  - Dev tier: local development only, free
+  - 100 concurrent connections, 1,000,000 broadcasts/month
+  - Unlimited client events, 32kb message size
+
+  ## Pricing
+
+  Freemium. Dev tier is free for local development.
+brand: Vask
+updated_at: 2026-11-29 02:05

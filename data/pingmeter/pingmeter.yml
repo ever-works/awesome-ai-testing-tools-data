@@ -1,0 +1,27 @@
+name: Pingmeter
+description: Pingmeter offers 5 uptime monitors with 10-minute interval. Monitor
+  SSH, HTTP, HTTPS, and any custom TCP ports. It is a freemium, cloud-hosted
+  uptime monitoring service.
+source_url: https://pingmeter.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - tcp-monitoring
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Pingmeter provides uptime monitoring.
+
+  ## Features
+
+  - 5 uptime monitors with 10-minute interval
+  - Monitor SSH, HTTP, HTTPS, custom TCP ports
+
+  ## Pricing
+
+  Freemium. Free tier includes 5 monitors.
+brand: Pingmeter
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,44 @@
+name: Hystrix
+description: Open-source latency and fault tolerance library from Netflix with
+  fallback mechanisms, request caching, and request collapsing. Licensed under
+  Apache 2.0.
+source_url: https://github.com/Netflix/Hystrix
+category: Resilience Testing
+tags:
+  - open-source
+  - fault-tolerance
+  - netflix
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hystrix is Netflix's open-source latency and fault tolerance library for
+  distributed systems.
+
+
+  ## Features
+
+
+  - Fallback mechanisms
+
+  - Request caching
+
+  - Request collapsing
+
+  - Circuit breaker
+
+  - Thread and semaphore isolation
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache 2.0 license. Repository:
+  https://github.com/Netflix/Hystrix
+brand: Netflix
+brand_logo_url: https://github.com/Netflix/Hystrix/raw/master/wiki/images/hystrix-logo.png
+images:
+  - https://github.com/Netflix/Hystrix/raw/master/wiki/images/hystrix-architecture.png
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,28 @@
+name: Netdata
+description: Netdata is an open-source tool to collect real-time metrics. It's a
+  growing product and can also be found on GitHub! It is open-source and
+  self-hostable.
+source_url: https://netdata.cloud
+category: Monitoring
+tags:
+  - open-source
+  - self-hosted
+  - real-time
+  - metrics
+featured: false
+markdown: |
+  ## Overview
+
+  Netdata is an open-source tool to collect real-time metrics.
+
+  ## Features
+
+  - Real-time metrics collection
+  - Open-source
+  - Available on GitHub
+
+  ## Pricing
+
+  Open-source; self-hostable.
+brand: Netdata
+updated_at: 2026-11-29 02:05

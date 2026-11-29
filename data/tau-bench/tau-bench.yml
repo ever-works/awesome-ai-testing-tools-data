@@ -1,0 +1,45 @@
+name: tau-bench
+description: Benchmark for evaluating tool-using language agents through dynamic
+  conversations with simulated users and domain-specific APIs. Open-source
+  project hosted on GitHub under sierra-research.
+source_url: https://github.com/sierra-research/tau-bench
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - benchmark
+  - tool-using-agent
+featured: false
+markdown: >-
+  ## Overview
+
+
+  tau-bench is an open-source benchmark for evaluating tool-using language
+  agents through dynamic conversations with simulated users and domain-specific
+  APIs.
+
+
+  ## Features
+
+
+  - Evaluates tool-using language agents
+
+  - Dynamic conversations with simulated users
+
+  - Domain-specific API interactions
+
+  - Designed for agent tool-use evaluation
+
+
+  ## License
+
+
+  Open-source (GitHub repository)
+
+
+  ## Repository
+
+
+  https://github.com/sierra-research/tau-bench
+brand: sierra-research
+images: []
+updated_at: 2026-11-29 02:05

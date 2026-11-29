@@ -1,0 +1,25 @@
+name: Free PO editor
+description: Free PO editor is a free PO file editor for everybody. It is a
+  free, web-based translation management tool.
+source_url: https://free.poeditor.com
+category: Translation Management
+tags:
+  - free
+  - po-editor
+  - localization
+  - i18n
+featured: false
+markdown: |
+  ## Overview
+
+  Free PO editor is a free PO file editor.
+
+  ## Features
+
+  - Free for everybody
+
+  ## Pricing
+
+  Free.
+brand: Free PO editor
+updated_at: 2026-11-29 02:05

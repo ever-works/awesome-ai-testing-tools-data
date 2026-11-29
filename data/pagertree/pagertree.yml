@@ -1,0 +1,28 @@
+name: PagerTree
+description: PagerTree provides a simple interface for alerting and on-call
+  management. Free up to 5 users. It is a freemium, cloud-hosted alerting and
+  on-call management service.
+source_url: https://pagertree.com
+category: On-call Management
+tags:
+  - freemium
+  - alerting
+  - on-call
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  PagerTree provides alerting and on-call management.
+
+  ## Features
+
+  - Simple interface for alerting
+  - On-call management
+  - Free up to 5 users
+
+  ## Pricing
+
+  Freemium. Free for up to 5 users.
+brand: PagerTree
+updated_at: 2026-11-29 02:05

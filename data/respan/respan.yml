@@ -1,0 +1,41 @@
+name: Respan
+description: LLM observability, evaluation, and prompt management platform with
+  a multi-provider gateway.
+source_url: https://www.respan.ai/ai-gateway
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-core
+  - llm-observability
+  - evaluation
+  - prompt-management
+  - multi-provider-gateway
+featured: false
+markdown: >-
+  # Respan
+
+
+  ## Overview
+
+
+  Respan is an LLM observability, evaluation, and prompt management platform
+  with a multi-provider gateway.
+
+
+  ## Features
+
+
+  - LLM observability
+
+  - Evaluation
+
+  - Prompt management
+
+  - Multi-provider gateway
+
+
+  ## Pricing
+
+
+  Open core (free tier with paid features).
+brand: Respan
+updated_at: 2026-11-29 02:05

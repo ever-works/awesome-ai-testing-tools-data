@@ -1,0 +1,43 @@
+name: measure.sh
+description: measure.sh provides mobile app monitoring with errors, performance
+  tracking and session replays. 5 GB data per month free. No limits if
+  self-hosted. It is a freemium, cloud-hosted mobile monitoring platform.
+source_url: https://measure.sh
+category: Mobile Monitoring
+tags:
+  - freemium
+  - mobile
+  - monitoring
+  - cloud
+  - self-hosted
+featured: false
+markdown: >
+  ## Overview
+
+
+  measure.sh provides mobile app monitoring with errors, performance tracking
+  and session replays.
+
+
+  ## Features
+
+
+  - Mobile app monitoring
+
+  - Error tracking
+
+  - Performance tracking
+
+  - Session replays
+
+  - 5 GB data per month free
+
+  - No limits if self-hosted
+
+
+  ## Pricing
+
+
+  Freemium. 5 GB data/month free; unlimited if self-hosted.
+brand: measure.sh
+updated_at: 2026-11-29 02:05

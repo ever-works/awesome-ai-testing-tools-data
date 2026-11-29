@@ -1,0 +1,30 @@
+name: Uptimeify
+description: Uptimeify provides permanent free status pages including custom
+  domain, subscribers (mail, slack, teams, webhook and rss) and maintenance with
+  postmortems. Fully hosted inside the EU. It is a free, cloud-hosted status
+  page and uptime monitoring service.
+source_url: https://uptimeify.com
+category: Uptime Monitoring
+tags:
+  - free
+  - status-page
+  - cloud
+  - eu
+featured: false
+markdown: |
+  ## Overview
+
+  Uptimeify provides permanent free status pages.
+
+  ## Features
+
+  - Custom domain
+  - Subscribers (mail, slack, teams, webhook and rss)
+  - Maintenance with postmortems
+  - Fully hosted inside the EU
+
+  ## Pricing
+
+  Free.
+brand: Uptimeify
+updated_at: 2026-11-29 02:05

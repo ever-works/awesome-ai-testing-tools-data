@@ -1,0 +1,29 @@
+name: LoginLlama
+description: A login security API to detect fraudulent and suspicious logins and
+  notify your customers. Free for 1,000 logins per month.
+source_url: https://loginllama.com/
+category: AI Test Generation
+tags:
+  - API
+  - security
+  - login
+  - fraud-detection
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  LoginLlama is a login security API to detect fraudulent and suspicious logins.
+
+  ## Features
+
+  - Detect fraudulent and suspicious logins
+  - Notify customers
+  - Free: 1,000 logins per month
+
+  ## Pricing
+
+  Free for 1,000 logins per month.
+brand: LoginLlama
+brand_logo_url: https://loginllama.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,31 @@
+name: WebScraping.AI
+description: Simple Web Scraping API with built-in parsing, Chrome rendering,
+  and proxies. Two thousand free API calls per month.
+source_url: https://webscraping.ai/
+category: AI Test Generation
+tags:
+  - API
+  - web-scraping
+  - chrome-rendering
+  - proxies
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  WebScraping.AI is a simple web scraping API.
+
+  ## Features
+
+  - Web scraping API
+  - Built-in parsing
+  - Chrome rendering
+  - Proxies
+  - Free: 2,000 API calls per month
+
+  ## Pricing
+
+  Two thousand free API calls per month.
+brand: WebScraping.AI
+brand_logo_url: https://webscraping.ai/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,27 @@
+name: JSONing
+description: Create a fake REST API from a JSON object, and customize HTTP
+  status codes, headers, and response bodies.
+source_url: https://jsoning.com/
+category: AI Test Generation
+tags:
+  - API
+  - mocking
+  - json
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  JSONing creates fake REST APIs from JSON objects.
+
+  ## Features
+
+  - Create fake REST API from JSON object
+  - Customize HTTP status codes, headers, and response bodies
+
+  ## Pricing
+
+  Free.
+brand: JSONing
+brand_logo_url: https://jsoning.com/favicon.ico
+updated_at: 2026-11-29 02:05

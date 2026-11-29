@@ -1,0 +1,41 @@
+name: Smart Grow Logs
+description: Smart Grow Logs is a centralized log management platform with
+  end-to-end encryption, real-time alerts, and multi-platform SDKs. The free
+  tier includes up to 3,000 logs per day. It is a freemium, cloud-hosted log
+  management platform.
+source_url: https://smartgrowlogs.com
+category: Log Management
+tags:
+  - freemium
+  - logs
+  - cloud
+  - encryption
+featured: false
+markdown: >
+  ## Overview
+
+
+  Smart Grow Logs is a centralized log management platform with end-to-end
+  encryption, real-time alerts, and multi-platform SDKs.
+
+
+  ## Features
+
+
+  - Centralized log management
+
+  - End-to-end encryption
+
+  - Real-time alerts
+
+  - Multi-platform SDKs
+
+  - Free tier: up to 3,000 logs per day
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes up to 3,000 logs/day.
+brand: Smart Grow Logs
+updated_at: 2026-11-29 02:05

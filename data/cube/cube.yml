@@ -1,0 +1,39 @@
+name: Cube
+description: Cube helps data engineers and application developers access data
+  from modern data stores, organize it into consistent definitions, and deliver
+  it to every application. The fastest way to use Cube is with Cube Cloud, which
+  has a free tier limited to 1,000 queries per day.
+source_url: https://cube.dev/
+category: AI Test Generation
+tags:
+  - API
+  - data
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Cube helps data engineers and application developers access data from modern
+  data stores.
+
+
+  ## Features
+
+
+  - Access data from modern data stores
+
+  - Organize data into consistent definitions
+
+  - Deliver data to every application
+
+  - Cube Cloud free tier: 1,000 queries per day
+
+
+  ## Pricing
+
+
+  Cube Cloud free tier limited to 1,000 queries per day.
+brand: Cube
+brand_logo_url: https://cube.dev/favicon.ico
+updated_at: 2026-11-29 02:05

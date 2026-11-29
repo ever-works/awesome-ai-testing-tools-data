@@ -1,0 +1,30 @@
+name: Export SDK
+description: PDF generator API with drag-and-drop template editor that provides
+  an SDK and no-code integrations. The free plan has 250 monthly pages,
+  unlimited users, and three templates.
+source_url: https://exportsdk.com/
+category: AI Test Generation
+tags:
+  - API
+  - PDF
+  - sdk
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Export SDK is a PDF generator API with drag-and-drop template editor.
+
+  ## Features
+
+  - PDF generator API
+  - Drag-and-drop template editor
+  - SDK and no-code integrations
+  - Free plan: 250 monthly pages, unlimited users, three templates
+
+  ## Pricing
+
+  Free plan has 250 monthly pages, unlimited users, and three templates.
+brand: Export SDK
+brand_logo_url: https://exportsdk.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,26 @@
+name: Pingbreak
+description: Pingbreak is a modern uptime monitoring service. Check unlimited
+  URLs and get downtime notifications via Discord, Slack, or email. It is a
+  freemium, cloud-hosted uptime monitoring service.
+source_url: https://pingbreak.com
+category: Uptime Monitoring
+tags:
+  - freemium
+  - uptime
+  - cloud
+featured: false
+markdown: |
+  ## Overview
+
+  Pingbreak is a modern uptime monitoring service.
+
+  ## Features
+
+  - Check unlimited URLs
+  - Downtime notifications via Discord, Slack, or email
+
+  ## Pricing
+
+  Freemium.
+brand: Pingbreak
+updated_at: 2026-11-29 02:05

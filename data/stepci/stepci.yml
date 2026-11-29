@@ -1,0 +1,27 @@
+name: Stepci
+description: API testing framework with AI-suggested assertions.
+source_url: https://github.com/stepci/stepci
+category: API Testing with AI
+tags:
+  - open-core
+  - api-testing
+  - ai-suggested-assertions
+  - testing-framework
+featured: false
+markdown: |-
+  # Stepci
+
+  ## Overview
+
+  Stepci is an API testing framework with AI-suggested assertions.
+
+  ## Features
+
+  - API testing
+  - AI-suggested assertions
+  - Testing framework
+
+  ## Pricing
+
+  Open core (free tier with paid features).
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,46 @@
+name: agenttrace
+description: Local-first TUI and CLI for evaluating AI coding agent sessions
+  with cost, token, latency, and failure regression gates.
+source_url: https://github.com/luoyuctl/agenttrace
+category: Test Analytics and Triage
+tags:
+  - open-source
+  - analytics
+  - triage
+  - ai-coding-agent
+  - cli
+featured: false
+markdown: >-
+  # agenttrace
+
+
+  ## Overview
+
+
+  agenttrace is a local-first TUI and CLI for evaluating AI coding agent
+  sessions with cost, token, latency, and failure regression gates.
+
+
+  ## Features
+
+
+  - AI coding agent session evaluation
+
+  - Cost tracking
+
+  - Token tracking
+
+  - Latency tracking
+
+  - Failure regression gates
+
+  - Local-first TUI and CLI
+
+  - Open source
+
+
+  ## Pricing
+
+
+  Free and open source.
+updated_at: 2026-11-29 02:05

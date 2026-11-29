@@ -1,0 +1,28 @@
+name: Inspect AI
+description: LLM evaluation framework from the UK AI Safety Institute.
+source_url: https://github.com/UKGovernmentBEIS/inspect_ai
+category: Testing AI Agents & LLM Apps
+tags:
+  - open-source
+  - llm-evaluation
+  - ai-safety
+  - evaluation-framework
+featured: false
+markdown: |-
+  # Inspect AI
+
+  ## Overview
+
+  Inspect AI is an LLM evaluation framework from the UK AI Safety Institute.
+
+  ## Features
+
+  - LLM evaluation framework
+  - AI safety focus
+  - Open source
+
+  ## Pricing
+
+  Free and open source.
+brand: UK AI Safety Institute
+updated_at: 2026-11-29 02:05

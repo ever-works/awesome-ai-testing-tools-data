@@ -1,0 +1,28 @@
+name: ManageEngine Log360 Cloud
+description: ManageEngine Log360 Cloud is a log management service powered by
+  ManageEngine. The free plan offers 50 GB storage with 15 days storage
+  retention and 7 days search. It is a freemium, cloud-hosted log management
+  platform.
+source_url: https://www.manageengine.com/log-management/cloud
+category: Log Management
+tags:
+  - freemium
+  - logs
+  - cloud
+  - siem
+featured: false
+markdown: |
+  ## Overview
+
+  ManageEngine Log360 Cloud is a log management service powered by ManageEngine.
+
+  ## Features
+
+  - Log management
+  - Free plan: 50 GB storage with 15 days storage retention and 7 days search
+
+  ## Pricing
+
+  Freemium. Free plan includes 50 GB storage, 15 days retention, 7 days search.
+brand: ManageEngine
+updated_at: 2026-11-29 02:05

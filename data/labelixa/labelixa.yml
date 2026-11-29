@@ -1,0 +1,43 @@
+name: Labelixa
+description: Zebra ZPL label rendering and validation API and browser viewer.
+  Free tier includes an anonymous rendering quota and barcode generation with no
+  watermark, no card required.
+source_url: https://labelixa.com/
+category: AI Test Generation
+tags:
+  - API
+  - labels
+  - barcode
+  - Free Plan
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Labelixa is a Zebra ZPL label rendering and validation API.
+
+
+  ## Features
+
+
+  - Zebra ZPL label rendering
+
+  - Label validation API
+
+  - Browser viewer
+
+  - Barcode generation
+
+  - Free tier: anonymous rendering quota, no watermark
+
+  - No card required
+
+
+  ## Pricing
+
+
+  Free tier includes an anonymous rendering quota and barcode generation with no
+  watermark, no card required.
+brand: Labelixa
+brand_logo_url: https://labelixa.com/favicon.ico
+updated_at: 2026-11-29 02:05

@@ -1,0 +1,38 @@
+name: CloudBees Smart Tests
+description: Formerly Launchable. ML-driven predictive test selection and flaky
+  test detection.
+source_url: https://www.cloudbees.com/capabilities/cloudbees-smart-tests
+category: Test Analytics and Triage
+tags:
+  - commercial
+  - predictive-test-selection
+  - flaky-test-detection
+  - ml-driven
+featured: false
+markdown: >-
+  # CloudBees Smart Tests
+
+
+  ## Overview
+
+
+  CloudBees Smart Tests (formerly Launchable) is an ML-driven predictive test
+  selection and flaky test detection platform.
+
+
+  ## Features
+
+
+  - Predictive test selection
+
+  - Flaky test detection
+
+  - ML-driven
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: CloudBees
+updated_at: 2026-11-29 02:05

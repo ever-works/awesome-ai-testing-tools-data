@@ -1,0 +1,34 @@
+name: RLlib
+description: Scalable reinforcement learning library, providing distributed RL
+  training and serving capabilities for production AI systems.
+source_url: https://docs.ray.io/en/latest/rllib/index.html
+category: Testing AI Agents & LLM Apps
+tags:
+  - RL
+  - distributed
+  - scalable
+  - Open Source
+markdown: >-
+  ## Overview
+
+
+  RLlib is a scalable reinforcement learning library, providing distributed RL
+  training and serving capabilities for production AI systems.
+
+
+  ## Features
+
+
+  - Scalable RL training
+
+  - Distributed RL
+
+  - Production serving capabilities
+
+
+  ## Pricing
+
+
+  Free and open source.
+brand: Ray / Anyscale
+updated_at: 2026-11-29 02:05

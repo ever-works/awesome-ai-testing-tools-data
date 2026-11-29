@@ -1,0 +1,43 @@
+name: SuprSend
+description: SuprSend is a notification infrastructure that streamlines product
+  notifications with an API-first approach. It creates and delivers
+  transactional, crons, and engagement notifications on multiple channels with a
+  single notification API. The free plan includes 10,000 notifications per
+  month, including different workflow nodes such as digests, batches,
+  multi-channels, preferences, tenants, broadcasts and more. It is a freemium,
+  cloud-hosted notification API platform.
+source_url: https://suprsend.com
+category: Notification API
+tags:
+  - freemium
+  - api
+  - notifications
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  SuprSend is a notification infrastructure that streamlines product
+  notifications with an API-first approach.
+
+
+  ## Features
+
+
+  - Transactional, crons, and engagement notifications
+
+  - Multiple channels with a single notification API
+
+  - Workflow nodes: digests, batches, multi-channels, preferences, tenants,
+  broadcasts
+
+  - Free plan: 10,000 notifications per month
+
+
+  ## Pricing
+
+
+  Freemium. Free plan includes 10,000 notifications/month.
+brand: SuprSend
+updated_at: 2026-11-29 02:05

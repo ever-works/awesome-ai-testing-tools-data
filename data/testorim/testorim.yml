@@ -1,0 +1,47 @@
+name: Testorim
+description: Describe a web test in plain English and an AI agent plans the
+  steps, runs them in a real Chromium browser, and reports what happened with
+  video, a Playwright trace, and an accessibility scan.
+source_url: https://testorim.com/
+category: Natural Language Test Authoring
+tags:
+  - commercial
+  - natural-language
+  - ai-agent
+  - chromium
+  - playwright
+featured: false
+markdown: >-
+  # Testorim
+
+
+  ## Overview
+
+
+  Testorim lets you describe a web test in plain English and an AI agent plans
+  the steps, runs them in a real Chromium browser, and reports what happened
+  with video, a Playwright trace, and an accessibility scan.
+
+
+  ## Features
+
+
+  - Plain English test description
+
+  - AI agent test planning
+
+  - Real Chromium browser execution
+
+  - Video reporting
+
+  - Playwright trace
+
+  - Accessibility scan
+
+
+  ## Pricing
+
+
+  Commercial (paid).
+brand: Testorim
+updated_at: 2026-11-29 02:05

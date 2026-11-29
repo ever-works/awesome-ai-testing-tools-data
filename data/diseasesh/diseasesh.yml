@@ -1,0 +1,27 @@
+name: Disease.sh
+description: A free API providing accurate data for building the Covid-19
+  related useful Apps.
+source_url: https://disease.sh/
+category: AI Test Generation
+tags:
+  - API
+  - health
+  - covid-19
+  - Free Plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Disease.sh is a free API providing data for COVID-19 related applications.
+
+  ## Features
+
+  - Free API
+  - Accurate data for COVID-19 related apps
+
+  ## Pricing
+
+  Free.
+brand: Disease.sh
+brand_logo_url: https://disease.sh/favicon.ico
+updated_at: 2026-11-29 02:05

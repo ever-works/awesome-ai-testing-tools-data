@@ -1,0 +1,39 @@
+name: New Relic
+description: New Relic observability platform built to help engineers create
+  more perfect software. From monoliths to serverless, you can instrument
+  everything and then analyze, troubleshoot, and optimize your entire software
+  stack. The free tier offers 100GB/month of free data ingest, one free
+  full-access user, and unlimited free primary users. It is a freemium,
+  cloud-hosted observability platform.
+source_url: https://newrelic.com
+category: Observability
+tags:
+  - freemium
+  - observability
+  - apm
+  - cloud
+featured: false
+markdown: >
+  ## Overview
+
+
+  New Relic is an observability platform for software stacks.
+
+
+  ## Features
+
+
+  - Instrument everything
+
+  - Analyze, troubleshoot, optimize
+
+  - Free tier: 100GB/month data ingest, one full-access user, unlimited primary
+  users
+
+
+  ## Pricing
+
+
+  Freemium. Free tier includes 100GB/month ingest.
+brand: New Relic
+updated_at: 2026-11-29 02:05
