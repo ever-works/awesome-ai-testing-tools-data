@@ -1,10 +1,71 @@
-- url: "https://raw.githubusercontent.com/tugkanboz/awesome-ai-testing/HEAD/README.md"
-  title: "GitHub list — tugkanboz/awesome-ai-testing (193★)"
-- url: "https://raw.githubusercontent.com/chaosync-org/awesome-ai-agent-testing/HEAD/README.md"
-  title: "GitHub list — chaosync-org/awesome-ai-agent-testing (54★)"
-- url: "https://openalternative.co/categories/developer-tools/testing-quality-assurance"
-  title: "OpenAlternative — Testing & Quality Assurance"
-- url: "https://github.com/ripienaar/free-for-dev#testing"
-  title: "free-for-dev — section “Testing”"
-- url: "https://github.com/topics/ai-testing"
-  title: "GitHub topic — `ai-testing` (941 repos)"
+- url: https://github.com/ripienaar/free-for-dev#testing
+  normalized_url: https://github.com/ripienaar/free-for-dev
+  first_seen_at: 2026-11-29T01:46:21.172Z
+  last_attempted_at: 2026-11-29T01:46:21.172Z
+  last_success_at: 2026-11-29T01:46:21.172Z
+  status: success
+  items_created: 348
+  pipeline: agent-pipeline
+- url: https://github.com/topics/ai-testing
+  normalized_url: https://github.com/topics/ai-testing
+  first_seen_at: 2026-11-29T01:51:30.679Z
+  last_attempted_at: 2026-11-29T01:51:30.679Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/topics/ai-testing"
+- url: https://mabl.com
+  normalized_url: https://mabl.com/
+  first_seen_at: 2026-11-29T01:53:36.912Z
+  last_attempted_at: 2026-11-29T01:53:36.912Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://mabl.com"
+- url: https://momentic.ai
+  normalized_url: https://momentic.ai/
+  first_seen_at: 2026-11-29T01:53:26.006Z
+  last_attempted_at: 2026-11-29T01:53:26.006Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://momentic.ai"
+- url: https://openalternative.co/categories/developer-tools/testing-quality-assurance
+  normalized_url: https://openalternative.co/categories/developer-tools/testing-quality-assurance
+  first_seen_at: 2026-11-29T01:16:54.576Z
+  last_attempted_at: 2026-11-29T01:16:54.576Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://openalternative.co/categories/developer-tools/testing-quality-assur\
+    ance"
+- url: https://raw.githubusercontent.com/chaosync-org/awesome-ai-agent-testing/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/chaosync-org/awesome-ai-agent-testing/HEAD/README.md
+  first_seen_at: 2026-11-29T01:13:45.540Z
+  last_attempted_at: 2026-11-29T01:13:45.540Z
+  last_success_at: 2026-11-29T01:13:45.540Z
+  status: success
+  items_created: 67
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/tugkanboz/awesome-ai-testing/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/tugkanboz/awesome-ai-testing/HEAD/README.md
+  first_seen_at: 2026-11-29T01:08:01.815Z
+  last_attempted_at: 2026-11-29T01:08:01.815Z
+  last_success_at: 2026-11-29T01:08:01.815Z
+  status: success
+  items_created: 146
+  pipeline: agent-pipeline
+- url: https://www.qawolf.com
+  normalized_url: https://www.qawolf.com/
+  first_seen_at: 2026-11-29T01:53:01.183Z
+  last_attempted_at: 2026-11-29T01:53:01.183Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.qawolf.com"
