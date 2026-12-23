@@ -1,0 +1,12 @@
+name: "Evalkeeper"
+description: "Evalkeeper is an open-source eval harness for the AI features in TypeScript apps. It compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, and checks weekly for drift."
+source_url: "https://seanhudson.github.io/evalkeeper/"
+category: "Testing AI Agents & LLM Apps"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "llm-testing"
+  - "evaluation"
+  - "drift-detection"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://seanhudson.github.io/evalkeeper/>\n- Repository: <https://github.com/seanhudson/evalkeeper>\n- npm: <https://www.npmjs.com/package/@crowandraven/evalkeeper>\n\nLicense: MIT.\n"
+updated_at: "2026-12-22 22:44"
