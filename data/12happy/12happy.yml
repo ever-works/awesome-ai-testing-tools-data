@@ -3,7 +3,7 @@ description: 12happy is a free uptime service monitoring with status page for
   your product. Apps for both iOS and Android, notifications via Slack, Telegram
   and E-mail. Various locations. Free plan includes 50 monitors checked every 5
   minutes. It is a freemium, cloud-hosted uptime monitoring service.
-source_url: https://12happy.com
+source_url: https://www.12hpy.com/
 category: Uptime Monitoring
 tags:
   - freemium
@@ -28,4 +28,4 @@ markdown: |
 
   Freemium. Free plan includes 50 monitors checked every 5 minutes.
 brand: 12happy
-updated_at: 2026-11-29 02:05
+updated_at: 2026-12-27 21:29
