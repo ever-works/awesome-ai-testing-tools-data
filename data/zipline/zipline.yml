@@ -1,0 +1,13 @@
+name: "Zipline"
+description: "Hosted Linux runners for the test and build jobs of GitHub Actions, from 2 to 64 vCPU, with a CLI that lets a coding agent read failed runs. Free minutes every month."
+source_url: "https://zipline.fast/"
+category: "CI/CD"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ci-cd"
+  - "testing"
+  - "cli"
+icon_url: "https://zipline.fast/apple-touch-icon.png"
+markdown: "## Overview\n\nZipline runs the test and build jobs of GitHub Actions on hosted Linux x86-64 machines. The workflow stays on GitHub and only the `runs-on` label of a job changes.\n\n## Features\n\n- Nine sizes from 2 to 64 vCPU, with Ubuntu 24.04 or 26.04 and Docker\n- Unlimited concurrency: as many jobs at once as needed\n- CLI with JSON output, so a coding agent can list failed runs, search their logs and rerun failed jobs\n- The GitHub Actions cache works unchanged, with 500 GiB free per organization\n\n## Pricing\n\nFreemium. 12,000 vCPU-minutes are free every month, then $0.001 per vCPU-minute, billed by the millisecond.\n\n## Links\n\n- Website: <https://zipline.fast/>\n- Pricing: <https://zipline.fast/pricing>\n- Docs for coding agents: <https://zipline.fast/docs/for-agents>\n"
+updated_at: "2026-12-30 00:00"
